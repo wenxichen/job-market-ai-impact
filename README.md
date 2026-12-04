@@ -1,65 +1,38 @@
 # AI Job Market Predictions
 
-A neutral archive of public predictions about how AI will affect jobs, employment, wages, occupations, and labor markets.
+A public archive of forecasts, observations, and announcements about AI and work, with curated comparisons against dated evidence.
 
-## Phase 1 goal
-Collect predictions first.
+## Project documents
 
-No scoring, no commentary, no judgment.
+- [Requirements](REQUIREMENTS.md) — owner-maintained product specification
+- [Implementation plan](IMPLEMENTATION_PLAN.md) — engineering decisions and research leads
+- [Changelog](CHANGELOG.md) — completed updates
+- [Agent instructions](AGENTS.md) — rules for working on the project
 
-## Inclusion rule
-Include only public, sourceable predictions from notable people or institutions, such as:
-- CEOs / founders
-- politicians / regulators
-- economists
-- prominent AI researchers
-- public intellectuals / commentators
-- major institutions
+## Website pages
 
-## Minimum evidence standard
-Each entry should have:
-- exact quote or close paraphrase
-- original source link
-- speaker name
-- date made
-- at least one topic tag
-- at least one time-horizon field when possible
+- `index.html` — Compare, the homepage
+- `timeline.html` — chronology by reported date or forecast target
+- `archive.html` — searchable collection
+- `dashboard.html` — economic indicators and archive statistics
+- `prediction.html?id=...` — existing entry detail links
 
-## Suggested categories
-- job displacement
-- job creation
-- wages
-- productivity
-- automation exposure
-- white-collar work
-- blue-collar work
-- software engineering
-- creative work
-- education / retraining
-- AGI / superintelligence implications
-- regulation / policy
+The site uses shared `styles.css` and `app.js`, with no build step.
 
-## Neutrality rule
-Do not add opinions to entries.
-Do not classify a prediction as true/false in phase 1.
-Do not rewrite strong claims into weaker ones.
-Preserve the original meaning as faithfully as possible.
+## Data
 
-## Website files
-The first working site lives in:
-- `index.html` — archive homepage with search and filters
-- `prediction.html` — prediction detail page
-- `styles.css` — shared styles
-- `app.js` — homepage logic
-- `prediction-detail.js` — detail page logic
+- `sources.json` ([schema](sources-schema.json)) — cited publications, interviews, reports, and datasets
+- `entries.json` ([schema](entries-schema.json)) — predictions, observations, and announcements with citations to source IDs
+- `comparisons.json` ([schema](comparisons-schema.json)) — curated forecast evaluations referencing entry and metric IDs
+
+Use stable IDs when adding records. Retain the original wording or an identified paraphrase and its source. Include a faithful `sound_bite` of up to 140 characters for the timeline. Keep forecast windows and observed periods distinct. Source candidates and research notes are supporting material for future collection.
 
 ## Local preview
+
 From this folder, run:
 
 ```bash
 python3 -m http.server 4173
 ```
 
-Then open:
-- `http://127.0.0.1:4173/index.html`
-- `http://127.0.0.1:4173/prediction.html?id=sam-altman-2024-01-18-wef-001`
+Open <http://127.0.0.1:4173/>. Use the navigation links to browse all four pages.

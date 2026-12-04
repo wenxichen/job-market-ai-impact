@@ -2,10 +2,12 @@
 """Consolidate topic_tags into a clean set of ~10 canonical categories."""
 
 import json
+import re
 from collections import Counter
+from pathlib import Path
 
 # Maps original (messy) tags → canonical tag. None = drop entirely.
-# Tags not in this map get used as-is (so canonical raw tags keep going through too).
+# Tags not in this map are converted to lowercase, hyphenated topic keys.
 TAG_MAP = {
     # ── Job Displacement ───────────────────────────────────
     "job displacement":     "job-displacement",
@@ -39,6 +41,7 @@ TAG_MAP = {
     "inequality":             "labor-market-shifts",
     "sectoral-shift":          "labor-market-shifts",
     "global":                  "labor-market-shifts",
+    "global labor market":     "global-labor-market",
     "labor-market":           "labor-market-shifts",
 
     # ── Skills & Retraining ─────────────────────────────────
@@ -78,38 +81,24 @@ TAG_MAP = {
     "hr-leaders":             None,
     "job-market":             None,
     "ai-jobs":                None,
-    "ai-adoption":            "ai-adoption",   # ensure canonical
     "generative-ai":          "automation-ai-exposure",
     "employment-projections": "future-work-policy",
     "occupational-analysis": "future-work-policy",
 }
 
-# Keep these raw tags as canonical (they're already clean)
-ALLOWED = {
-    "job-displacement",
-    "job-transformation",
-    "automation-ai-exposure",
-    "productivity-augmentation",
-    "job-creation",
-    "labor-market-shifts",
-    "skills-retraining",
-    "ai-adoption",
-    "future-work-policy",
-    "global-labor-market",
-    "agi-superintelligence",
-}
-
 def remap(tags):
     result = []
     for t in tags:
-        mapped = TAG_MAP.get(t, t)  # not in map → keep as-is
+        mapped = TAG_MAP.get(t, t)
         if mapped is None:
             continue                # drop meta tags
-        if mapped not in result:
+        mapped = re.sub(r"[^a-z0-9]+", "-", mapped.lower()).strip("-")
+        if mapped and mapped not in result:
             result.append(mapped)
     return result
 
-with open("predictions.json") as f:
+entries_path = Path(__file__).with_name("entries.json")
+with entries_path.open(encoding="utf-8") as f:
     data = json.load(f)
 
 changes = []
@@ -120,21 +109,16 @@ for pred in data:
         changes.append((pred["id"], old, new))
     pred["topic_tags"] = new
 
-print(f"Updated {len(changes)} predictions:\n")
+print(f"Updated {len(changes)} entries:\n")
 for cid, old, new in changes:
     print(f"  {cid}")
     print(f"    before: {old}")
     print(f"    after:  {new}")
     print()
 
-# Rewrite as canonical tag, not raw
-SYNONYM_MAP_INVERSE = {v: v for v in ALLOWED}  # canonical → canonical (no-op)
-def canonical_tag(tag):
-    """Return the canonical key for a tag, or the tag itself if already canonical."""
-    return TAG_MAP.get(tag, tag)  # if not remapped, return original
-
-with open("predictions.json", "w") as f:
+with entries_path.open("w", encoding="utf-8") as f:
     json.dump(data, f, indent=2, ensure_ascii=False)
+    f.write("\n")
 
 all_tags = Counter()
 for pred in data:

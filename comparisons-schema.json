@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AI job market comparisons",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["id", "title", "prediction_id", "claim", "resolution_criteria", "evidence", "status", "reviewed_at"],
+    "properties": {
+      "id": { "type": "string", "minLength": 1 },
+      "title": { "type": "string", "minLength": 1 },
+      "prediction_id": { "type": "string" },
+      "prediction_metric_id": { "type": "string" },
+      "claim": { "type": "string" },
+      "resolution_criteria": { "type": "string" },
+      "evidence": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["entry_id", "relationship", "note"],
+          "properties": {
+            "entry_id": { "type": "string" },
+            "metric_id": { "type": "string" },
+            "relationship": { "enum": ["direct", "interim", "contextual"] },
+            "note": { "type": "string" }
+          }
+        }
+      },
+      "status": { "enum": ["still_open", "met", "missed", "insufficient_evidence"] },
+      "reviewed_at": { "type": "string", "format": "date" }
+    }
+  }
+}

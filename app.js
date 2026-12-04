@@ -1,379 +1,552 @@
-const SPEAKER_AVATARS = {
-  "Kristalina Georgieva": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Kristalina_Georgieva_Headshot.jpg",
-  "Gita Gopinath": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Gita_Gopinath_2025_%28cropped%29.jpg",
-  "António Guterres": "https://upload.wikimedia.org/wikipedia/commons/1/15/U.N._Secretary_General_Antonio_Guterres_%283x4_cropped_b%29.jpg",
-  "Arvind Krishna": "https://upload.wikimedia.org/wikipedia/commons/3/30/Arvind_Krishna_in_2025_%28cropped%29.jpg",
-  "Bill Gates": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Bill_Gates_at_the_European_Commission_-_P067383-987995_%28cropped%29_5.jpg",
-  "Dario Amodei": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Dario_Amodei_at_TechCrunch_Disrupt_2023_01_%28cropped%29.jpg",
-  "Elon Musk": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Elon_Musk_-_54820081119_%28cropped%29.jpg",
-  "Saadia Zahidi": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Saadia_Zahidi_cropped.jpg",
-  "Sam Altman": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Sam_Altman_TechCrunch_SF_2019_Day_2_Oct_3_%28cropped_3%29.jpg",
-  "Satya Nadella": "https://upload.wikimedia.org/wikipedia/commons/4/4f/MS-Exec-Nadella-Satya-2017-08-31-22_%28cropped%29.jpg",
-  "Ursula von der Leyen": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Ursula_von_der_Leyen_2024.jpg",
-  "Anthropic research team": "https://upload.wikimedia.org/wikipedia/commons/7/78/Anthropic_logo.svg",
-  "Anthropic": "https://upload.wikimedia.org/wikipedia/commons/7/78/Anthropic_logo.svg",
-  "Hadi Partovi": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/C_icon.svg/240px-C_icon.svg.png",
-  "Jensen Huang": "https://upload.wikimedia.org/wikipedia/commons/0/05/JensenHuangSC18.jpg",
-  "Gilbert Fossoun Houngbo": "https://upload.wikimedia.org/wikipedia/commons/1/15/U.N._Secretary_General_Antonio_Guterres_%283x4_cropped_b%29.jpg",
-  "Tyna Eloundou, Sam Manning, Pamela Mishkin, and Daniel Rock": "",
-  "Joseph Briggs and Devesh Kodnani": "",
-  "International Labour Organization": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/UN_Labour_Organization_logo.png/240px-UN_Labour_Organization_logo.png",
-  "World Economic Forum": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/World_Economic_Forum_logo.svg/240px-World_Economic_Forum_logo.svg.png",
-  "Challenger, Gray & Christmas": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Challegner_logo.svg/240px-Challegner_logo.svg.png",
-  "Oracle": "https://upload.wikimedia.org/wikipedia/commons/5/54/Oracle_logo.svg",
-  "GitLab": "https://upload.wikimedia.org/wikipedia/commons/a/a4/GitLab_logo.svg",
-  "Intuit": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Intuit_logo.svg",
-  "Meta Platforms": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Meta_Platforms_Logo.svg",
-  "Amazon": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg",
-  "Microsoft": "https://upload.wikimedia.org/wikipedia/commons/9/96/Microsoft_logo_%282012%29.svg",
-  "Cloudflare": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Cloudflare_logo.svg",
-  "Cisco Systems": "https://upload.wikimedia.org/wikipedia/commons/0/08/Cisco_logo.svg",
-  "Atlassian": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Atlassian_logo.svg",
-  "Dell Technologies": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Dell_logo.svg",
-  "Block": "https://upload.wikimedia.org/wikipedia/commons/2/26/Block_logo.svg",
-  "Snap": "https://upload.wikimedia.org/wikipedia/commons/4/47/Snapchat_logo.svg",
-  "General Motors": "https://upload.wikimedia.org/wikipedia/commons/8/86/General_Motors_logo.svg",
-  "IBM": "https://upload.wikimedia.org/wikipedia/commons/2/21/IBM_logo.svg",
+"use strict";
+
+const ENTRY_TYPES = ["prediction", "observation", "announcement"];
+const LABELS = {
+  prediction: "Prediction",
+  observation: "Observation",
+  announcement: "Announcement",
+  ceo: "CEO",
+  institution_leader: "Institution leader",
+  "job-displacement": "Job displacement",
+  "job-transformation": "Job transformation",
+  "automation-ai-exposure": "Automation & AI exposure",
+  "productivity-augmentation": "Productivity & augmentation",
+  "job-creation": "Job creation",
+  "labor-market-shifts": "Labor market shifts",
+  "skills-retraining": "Skills & retraining",
+  "ai-adoption": "AI adoption",
+  "future-work-policy": "Future of work & policy",
+  "global-labor-market": "Global labor market",
+  "agi-superintelligence": "AGI & superintelligence",
+  still_open: "Still open",
+  met: "Met",
+  missed: "Missed",
+  insufficient_evidence: "Insufficient evidence",
+  direct: "Direct evidence",
+  interim: "Interim reading",
+  contextual: "Related evidence",
 };
 
-const state = {
-  predictions: [],
-  filters: {
-    search: "",
-    speakerType: "",
-    topic: "",
-    geography: "",
-    predictionType: "",
-    year: "",
-    sort: "newest",
-    dataCategory: "",
-  },
-};
+const $ = (id) => document.getElementById(id);
+const numberFormat = new Intl.NumberFormat("en-US", { maximumFractionDigits: 2 });
+const dateFormatter = new Intl.DateTimeFormat("en-US", {
+  year: "numeric", month: "short", day: "numeric", timeZone: "UTC",
+});
+const monthFormatter = new Intl.DateTimeFormat("en-US", {
+  year: "numeric", month: "short", timeZone: "UTC",
+});
 
-const elements = {
-  stats: document.getElementById("stats"),
-  resultsCount: document.getElementById("resultsCount"),
-  activeFilters: document.getElementById("activeFilters"),
-  predictionsList: document.getElementById("predictionsList"),
-  template: document.getElementById("predictionCardTemplate"),
-  searchInput: document.getElementById("searchInput"),
-  speakerTypeFilter: document.getElementById("speakerTypeFilter"),
-  topicFilter: document.getElementById("topicFilter"),
-  geographyFilter: document.getElementById("geographyFilter"),
-  predictionTypeFilter: document.getElementById("predictionTypeFilter"),
-  yearFilter: document.getElementById("yearFilter"),
-  sortFilter: document.getElementById("sortFilter"),
-  dataCategoryFilter: document.getElementById("dataCategoryFilter"),
-  resetFilters: document.getElementById("resetFilters"),
-  filtersToggle: document.getElementById("filtersToggle"),
-  filtersPanel: document.getElementById("filtersPanel"),
-  applyFilters: document.getElementById("applyFilters"),
-};
-
-init();
-
-async function init() {
-  const response = await fetch("./predictions.json");
-  state.predictions = await response.json();
-  populateFilterOptions();
-  bindEvents();
-  render();
+function escapeHtml(value) {
+  return String(value ?? "").replace(/[&<>"']/g, (char) => ({
+    "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;",
+  })[char]);
 }
 
-function bindEvents() {
-  elements.searchInput.addEventListener("input", (event) => {
-    state.filters.search = event.target.value.trim().toLowerCase();
-    render();
-  });
-
-  [
-    [elements.speakerTypeFilter, "speakerType"],
-    [elements.topicFilter, "topic"],
-    [elements.geographyFilter, "geography"],
-    [elements.predictionTypeFilter, "predictionType"],
-    [elements.yearFilter, "year"],
-    [elements.sortFilter, "sort"],
-    [elements.dataCategoryFilter, "dataCategory"],
-  ].forEach(([element, key]) => {
-    element.addEventListener("change", (event) => {
-      state.filters[key] = event.target.value;
-      render();
-    });
-  });
-
-  elements.resetFilters.addEventListener("click", () => {
-    state.filters = {
-      search: "",
-      speakerType: "",
-      topic: "",
-      geography: "",
-      predictionType: "",
-      year: "",
-      sort: "newest",
-      dataCategory: "",
-    };
-
-    elements.searchInput.value = "";
-    elements.speakerTypeFilter.value = "";
-    elements.topicFilter.value = "";
-    elements.geographyFilter.value = "";
-    elements.predictionTypeFilter.value = "";
-    elements.yearFilter.value = "";
-    elements.sortFilter.value = "newest";
-    elements.dataCategoryFilter.value = "";
-    render();
-  });
-
-  if (elements.filtersToggle && elements.filtersPanel) {
-    elements.filtersToggle.addEventListener("click", () => {
-      const isOpen = elements.filtersPanel.classList.toggle("open");
-      elements.filtersToggle.setAttribute("aria-expanded", String(isOpen));
-    });
-
-    elements.applyFilters && elements.applyFilters.addEventListener("click", () => {
-      elements.filtersPanel.classList.remove("open");
-      elements.filtersToggle.setAttribute("aria-expanded", "false");
-    });
-  }
-}
-
-function populateFilterOptions() {
-  fillSelect(elements.speakerTypeFilter, uniqueValues(state.predictions.map((item) => item.speaker_type)));
-  fillSelect(elements.topicFilter, uniqueValues(state.predictions.flatMap((item) => item.topic_tags || [])));
-  fillSelect(elements.geographyFilter, uniqueValues(state.predictions.map((item) => item.geography_scope)));
-  fillSelect(elements.predictionTypeFilter, uniqueValues(state.predictions.map((item) => item.prediction_type)));
-  fillSelect(
-    elements.yearFilter,
-    uniqueValues(
-      state.predictions
-        .map((item) => String(item.date_made || "").slice(0, 4))
-        .filter(Boolean)
-    ).sort((a, b) => Number(b) - Number(a))
-  );
-  fillSelect(
-    elements.dataCategoryFilter,
-    uniqueValues(state.predictions.map((item) => item.data_category).filter(Boolean))
-  );
-}
-
-function fillSelect(element, values) {
-  values.forEach((value) => {
-    const option = document.createElement("option");
-    option.value = value;
-    option.textContent = humanize(value);
-    element.appendChild(option);
-  });
-}
-
-function uniqueValues(values) {
-  return [...new Set(values.filter(Boolean))].sort((a, b) => a.localeCompare(b));
-}
-
-function render() {
-  const filtered = getFilteredPredictions();
-  renderStats();
-  renderActiveFilters();
-  renderResults(filtered);
-}
-
-function renderStats() {
-  const totalPredictions = state.predictions.length;
-  const speakers = new Set(state.predictions.map((item) => item.speaker_name)).size;
-  const topics = new Set(state.predictions.flatMap((item) => item.topic_tags || [])).size;
-
-  // Count observed events vs predictions
-  const eventCount = state.predictions.filter((item) => (item.data_category || "").startsWith("observed")).length;
-  const predictionCount = totalPredictions - eventCount;
-
-  // Find most recent retrieved_at date across all entries
-  const retrievedDates = state.predictions
-    .map((item) => item.retrieved_at)
-    .filter(Boolean)
-    .map((d) => new Date(/^\d{4}-\d{2}-\d{2}$/.test(d) ? d + "T00:00:00" : d))
-    .filter((d) => !Number.isNaN(d.getTime()));
-  const mostRecent = retrievedDates.length
-    ? new Intl.DateTimeFormat("en-US", { year: "numeric", month: "short", day: "numeric" }).format(
-        new Date(Math.max(...retrievedDates))
-      )
-    : null;
-
-  elements.stats.innerHTML = "";
-  [
-    `${predictionCount} predictions`,
-    eventCount > 0 ? `${eventCount} observed events` : null,
-    `${speakers} speakers`,
-    `${topics} topics`,
-    mostRecent ? `Updated ${mostRecent}` : null,
-  ].forEach((label) => {
-    if (!label) return;
-    const pill = document.createElement("span");
-    pill.className = "stat-pill";
-    pill.textContent = label;
-    elements.stats.appendChild(pill);
-  });
-}
-
-function renderActiveFilters() {
-  elements.activeFilters.innerHTML = "";
-  const activeEntries = Object.entries(state.filters).filter(([key, value]) => value && !(key === "sort" && value === "newest"));
-
-  activeEntries.forEach(([key, value]) => {
-    const pill = document.createElement("span");
-    pill.className = "filter-pill";
-    pill.textContent = `${labelForFilter(key)}: ${humanize(value)}`;
-    elements.activeFilters.appendChild(pill);
-  });
-}
-
-function renderResults(items) {
-  elements.predictionsList.innerHTML = "";
-  elements.resultsCount.textContent = `${items.length} of ${state.predictions.length} entries shown`;
-
-  if (!items.length) {
-    const emptyState = document.createElement("div");
-    emptyState.className = "empty-state";
-    emptyState.textContent = "No entries match the current filters.";
-    elements.predictionsList.appendChild(emptyState);
-    return;
-  }
-
-  items.forEach((item) => {
-    const fragment = elements.template.content.cloneNode(true);
-
-    const avatarEl = fragment.querySelector(".speaker-avatar");
-    const avatarUrl = SPEAKER_AVATARS[item.speaker_name];
-    if (avatarUrl) {
-      avatarEl.src = avatarUrl;
-      avatarEl.alt = item.speaker_name;
-      avatarEl.onerror = function () {
-        this.style.display = "none";
-      };
-    } else {
-      avatarEl.src = "./default-avatar.jpg";
-      avatarEl.alt = item.speaker_name;
-    }
-
-    // Show EVENT badge for observed data, regular badge otherwise
-    const badgeType = fragment.querySelector(".badge-type");
-    if (item.data_category === "observed_layoffs") {
-      badgeType.textContent = "EVENT";
-      badgeType.style.background = "var(--accent)";
-      badgeType.style.color = "#fff";
-    } else {
-      badgeType.textContent = humanize(item.prediction_type);
-    }
-
-    fragment.querySelector(".badge-speaker").textContent = humanize(item.speaker_type);
-    fragment.querySelector(".prediction-text").textContent = item.prediction_text;
-    fragment.querySelector(".speaker-line").textContent = `${item.speaker_name}${item.organization ? ` — ${item.organization}` : ""}`;
-    fragment.querySelector(".date-line").textContent = `${formatDate(item.date_made)}${item.geography_scope ? ` • ${humanize(item.geography_scope)}` : ""}${item.time_horizon_text ? ` • ${item.time_horizon_text}` : ""}`;
-    fragment.querySelector(".source-quote").textContent = item.source_quote || item.prediction_text;
-    fragment.querySelector(".source-title").textContent = item.source_title;
-
-    const sourceLink = fragment.querySelector(".source-link");
-    sourceLink.href = item.source_url;
-
-    const detailLink = fragment.querySelector(".detail-link");
-    detailLink.href = `./prediction.html?id=${encodeURIComponent(item.id)}`;
-
-    const tagList = fragment.querySelector(".tag-list");
-    (item.topic_tags || []).forEach((tag) => {
-      const tagElement = document.createElement("span");
-      tagElement.className = "tag";
-      tagElement.textContent = humanize(tag);
-      tagList.appendChild(tagElement);
-    });
-
-    elements.predictionsList.appendChild(fragment);
-  });
-}
-
-function getFilteredPredictions() {
-  const filtered = [...state.predictions]
-    .filter((item) => matchesSearch(item, state.filters.search))
-    .filter((item) => !state.filters.speakerType || item.speaker_type === state.filters.speakerType)
-    .filter((item) => !state.filters.topic || (item.topic_tags || []).includes(item.topic))
-    .filter((item) => !state.filters.geography || item.geography_scope === state.filters.geography)
-    .filter((item) => !state.filters.predictionType || item.prediction_type === state.filters.predictionType)
-    .filter((item) => !state.filters.dataCategory || item.data_category === state.filters.dataCategory)
-    .filter((item) => !state.filters.year || String(item.date_made || "").startsWith(state.filters.year));
-
-  return filtered.sort((a, b) => {
-    if (state.filters.sort === "oldest") {
-      return String(a.date_made).localeCompare(String(b.date_made));
-    }
-
-    if (state.filters.sort === "speaker") {
-      return String(a.speaker_name).localeCompare(String(b.speaker_name));
-    }
-
-    return String(b.date_made).localeCompare(String(a.date_made));
-  });
-}
-
-function matchesSearch(item, query) {
-  if (!query) return true;
-
-  const haystack = [
-    item.speaker_name,
-    item.organization,
-    item.prediction_text,
-    item.source_title,
-    item.source_quote,
-    ...(item.topic_tags || []),
-  ]
-    .filter(Boolean)
-    .join(" ")
-    .toLowerCase();
-
-  return haystack.includes(query);
-}
-
-const DISPLAY_NAME = {
-  "job-displacement":          "Job Displacement",
-  "job-transformation":        "Job Transformation",
-  "automation-ai-exposure":    "Automation & AI Exposure",
-  "productivity-augmentation": "Productivity & Augmentation",
-  "job-creation":             "Job Creation",
-  "labor-market-shifts":       "Labor Market Shifts",
-  "skills-retraining":         "Skills & Retraining",
-  "ai-adoption":               "AI Adoption",
-  "future-work-policy":        "Future of Work & Policy",
-  "global labor market":       "Global Labor Market",
-  "agi-superintelligence":      "AGI & Superintelligence",
-  "observed":                 "Observed Event",
-  "observed_layoffs":         "Observed Event",
-  "prediction":               "Prediction",
-};
-
-function humanize(value) {
-  if (DISPLAY_NAME[value]) return DISPLAY_NAME[value];
-  return String(value)
-    .replace(/[-_]/g, " ")
-    .replace(/\b\w/g, (char) => char.toUpperCase())
-    .replace(/\bAI\b/g, "AI");
+function label(value) {
+  if (LABELS[value]) return LABELS[value];
+  return String(value || "").replace(/[_-]/g, " ").replace(/^\w/, (char) => char.toUpperCase());
 }
 
 function formatDate(value) {
   if (!value) return "Date not specified";
-  const date = new Date(`${value}T00:00:00`);
+  if (/^\d{4}$/.test(value)) return value;
+  const isMonth = /^\d{4}-\d{2}$/.test(value);
+  const fullDate = isMonth ? value + "-01" : value;
+  const date = new Date(fullDate + "T00:00:00Z");
   if (Number.isNaN(date.getTime())) return value;
-  return new Intl.DateTimeFormat("en-US", {
-    year: "numeric",
-    month: "short",
-    day: "numeric",
-  }).format(date);
+  return (isMonth ? monthFormatter : dateFormatter).format(date);
 }
 
-function labelForFilter(key) {
-  return {
-    search: "Search",
-    speakerType: "Speaker type",
-    topic: "Topic",
-    geography: "Geography",
-    predictionType: "Prediction type",
-    year: "Year",
-    sort: "Sort",
-    dataCategory: "Data category",
-  }[key] || key;
+function yearOf(date) {
+  return date ? date.slice(0, 4) : "";
 }
+
+function newestFirst(a, b) {
+  return (b.date_made || "").localeCompare(a.date_made || "");
+}
+
+function unique(values) {
+  return [...new Set(values.filter(Boolean))].sort((a, b) => label(a).localeCompare(label(b)));
+}
+
+function windowLabel(window) {
+  if (!window?.end) {
+    return window?.start ? "From " + formatDate(window.start) + " · no stated deadline" : "No stated deadline";
+  }
+  if (window.start && window.start !== window.end) {
+    return formatDate(window.start) + " – " + formatDate(window.end);
+  }
+  return "By " + formatDate(window.end);
+}
+
+function targetLabel(entry) {
+  return windowLabel(entry.target_window) + (entry.target_window?.derived ? " (derived)" : "");
+}
+
+function byline(entry) {
+  const organization = entry.organization;
+  return escapeHtml(entry.speaker_name) +
+    (organization && !entry.speaker_name.toLowerCase().includes(organization.toLowerCase()) ? " · " + escapeHtml(organization) : "");
+}
+
+function detailUrl(entry) {
+  return "prediction.html?id=" + encodeURIComponent(entry.id);
+}
+
+function archiveUrl(filters = {}) {
+  const query = new URLSearchParams(filters).toString();
+  return "archive.html" + (query ? "?" + query : "");
+}
+
+function kindBadge(type) {
+  return '<span class="kind kind-' + escapeHtml(type) + '">' + escapeHtml(label(type)) + '</span>';
+}
+
+function legend(types = ENTRY_TYPES) {
+  return types.map((type) =>
+    '<span class="legend-item"><span class="legend-dot dot-' + type + '" aria-hidden="true"></span>' +
+    escapeHtml(label(type)) + '</span>'
+  ).join("");
+}
+
+function sourceLink(source, linkText = source?.publisher) {
+  if (!source) return "";
+  const url = new URL(source.url);
+  if (!["http:", "https:"].includes(url.protocol)) return "";
+  return '<a href="' + escapeHtml(url.href) + '" target="_blank" rel="noopener noreferrer" title="' +
+    escapeHtml(source.title) + '">' + escapeHtml(linkText) + ' <span aria-hidden="true">↗</span></a>';
+}
+
+function sourceFor(entry, data, metric) {
+  return data.sourcesById.get(metric?.source_id || entry.citations[0]?.source_id);
+}
+
+function sourceLinks(entry, data, metric, includeDetail = true) {
+  const source = sourceFor(entry, data, metric);
+  return '<div class="source-links">' + sourceLink(source) +
+    (includeDetail ? '<a href="' + detailUrl(entry) + '">Entry details →</a>' : "") + '</div>';
+}
+
+function renderCitations(entry, data) {
+  return '<div class="citation-list">' + entry.citations.map((citation) => {
+    const source = data.sourcesById.get(citation.source_id);
+    const excerptLabel = { quote: "Quotation", paraphrase: "Paraphrase", unknown: "Archived excerpt" }[citation.excerpt_type];
+    return '<div class="citation">' + sourceLink(source, source?.title) +
+      '<p>' + escapeHtml(source?.publisher) + ' · ' + escapeHtml(label(source?.format)) +
+      ' · ' + escapeHtml(label(citation.relationship)) + ' source' +
+      (source?.published_at ? ' · Published ' + formatDate(source.published_at) : "") +
+      ' · Retrieved ' + formatDate(citation.retrieved_at) + '</p>' +
+      (citation.reported_title ? '<p>Original archive citation title: ' + escapeHtml(citation.reported_title) + '</p>' : "") +
+      (citation.excerpt ? '<p><strong>' + excerptLabel + ':</strong> ' + escapeHtml(citation.excerpt) + '</p>' : "") +
+      '</div>';
+  }).join("") + '</div>';
+}
+
+function renderTags(entry) {
+  return '<div class="tag-list">' + entry.topic_tags.map((tag) =>
+    '<a class="tag" href="' + escapeHtml(archiveUrl({ topic: tag })) + '">' + escapeHtml(label(tag)) + '</a>'
+  ).join("") + '</div>';
+}
+
+function metricValue(metric) {
+  const format = (value) => {
+    if (Math.abs(value) >= 1000000 && metric.unit === "jobs") return numberFormat.format(value / 1000000) + "M";
+    return numberFormat.format(value);
+  };
+  const value = typeof metric.value === "number" ? format(metric.value) :
+    format(metric.value.min) + "–" + format(metric.value.max);
+  if (metric.unit === "percent") return value + "%";
+  if (metric.unit === "percentage_points") return value + " pp";
+  return value;
+}
+
+function metricHeadline(metric) {
+  if (!metric) return "";
+  const suffix = ["percent", "percentage_points"].includes(metric.unit) ? "" :
+    '<span class="metric-unit"> ' + escapeHtml(metric.unit) + '</span>';
+  return '<p class="metric-value">' + escapeHtml(metricValue(metric)) + suffix + '</p>' +
+    '<p class="metric-name">' + escapeHtml(metric.name) + '</p>' +
+    '<p class="metric-context">' + escapeHtml(metric.geography) + ' · ' + escapeHtml(metric.period) + '</p>';
+}
+
+function metricById(entry, metricId) {
+  return (entry.metrics || []).find((metric) => metric.id === metricId);
+}
+
+function renderOverview(data, page) {
+  const count = (type) => data.entries.filter((entry) => entry.entry_type === type).length;
+  const items = page === "compare" ? [
+    [data.comparisons.length, "Curated comparisons"],
+    [count("prediction"), "Archived predictions"],
+    [data.entries.length, "Archive records"],
+    [data.sources.length, "Cited sources"],
+  ] : [
+    [data.entries.length, "Archive records"],
+    [count("prediction"), "Predictions"],
+    [count("observation"), "Observations"],
+    [count("announcement"), "Announcements"],
+  ];
+  $("overview").innerHTML = items.map(([value, text]) =>
+    '<div class="overview-item"><strong>' + numberFormat.format(value) + '</strong><span>' + text + '</span></div>'
+  ).join("");
+}
+
+function renderRangeComparison(predictionMetric, evidence, data) {
+  const interim = evidence.find((item) => item.relationship === "interim" || item.relationship === "direct");
+  if (!predictionMetric || !interim || predictionMetric.unit !== "percent" ||
+      typeof predictionMetric.value === "number") return "";
+  const actualMetric = metricById(data.entriesById.get(interim.entry_id), interim.metric_id);
+  if (!actualMetric || actualMetric.id !== predictionMetric.id || actualMetric.unit !== predictionMetric.unit ||
+      actualMetric.geography !== predictionMetric.geography || typeof actualMetric.value !== "number") return "";
+  const { min, max } = predictionMetric.value;
+  if (min < 0 || actualMetric.value < 0 || max <= 0) return "";
+  const ceiling = Math.ceil(Math.max(max, actualMetric.value) / 5) * 5;
+  const pct = (value) => (value / ceiling * 100).toFixed(3) + "%";
+  return '<div class="range-comparison"><figure>' +
+    '<figcaption>' + escapeHtml(actualMetric.name) + ' · ' + escapeHtml(actualMetric.period) + ': ' + escapeHtml(metricValue(actualMetric)) +
+    ' · Forecast range: ' + escapeHtml(metricValue(predictionMetric)) + '</figcaption>' +
+    '<div class="range-axis" aria-hidden="true" style="--start:' + pct(min) + ';--end:' + pct(max) + ';--actual:' +
+    pct(actualMetric.value) + '"><span class="range-band"></span><span class="range-dot"></span></div>' +
+    '<div class="range-ticks" aria-hidden="true"><span>0%</span><span>' + ceiling + '%</span></div>' +
+    '<div class="legend"><span class="legend-item"><span class="legend-dot dot-prediction"></span>Scenario range</span>' +
+    '<span class="legend-item"><span class="legend-dot dot-observation"></span>Observed reading</span></div></figure></div>';
+}
+
+function renderCompare(data) {
+  renderOverview(data, "compare");
+  $("comparisonList").innerHTML = data.comparisons.map((comparison) => {
+    const entry = data.entriesById.get(comparison.prediction_id);
+    const forecastMetric = metricById(entry, comparison.prediction_metric_id);
+    const evidence = comparison.evidence.map((item) => {
+      const observed = data.entriesById.get(item.entry_id);
+      const metric = metricById(observed, item.metric_id);
+      return '<div class="evidence-row"><span class="evidence-label evidence-label-' + escapeHtml(item.relationship) +
+        '">' + escapeHtml(label(item.relationship)) + '</span><p class="byline"><strong>' +
+        byline(observed) + '</strong> · ' + formatDate(observed.date_made) + '</p>' +
+        (metric ? metricHeadline(metric) : '<p class="claim-text">' + escapeHtml(observed.text) + '</p>') +
+        '<p class="evidence-note">' + escapeHtml(item.note) + '</p>' + sourceLinks(observed, data, metric) + '</div>';
+    }).join("");
+    return '<article class="comparison" id="comparison-' + escapeHtml(comparison.id) + '">' +
+      '<header class="comparison-header"><div><h3>' + escapeHtml(comparison.title) + '</h3>' +
+      '<p class="byline"><strong>' + byline(entry) + '</strong> · ' + formatDate(entry.date_made) + '</p></div>' +
+      '<span class="status status-' + escapeHtml(comparison.status) + '">' + escapeHtml(label(comparison.status)) + '</span></header>' +
+      '<div class="comparison-columns"><div class="compare-side forecast-side"><p class="side-heading">What was predicted</p>' +
+      metricHeadline(forecastMetric) + '<p class="claim-text">' + escapeHtml(comparison.claim) + '</p>' +
+      '<p class="target-caption">Target: ' + escapeHtml(targetLabel(entry)) + '</p>' +
+      sourceLinks(entry, data, forecastMetric) + '</div>' +
+      '<div class="compare-side evidence-side"><p class="side-heading">What we have observed</p>' +
+      (evidence || '<p class="evidence-note">No comparable evidence in the archive yet.</p>') + '</div></div>' +
+      renderRangeComparison(forecastMetric, comparison.evidence, data) +
+      '<div class="comparison-footer"><details open><summary>What would settle this forecast?</summary><p>' +
+      escapeHtml(comparison.resolution_criteria) + '</p></details><p class="review-date">Reviewed ' +
+      formatDate(comparison.reviewed_at) + '</p></div></article>';
+  }).join("") || '<p class="empty">No comparisons have been published yet.</p>';
+}
+
+function fillSelect(select, values) {
+  values.forEach((value) => {
+    const option = document.createElement("option");
+    option.value = value;
+    option.textContent = label(value);
+    select.appendChild(option);
+  });
+}
+
+function entryTime(entry) {
+  if (entry.entry_type === "prediction") return "Target: " + targetLabel(entry);
+  if (entry.observed_period?.as_stated) {
+    return (entry.entry_type === "announcement" ? "Announcement context: " : "Period: ") + entry.observed_period.as_stated;
+  }
+  return "";
+}
+
+function archiveEntry(entry, data) {
+  const time = entryTime(entry);
+  return '<article class="archive-entry"><div class="entry-identity">' + kindBadge(entry.entry_type) +
+    '<strong>' + escapeHtml(entry.speaker_name) + '</strong>' +
+    (entry.organization && entry.organization !== entry.speaker_name ? '<span class="muted">' + escapeHtml(entry.organization) + '</span>' : "") +
+    '<span class="muted">' + formatDate(entry.date_made) + '</span></div><div>' +
+    '<p class="archive-claim">' + escapeHtml(entry.text) + '</p>' +
+    (entry.context_note ? '<p class="evidence-note">' + escapeHtml(entry.context_note) + '</p>' : "") +
+    '<p class="entry-time">' + escapeHtml(entry.geography_scope) + (time ? " · " + escapeHtml(time) : "") + '</p>' +
+    renderTags(entry) + sourceLinks(entry, data) +
+    '<details><summary>Source details</summary>' + renderCitations(entry, data) + '</details></div></article>';
+}
+
+function renderArchive(data) {
+  const form = $("archiveFilters");
+  const search = $("searchInput");
+  const type = $("entryTypeFilter");
+  const topic = $("topicFilter");
+  const speaker = $("speakerTypeFilter");
+  const geography = $("geographyFilter");
+  const year = $("yearFilter");
+  const sort = $("sortFilter");
+  const params = new URLSearchParams(window.location.search);
+
+  fillSelect(type, ENTRY_TYPES);
+  fillSelect(topic, unique(data.entries.flatMap((entry) => entry.topic_tags)));
+  fillSelect(speaker, unique(data.entries.map((entry) => entry.speaker_type)));
+  fillSelect(geography, unique(data.entries.map((entry) => entry.geography_scope)));
+  fillSelect(year, unique(data.entries.map((entry) => yearOf(entry.date_made))).reverse());
+  const fields = [type, topic, speaker, geography, year, sort];
+  fields.forEach((field) => {
+    const value = params.get(field.name);
+    if (value && [...field.options].some((option) => option.value === value)) field.value = value;
+  });
+  search.value = params.get("q") || "";
+
+  const searchText = new Map(data.entries.map((entry) => [
+    entry.id,
+    [entry.text, entry.speaker_name, entry.organization, entry.geography_scope,
+      ...entry.topic_tags.map(label),
+      ...entry.citations.flatMap((citation) => {
+        const source = data.sourcesById.get(citation.source_id);
+        return [source?.title, source?.publisher, citation.excerpt];
+      })].filter(Boolean).join(" ").toLowerCase(),
+  ]));
+
+  function update() {
+    const query = search.value.trim().toLowerCase();
+    const entries = data.entries.filter((entry) =>
+      (!query || searchText.get(entry.id).includes(query)) &&
+      (!type.value || entry.entry_type === type.value) &&
+      (!topic.value || entry.topic_tags.includes(topic.value)) &&
+      (!speaker.value || entry.speaker_type === speaker.value) &&
+      (!geography.value || entry.geography_scope === geography.value) &&
+      (!year.value || yearOf(entry.date_made) === year.value)
+    );
+    const comparator = sort.value === "oldest" ? (a, b) => newestFirst(b, a) :
+      sort.value === "speaker" ? (a, b) => a.speaker_name.localeCompare(b.speaker_name) || newestFirst(a, b) : newestFirst;
+    entries.sort(comparator);
+    $("resultsCount").textContent = entries.length + " of " + data.entries.length + " records";
+    $("archiveList").innerHTML = entries.map((entry) => archiveEntry(entry, data)).join("") ||
+      '<p class="empty">No entries match the current filters.</p>';
+    const next = new URLSearchParams();
+    for (const [name, value] of new FormData(form)) {
+      if (value && !(name === "sort" && value === "newest")) next.set(name, value);
+    }
+    window.history.replaceState(null, "", archiveUrl(Object.fromEntries(next)));
+  }
+
+  form.addEventListener("submit", (event) => { event.preventDefault(); update(); });
+  form.addEventListener("change", update);
+  search.addEventListener("input", update);
+  form.addEventListener("reset", (event) => {
+    event.preventDefault();
+    search.value = "";
+    fields.forEach((field) => { field.selectedIndex = 0; });
+    update();
+  });
+  update();
+}
+
+function renderTimeline(data) {
+  const type = $("timelineType");
+  const topic = $("timelineTopic");
+  const buttons = [...document.querySelectorAll("[data-view]")];
+  let view = new URLSearchParams(window.location.search).get("view") === "expected" ? "expected" : "reported";
+  fillSelect(type, ENTRY_TYPES);
+  fillSelect(topic, unique(data.entries.flatMap((entry) => entry.topic_tags)));
+
+  function update() {
+    const byTarget = view === "expected";
+    $("timelineTypeField").hidden = byTarget;
+    buttons.forEach((button) => button.setAttribute("aria-pressed", String(button.dataset.view === view)));
+    $("timelineDescription").textContent = byTarget
+      ? "Forecasts grouped by the year their target window ends. Ranges retain their stated precision; derived dates are identified. Forecasts without an end date appear last."
+      : "Statements and reported events grouped by the date recorded in the archive. Month- and year-only dates retain their original precision.";
+    $("timelineLegend").innerHTML = legend(byTarget ? ["prediction"] : ENTRY_TYPES);
+
+    const entries = data.entries.filter((entry) =>
+      (byTarget ? entry.entry_type === "prediction" : !type.value || type.value === entry.entry_type) &&
+      (!topic.value || entry.topic_tags.includes(topic.value))
+    );
+    entries.sort((a, b) => {
+      if (!byTarget) return newestFirst(a, b);
+      const aEnd = a.target_window?.end || "9999";
+      const bEnd = b.target_window?.end || "9999";
+      return aEnd.localeCompare(bEnd) || newestFirst(a, b);
+    });
+
+    const groups = new Map();
+    for (const entry of entries) {
+      const year = yearOf(byTarget ? entry.target_window?.end : entry.date_made) ||
+        (byTarget ? "No stated deadline" : "Date not specified");
+      if (!groups.has(year)) groups.set(year, []);
+      groups.get(year).push(entry);
+    }
+    const groupId = (year) => "year-" + year.replaceAll(" ", "-").toLowerCase();
+    $("timelineCount").textContent = entries.length + (byTarget ? " predictions" : " records");
+    $("yearJump").innerHTML = [...groups.keys()].map((year) =>
+      '<a href="#' + escapeHtml(groupId(year)) + '">' + escapeHtml(year) + '</a>'
+    ).join("");
+    $("yearJump").hidden = !groups.size;
+    $("timelineList").innerHTML = [...groups.entries()].map(([year, group]) =>
+      '<section class="timeline-year" id="' + escapeHtml(groupId(year)) + '"><div class="year-heading"><h2>' +
+      escapeHtml(year) + '</h2><span class="muted">' + group.length + (group.length === 1 ? " record" : " records") +
+      '</span></div>' + group.map((entry) => {
+        const time = byTarget ? "Said " + formatDate(entry.date_made) + " · As stated: " + (entry.target_window?.as_stated || "Not specified") : entryTime(entry);
+        const date = byTarget ? targetLabel(entry) : formatDate(entry.date_made);
+        const headline = entry.sound_bite || entry.text;
+        const fullEntry = entry.sound_bite && entry.sound_bite !== entry.text ?
+          '<details class="timeline-details"><summary>Read full entry</summary><p class="timeline-text">' + escapeHtml(entry.text) + '</p>' +
+          (entry.context_note ? '<p class="evidence-note">' + escapeHtml(entry.context_note) + '</p>' : "") + '</details>' : "";
+        return '<article class="timeline-row"><div class="timeline-date">' + escapeHtml(date) + '</div>' +
+          '<div class="timeline-spine" aria-hidden="true"><span class="legend-dot dot-' + escapeHtml(entry.entry_type) + '"></span></div>' +
+          '<div class="timeline-card"><div class="row-meta">' + kindBadge(entry.entry_type) +
+          '<strong>' + byline(entry) + '</strong></div><h3 class="timeline-headline">' + escapeHtml(headline) + '</h3>' +
+          (time ? '<p class="entry-time">' + escapeHtml(time) + '</p>' : "") + fullEntry + sourceLinks(entry, data) +
+          '</div></article>';
+      }).join("") + '</section>'
+    ).join("") || '<p class="empty">No entries match the current filters.</p>';
+    const query = view === "expected" ? "?view=expected" : "";
+    const hash = window.location.hash;
+    const retainedHash = hash && document.getElementById(hash.slice(1)) ? hash : "";
+    window.history.replaceState(null, "", "timeline.html" + query + retainedHash);
+  }
+
+  buttons.forEach((button) => button.addEventListener("click", () => {
+    view = button.dataset.view;
+    update();
+  }));
+  type.addEventListener("change", update);
+  topic.addEventListener("change", update);
+  update();
+}
+
+function renderMetricCard(entry, metric, data) {
+  return '<article class="metric-card">' + kindBadge(entry.entry_type) + metricHeadline(metric) +
+    '<p class="metric-context">' + escapeHtml(metric.population) + '</p>' +
+    (metric.note ? '<p class="evidence-note">' + escapeHtml(metric.note) + '</p>' : "") +
+    sourceLinks(entry, data, metric) + '</article>';
+}
+
+function barSegment(count, max, kind, url, description) {
+  if (!count) return "";
+  return '<a class="bar-segment segment-' + kind + '" style="--width:' + (100 * count / max).toFixed(2) +
+    '%" href="' + escapeHtml(url) + '" title="' + escapeHtml(description) + '" aria-label="' + escapeHtml(description) + '"></a>';
+}
+
+function renderBarChart(container, items) {
+  const max = Math.max(1, ...items.map((item) => item.count));
+  container.innerHTML = items.map((item) =>
+    '<div class="chart-row"><a class="chart-label" href="' + escapeHtml(item.url) + '">' + escapeHtml(item.label) +
+    '</a><div class="bar-track">' + barSegment(item.count, max, item.kind, item.url, item.label + ": " + item.count + " records") +
+    '</div><span class="chart-value">' + item.count + '</span></div>'
+  ).join("");
+}
+
+function renderDashboard(data) {
+  renderOverview(data, "dashboard");
+  const observations = [...data.entries].filter((entry) => entry.entry_type !== "prediction").sort(newestFirst);
+  $("dashboardMetrics").innerHTML = observations.flatMap((entry) =>
+    (entry.metrics || []).map((metric) => renderMetricCard(entry, metric, data))
+  ).join("") || '<p class="empty">No structured economic indicators are available yet.</p>';
+
+  const years = unique(data.entries.map((entry) => yearOf(entry.date_made)));
+  const counts = years.map((year) => ({ year, entries: data.entries.filter((entry) => yearOf(entry.date_made) === year) }));
+  const max = Math.max(1, ...counts.map((group) => group.entries.length));
+  $("dashboardLegend").innerHTML = legend();
+  $("yearChart").innerHTML = counts.map(({ year, entries }) =>
+    '<div class="chart-row"><a class="chart-label" href="' + escapeHtml(archiveUrl({ year })) + '">' + year +
+    '</a><div class="bar-track">' + ENTRY_TYPES.map((type) => {
+      const count = entries.filter((entry) => entry.entry_type === type).length;
+      return barSegment(count, max, type, archiveUrl({ year, type }), year + " " + label(type) + ": " + count + " records");
+    }).join("") + '</div><span class="chart-value">' + entries.length + '</span></div>'
+  ).join("");
+
+  renderBarChart($("typeChart"), ENTRY_TYPES.map((type) => ({
+    label: label(type),
+    count: data.entries.filter((entry) => entry.entry_type === type).length,
+    kind: type, url: archiveUrl({ type }),
+  })));
+
+  const topicCounts = new Map();
+  for (const entry of data.entries) {
+    for (const topic of entry.topic_tags) topicCounts.set(topic, (topicCounts.get(topic) || 0) + 1);
+  }
+  renderBarChart($("topicChart"), [...topicCounts.entries()].sort((a, b) => b[1] - a[1]).map(([topic, count]) => ({
+    label: label(topic), count, kind: "topic", url: archiveUrl({ topic }),
+  })));
+}
+
+function renderDetail(data) {
+  const id = new URLSearchParams(window.location.search).get("id");
+  const entry = data.entriesById.get(id);
+  if (!entry) {
+    $("entryDetail").innerHTML = '<p class="empty">' + (id ? "Entry not found." : "No entry selected.") + '</p>';
+    return;
+  }
+  document.title = entry.speaker_name + " · AI Job Market Predictions";
+  const facts = [
+    ["Said or reported", formatDate(entry.date_made)],
+    ["Speaker type", label(entry.speaker_type)],
+    ["Geography", entry.geography_scope],
+    ["Affected group", entry.affected_group],
+    ...(entry.entry_type === "prediction" ? [["Target window", targetLabel(entry)], ["Horizon as stated", entry.target_window?.as_stated]] :
+      entry.observed_period ? [["Period as stated", entry.observed_period.as_stated]] : []),
+  ];
+  const comparisons = data.comparisons.filter((item) => item.prediction_id === id || item.evidence.some((evidence) => evidence.entry_id === id));
+  const related = data.entries.filter((item) => item.id !== id && item.speaker_name === entry.speaker_name).sort(newestFirst).slice(0, 4);
+
+  $("entryDetail").innerHTML = '<header class="detail-header">' + kindBadge(entry.entry_type) +
+    '<h1>' + escapeHtml(entry.text) + '</h1><p class="byline">' + byline(entry) + '</p>' + renderTags(entry) + '</header>' +
+    '<dl class="detail-facts">' + facts.filter(([, value]) => value).map(([name, value]) =>
+      '<div><dt>' + escapeHtml(name) + '</dt><dd>' + escapeHtml(value) + '</dd></div>'
+    ).join("") + '</dl>' +
+    (entry.context_note ? '<p class="context-box">' + escapeHtml(entry.context_note) + '</p>' : "") +
+    (entry.metrics?.length ? '<section><h2>Reported figures</h2><div class="metric-grid">' +
+      entry.metrics.map((metric) => renderMetricCard(entry, metric, data)).join("") + '</div></section>' : "") +
+    '<section><h2>Sources</h2>' + renderCitations(entry, data) + '</section>' +
+    (comparisons.length ? '<section><h2>Related comparisons</h2><ul class="related-list">' + comparisons.map((item) =>
+      '<li><a href="index.html#comparison-' + encodeURIComponent(item.id) + '">' + escapeHtml(item.title) + ' →</a></li>'
+    ).join("") + '</ul></section>' : "") +
+    (related.length ? '<section><h2>More from this speaker</h2><ul class="related-list">' + related.map((item) =>
+      '<li><a href="' + detailUrl(item) + '"><span class="muted">' + formatDate(item.date_made) + '</span><br />' +
+      escapeHtml(item.text) + '</a></li>'
+    ).join("") + '</ul></section>' : "");
+}
+
+async function loadData() {
+  const read = async (filename) => {
+    const response = await fetch(filename);
+    if (!response.ok) throw new Error("Could not load " + filename);
+    return response.json();
+  };
+  const [entries, sources, comparisons] = await Promise.all([
+    read("entries.json"), read("sources.json"), read("comparisons.json"),
+  ]);
+  return {
+    entries, sources, comparisons,
+    entriesById: new Map(entries.map((entry) => [entry.id, entry])),
+    sourcesById: new Map(sources.map((source) => [source.id, source])),
+  };
+}
+
+async function init() {
+  try {
+    const data = await loadData();
+    const latest = data.entries.flatMap((entry) => entry.citations.map((citation) => citation.retrieved_at)).filter(Boolean).sort().at(-1);
+    if (latest) {
+      $("lastUpdated").textContent = "Latest source retrieval: " + formatDate(latest);
+      if ($("pageMeta")) $("pageMeta").innerHTML = "Latest source retrieval<strong>" + formatDate(latest) + "</strong>";
+    }
+    const page = document.body.dataset.page;
+    const pages = { compare: renderCompare, timeline: renderTimeline, archive: renderArchive, dashboard: renderDashboard, detail: renderDetail };
+    pages[page](data);
+    $("pageContent").hidden = false;
+    if (window.location.hash) {
+      const target = document.getElementById(decodeURIComponent(window.location.hash.slice(1)));
+      if (target) target.scrollIntoView();
+    }
+  } catch (error) {
+    console.error(error);
+    $("loadError").textContent = "The archive could not be loaded. Try refreshing the page, or start the local HTTP server if you opened this file directly.";
+    $("loadError").hidden = false;
+  } finally {
+    $("loading").hidden = true;
+  }
+}
+
+init();

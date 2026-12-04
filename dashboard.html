@@ -1,390 +1,54 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Dashboard — AI Job Market Predictions</title>
-    <meta name="description" content="Visual overview of the AI job market predictions archive." />
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <header class="hero hero-compact">
-      <div class="container">
-        <nav style="display:flex;gap:16px;margin-bottom:16px;">
-          <a href="index.html" style="color:var(--muted);font-weight:600;text-decoration:none;">Archive</a>
-          <a href="timeline.html" style="color:var(--muted);font-weight:600;text-decoration:none;">Timeline</a>
-          <a href="dashboard.html" style="color:var(--accent);font-weight:600;text-decoration:none;">Dashboard</a>
-        </nav>
-        <p class="eyebrow">Visual overview</p>
-        <h1>Dashboard</h1>
-        <p class="lede">What the data says — at a glance.</p>
-      </div>
-    </header>
-
-    <main class="container" style="padding: 32px 0 64px;">
-      <!-- Top stat pills -->
-      <div class="stats" id="topStats" style="margin-bottom: 32px;"></div>
-
-      <div class="dashboard-grid">
-        <div class="card" style="padding:24px;">
-          <h2 style="margin:0 0 16px; font-size:1.1rem;">Topic Distribution</h2>
-          <div id="tagChart" class="bar-chart"></div>
-        </div>
-        <div class="card" style="padding:24px;">
-          <h2 style="margin:0 0 16px; font-size:1.1rem;">Speaker Types</h2>
-          <div class="type-chart">
-            <div id="speakerChart" class="donut-chart" aria-hidden="true"></div>
-            <div id="speakerLegend" class="type-list"></div>
-          </div>
-        </div>
-      </div>
-
-      <div class="card" style="padding:24px; margin-bottom:28px;">
-        <h2 style="margin:0 0 16px; font-size:1.1rem;">Predictions vs Events Over Time</h2>
-        <div id="timelineChart" class="timeline-bars"></div>
-        <div id="chartLegend" style="display:flex;gap:24px;margin-top:16px;font-size:0.8rem;font-weight:600;">
-          <div style="display:flex;align-items:center;gap:8px;">
-            <div style="width:14px;height:14px;background:var(--accent);border-radius:3px;"></div>
-            <span>Predictions</span>
-          </div>
-          <div style="display:flex;align-items:center;gap:8px;">
-            <div style="width:14px;height:14px;background:#e67e22;border-radius:3px;"></div>
-            <span>Observed Events</span>
-          </div>
-        </div>
-      </div>
-
-      <h2 style="margin:0 0 20px; font-size:1.3rem;">Speakers</h2>
-      <div id="speakerCards" class="card-grid speaker-grid"></div>
-    </main>
-
-    <script defer>
-    (async function () {
-      const SPEAKER_AVATARS = {
-        "Kristalina Georgieva": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Kristalina_Georgieva_Headshot.jpg",
-        "Gita Gopinath": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Gita_Gopinath_2025_%28cropped%29.jpg",
-        "António Guterres": "https://upload.wikimedia.org/wikipedia/commons/1/15/U.N._Secretary_General_Antonio_Guters_%283x4_cropped_b%29.jpg",
-        "Arvind Krishna": "https://upload.wikimedia.org/wikipedia/commons/3/30/Arvind_Krishna_in_2025_%28cropped%29.jpg",
-        "Bill Gates": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Bill_Gates_at_the_European_Commission_-_P067383-987995_%28cropped%29_5.jpg",
-        "Dario Amodei": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Dario_Amodei_at_TechCrunch_Disrupt_2023_01_%28cropped%29.jpg",
-        "Elon Musk": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Elon_Musk_-_54820081119_%28cropped%29.jpg",
-        "Saadia Zahidi": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Saadia_Zahidi_cropped.jpg",
-        "Sam Altman": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Sam_Altman_TechCrunch_SF_2019_Day_2_Oct_3_%28cropped_3%29.jpg",
-        "Satya Nadella": "https://upload.wikimedia.org/wikipedia/commons/4/4f/MS-Exec-Nadella-Satya-2017-08-31-22_%28cropped%29.jpg",
-        "Ursula von der Leyen": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Ursula_von_der_Leyen_2024.jpg",
-        "Jensen Huang": "https://upload.wikimedia.org/wikipedia/commons/0/05/JensenHuangSC18.jpg",
-        "Anthropic research team": "https://upload.wikimedia.org/wikipedia/commons/7/78/Anthropic_logo.svg",
-        "Anthropic": "https://upload.wikimedia.org/wikipedia/commons/7/78/Anthropic_logo.svg",
-        "International Labour Organization": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/UN_Labour_Organization_logo.png/240px-UN_Labour_Organization_logo.png",
-        "World Economic Forum": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/World_Economic_Forum_logo.svg/240px-World_Economic_Forum_logo.svg.png",
-        "Oracle": "https://upload.wikimedia.org/wikipedia/commons/5/54/Oracle_logo.svg",
-        "GitLab": "https://upload.wikimedia.org/wikipedia/commons/a/a4/GitLab_logo.svg",
-        "Intuit": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Intuit_logo.svg",
-        "Meta Platforms": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Meta_Platforms_Logo.svg",
-        "Amazon": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg",
-        "Microsoft": "https://upload.wikimedia.org/wikipedia/commons/9/96/Microsoft_logo_%282012%29.svg",
-        "Cloudflare": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Cloudflare_logo.svg",
-        "Cisco Systems": "https://upload.wikimedia.org/wikipedia/commons/0/08/Cisco_logo.svg",
-        "Atlassian": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Atlassian_logo.svg",
-        "Dell Technologies": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Dell_logo.svg",
-        "Block": "https://upload.wikimedia.org/wikipedia/commons/2/26/Block_logo.svg",
-        "Snap": "https://upload.wikimedia.org/wikipedia/commons/4/47/Snapchat_logo.svg",
-        "General Motors": "https://upload.wikimedia.org/wikipedia/commons/8/86/General_Motors_logo.svg",
-        "IBM": "https://upload.wikimedia.org/wikipedia/commons/2/21/IBM_logo.svg",
-        "Challenger, Gray & Christmas": "",
-      };
-
-      const res = await fetch("predictions.json");
-      const predictions = await res.json();
-
-      const tagCount = {};
-      const typeCount = {};
-      const predsByYear = {};
-      const eventsByYear = {};
-      const speakers = {};
-      let predictionCount = 0;
-      let eventCount = 0;
-
-      predictions.forEach((prediction) => {
-        (prediction.topic_tags || []).forEach((tag) => {
-          tagCount[tag] = (tagCount[tag] || 0) + 1;
-        });
-
-        const speakerType = prediction.speaker_type || "unknown";
-        typeCount[speakerType] = (typeCount[speakerType] || 0) + 1;
-
-        const year = (prediction.date_made || "????").slice(0, 4);
-        if (year !== "????") {
-          if (prediction.data_category === "observed_layoffs") {
-            eventsByYear[year] = (eventsByYear[year] || 0) + 1;
-            eventCount++;
-          } else {
-            predsByYear[year] = (predsByYear[year] || 0) + 1;
-            predictionCount++;
-          }
-        }
-
-        const key = (prediction.speaker_name || "").toLowerCase().replace(/\s+/g, "-");
-        if (!speakers[key]) {
-          speakers[key] = {
-            name: prediction.speaker_name,
-            org: prediction.organization || "",
-            type: speakerType,
-            earliest: prediction.date_made,
-          };
-        }
-      });
-
-      const topTags = Object.entries(tagCount).sort((a, b) => b[1] - a[1]).slice(0, 10);
-      const allYears = [...new Set([...Object.keys(predsByYear), ...Object.keys(eventsByYear)])].sort();
-      const topicsCount = Object.keys(tagCount).length;
-
-      renderStats([
-        [`${predictionCount} predictions`, "stat-blue"],
-        [`${eventCount} observed events`, "stat-orange"],
-        [`${Object.keys(speakers).length} speakers`, "stat-green"],
-        [`${topicsCount} topics`, "stat-gold"],
-        [`${allYears.length} years of data`, "stat-violet"],
-      ]);
-
-      renderBars(document.getElementById("tagChart"), topTags);
-      renderDonut(typeCount);
-      renderSplitTimeline(allYears, predsByYear, eventsByYear);
-      renderSpeakers(Object.values(speakers));
-
-      function renderStats(items) {
-        const container = document.getElementById("topStats");
-        items.forEach(([label, className]) => {
-          const pill = document.createElement("span");
-          pill.className = `badge ${className}`;
-          pill.textContent = label;
-          container.appendChild(pill);
-        });
-      }
-
-      function renderBars(container, items) {
-        const max = Math.max(...items.map(([, count]) => count), 1);
-        items.forEach(([label, count]) => {
-          const row = document.createElement("div");
-          row.className = "bar-row";
-
-          const name = document.createElement("span");
-          name.className = "bar-label";
-          name.textContent = humanize(label);
-
-          const track = document.createElement("span");
-          track.className = "bar-track";
-
-          const bar = document.createElement("span");
-          bar.className = "bar-fill";
-          bar.style.width = `${Math.max((count / max) * 100, 7)}%`;
-          track.appendChild(bar);
-
-          const value = document.createElement("span");
-          value.className = "bar-value";
-          value.textContent = count;
-
-          row.append(name, track, value);
-          container.appendChild(row);
-        });
-      }
-
-      function renderDonut(counts) {
-        const entries = Object.entries(counts).sort((a, b) => b[1] - a[1]);
-        const totalCount = entries.reduce((sum, [, count]) => sum + count, 0);
-        const palette = ["#2151ff", "#db3a34", "#1a7a4a", "#b25a00", "#6a4bc3", "#087e8b", "#425466"];
-        let offset = 0;
-        const gradientParts = entries.map(([, count], index) => {
-          const start = offset;
-          offset += (count / totalCount) * 100;
-          return `${palette[index % palette.length]} ${start}% ${offset}%`;
-        });
-
-        document.getElementById("speakerChart").style.background =
-          `conic-gradient(${gradientParts.join(", ")})`;
-
-        const legend = document.getElementById("speakerLegend");
-        entries.forEach(([label, count], index) => {
-          const item = document.createElement("div");
-          item.className = "type-item";
-
-          const swatch = document.createElement("span");
-          swatch.className = "type-swatch";
-          swatch.style.background = palette[index % palette.length];
-
-          const text = document.createElement("span");
-          text.textContent = `${humanize(label)} (${count})`;
-
-          item.append(swatch, text);
-          legend.appendChild(item);
-        });
-      }
-
-      // Stacked bar: prediction bar (blue) on top, event bar (orange) below
-      function renderSplitTimeline(years, predsByYear, eventsByYear) {
-        const container = document.getElementById("timelineChart");
-        const maxCount = Math.max(
-          ...years.map((y) => (predsByYear[y] || 0) + (eventsByYear[y] || 0)),
-          1
-        );
-        const maxBarHeight = 150;
-
-        years.forEach((year) => {
-          const preds = predsByYear[year] || 0;
-          const events = eventsByYear[year] || 0;
-
-          const item = document.createElement("div");
-          item.className = "timeline-bar-item";
-          item.style.display = "flex";
-          item.style.flexDirection = "column";
-          item.style.alignItems = "center";
-          item.style.gap = "4px";
-
-          const barGroup = document.createElement("div");
-          barGroup.style.display = "flex";
-          barGroup.style.flexDirection = "column-reverse";
-          barGroup.style.alignItems = "center";
-          barGroup.style.gap = "3px";
-          barGroup.style.height = `${maxBarHeight}px`;
-          barGroup.style.justifyContent = "flex-end";
-
-          if (preds > 0) {
-            const predBar = document.createElement("div");
-            predBar.style.width = "32px";
-            predBar.style.height = `${Math.max((preds / maxCount) * maxBarHeight, 6)}px`;
-            predBar.style.background = "var(--accent)";
-            predBar.style.borderRadius = "3px 3px 0 0";
-            predBar.title = `${year}: ${preds} prediction${preds !== 1 ? "s" : ""}`;
-            barGroup.appendChild(predBar);
-          }
-
-          if (events > 0) {
-            const eventBar = document.createElement("div");
-            eventBar.style.width = "32px";
-            eventBar.style.height = `${Math.max((events / maxCount) * maxBarHeight, 6)}px`;
-            eventBar.style.background = "#e67e22";
-            eventBar.style.borderRadius = "3px 3px 0 0";
-            eventBar.title = `${year}: ${events} event${events !== 1 ? "s" : ""}`;
-            barGroup.appendChild(eventBar);
-          }
-
-          if (preds === 0 && events === 0) {
-            const emptyBar = document.createElement("div");
-            emptyBar.style.width = "32px";
-            emptyBar.style.height = "6px";
-            emptyBar.style.background = "var(--border)";
-            emptyBar.style.borderRadius = "3px";
-            barGroup.appendChild(emptyBar);
-          }
-
-          const label = document.createElement("span");
-          label.className = "timeline-bar-label";
-          label.textContent = year;
-          label.style.marginTop = "6px";
-          label.style.fontSize = "0.75rem";
-          label.style.color = "var(--muted)";
-
-          item.append(barGroup, label);
-          container.appendChild(item);
-        });
-      }
-
-      function renderSpeakers(speakerList) {
-        const container = document.getElementById("speakerCards");
-        speakerList
-          .sort((a, b) => String(a.name).localeCompare(String(b.name)))
-          .forEach((speaker) => {
-            const card = document.createElement("article");
-            card.className = "card speaker-card";
-
-            const header = document.createElement("div");
-            header.className = "speaker-card-header";
-
-            const copy = document.createElement("div");
-            copy.className = "speaker-card-copy";
-
-            const name = document.createElement("div");
-            name.className = "speaker-name";
-            name.textContent = speaker.name || "Unknown speaker";
-
-            const org = document.createElement("div");
-            org.className = "speaker-org";
-            org.textContent = speaker.org || "Not specified";
-
-            copy.append(name, org);
-            header.append(createSpeakerAvatar(speaker.name), copy);
-
-            const pills = document.createElement("div");
-            pills.className = "speaker-pills";
-
-            const type = document.createElement("span");
-            type.className = "badge badge-speaker";
-            type.textContent = labelSpeakerType(speaker.type);
-            pills.appendChild(type);
-
-            if (speaker.earliest) {
-              const year = document.createElement("span");
-              year.className = "badge stat-gold";
-              year.textContent = speaker.earliest.slice(0, 4);
-              pills.appendChild(year);
-            }
-
-            card.append(header, pills);
-            container.appendChild(card);
-          });
-      }
-
-      function createSpeakerAvatar(name) {
-        const avatarUrl = SPEAKER_AVATARS[name];
-        if (!avatarUrl) return createInitialsAvatar(name);
-
-        const avatar = createInitialsAvatar(name);
-        const image = new Image(56, 56);
-        image.className = "speaker-photo";
-        image.alt = name || "Speaker";
-        image.onload = () => { avatar.replaceWith(image); };
-        image.onerror = () => { image.remove(); };
-        image.src = avatarUrl;
-        return avatar;
-      }
-
-      function createInitialsAvatar(name) {
-        const initials = document.createElement("div");
-        initials.className = "speaker-initials";
-        initials.textContent = getInitials(name);
-        return initials;
-      }
-
-      function getInitials(name) {
-        return String(name || "?")
-          .split(/\s+/)
-          .filter(Boolean)
-          .map((word) => word[0])
-          .join("")
-          .slice(0, 2)
-          .toUpperCase();
-      }
-
-      function labelSpeakerType(type) {
-        return {
-          ceo: "CEO",
-          institution: "Institution",
-          economist: "Economist",
-          politician: "Politician",
-          researcher: "Researcher",
-          "institution-leader": "Institution Leader",
-          technologist: "Technologist",
-        }[type] || humanize(type || "unknown");
-      }
-
-      function humanize(value) {
-        return String(value)
-          .replace(/[-_]/g, " ")
-          .replace(/\b\w/g, (char) => char.toUpperCase());
-      }
-    })();
-    </script>
-    <footer class="page-footer"><span class="last-updated" data-last-updated hidden></span></footer>
-    <script src="last-updated.js" defer></script>
-  </body>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Explore the available labor-market indicators and the trends in this archive. Each measure has its own population, time period, and source." />
+  <title>Dashboard · AI Job Market Predictions</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="app.js" defer></script>
+</head>
+<body data-page="dashboard">
+  <a href="#main" class="skip-link">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>AI Job Market<br /><small>Predictions &amp; evidence</small></span></a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html">Compare</a>
+        <a href="timeline.html">Timeline</a>
+        <a href="archive.html">Archive</a>
+        <a href="dashboard.html" aria-current="page">Dashboard</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="container">
+    <section class="page-intro">
+  <div><h1>What does the evidence show?</h1><p class="lede">Explore the available labor-market indicators and the trends in this archive. Each measure has its own population, time period, and source.</p></div>
+  <div class="intro-meta" id="pageMeta"></div>
+</section>
+    <div id="loadError" class="error-message" role="alert" hidden></div>
+    <p id="loading" class="loading" role="status">Loading archive…</p>
+    <div id="pageContent" hidden>
+<section class="overview-strip" id="overview" aria-label="Collection overview"></section>
+<section class="section">
+  <div class="section-heading"><div><h2>Selected economic indicators</h2><p>Individual readings from the archive. Their periods and definitions vary.</p></div></div>
+  <div class="metric-grid" id="dashboardMetrics"></div>
+</section>
+<section class="section">
+  <div class="section-heading"><div><h2>Explore the collection</h2><p>Counts of archived records, rather than counts of jobs or people affected.</p></div><a href="archive.html" class="text-link">Browse archive <span aria-hidden="true">→</span></a></div>
+  <div class="dashboard-grid">
+    <article class="chart-panel"><h3>Records by year</h3><div id="dashboardLegend" class="legend"></div><div id="yearChart" class="year-chart"></div></article>
+    <article class="chart-panel"><h3>Records by entry type</h3><div id="typeChart" class="bar-chart"></div></article>
+    <article class="chart-panel topic-panel"><h3>Topics covered</h3><p class="section-note">Entries may have more than one topic.</p><div id="topicChart" class="bar-chart"></div></article>
+  </div>
+</section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>AI Job Market Predictions</p>
+      <span id="lastUpdated"></span>
+    </div>
+  </footer>
+</body>
 </html>

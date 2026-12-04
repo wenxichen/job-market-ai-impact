@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AI job market source catalog",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["id", "title", "url", "publisher", "format", "published_at"],
+    "properties": {
+      "id": { "type": "string", "minLength": 1 },
+      "title": { "type": "string", "minLength": 1 },
+      "url": { "type": "string", "format": "uri", "pattern": "^https?://" },
+      "publisher": { "type": "string", "minLength": 1 },
+      "format": {
+        "enum": ["article", "report", "research", "press_release", "filing", "tracker", "blog", "interview", "podcast", "speech", "dataset", "social_post", "other"]
+      },
+      "published_at": { "$ref": "#/$defs/date" }
+    }
+  },
+  "$defs": {
+    "date": {
+      "type": ["string", "null"],
+      "pattern": "^[0-9]{4}(-[0-9]{2}(-[0-9]{2})?)?$"
+    }
+  }
+}

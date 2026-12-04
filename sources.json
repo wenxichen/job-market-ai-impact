@@ -1,0 +1,418 @@
+[
+  {
+    "id": "source-001",
+    "title": "AI Job Growth Statistics 2026: Jobs, Skills, and Wages",
+    "url": "https://www.index.dev/blog/ai-job-growth-statistics",
+    "publisher": "Index.dev",
+    "format": "article",
+    "published_at": null
+  },
+  {
+    "id": "source-002",
+    "title": "AI Impact on the Job Market in 2026: What the Data Shows",
+    "url": "https://www.secondtalent.com/resources/ai-impact-job-market-2026/",
+    "publisher": "SecondTalent",
+    "format": "article",
+    "published_at": null
+  },
+  {
+    "id": "source-003",
+    "title": "AI Job Disruption 2026 and Shifting Sectoral Risks",
+    "url": "https://economiclens.org/how-will-ai-disrupt-jobs-in-2026-sectoral-shifts-and-labor-market-risk/",
+    "publisher": "EconomicLens",
+    "format": "article",
+    "published_at": null
+  },
+  {
+    "id": "source-004",
+    "title": "AI will impact jobs in 2026, say 89% of HR leaders: CNBC survey",
+    "url": "https://www.cnbc.com/2025/11/14/ai-to-impact-89percent-of-jobs-next-year-cnbc-survey-finds.html",
+    "publisher": "CNBC",
+    "format": "article",
+    "published_at": null
+  },
+  {
+    "id": "source-005",
+    "title": "Nvidia CEO: You won't lose your job to AI—you'll 'lose your job to somebody who uses AI'",
+    "url": "https://www.cnbc.com/2025/05/28/nvidia-ceo-jensen-huang-youll-lose-your-job-to-somebody-who-uses-ai.html",
+    "publisher": "CNBC",
+    "format": "article",
+    "published_at": null
+  },
+  {
+    "id": "source-006",
+    "title": "AI impacts in BLS employment projections",
+    "url": "https://www.bls.gov/opub/ted/2025/ai-impacts-in-bls-employment-projections.htm",
+    "publisher": "U.S. Bureau of Labor Statistics",
+    "format": "report",
+    "published_at": null
+  },
+  {
+    "id": "source-007",
+    "title": "The Anthropic Economic Index",
+    "url": "https://www.anthropic.com/news/the-anthropic-economic-index",
+    "publisher": "Anthropic",
+    "format": "research",
+    "published_at": null
+  },
+  {
+    "id": "source-008",
+    "title": "The Future of Jobs Report 2025",
+    "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2025/",
+    "publisher": "World Economic Forum",
+    "format": "report",
+    "published_at": null
+  },
+  {
+    "id": "source-009",
+    "title": "The Future of Jobs Report 2025",
+    "url": "https://www.weforum.org/reports/the-future-of-jobs-report-2025",
+    "publisher": "World Economic Forum",
+    "format": "report",
+    "published_at": null
+  },
+  {
+    "id": "source-010",
+    "title": "How Will AI Affect the Global Workforce?",
+    "url": "https://www.goldmansachs.com/insights/articles/how-will-ai-affect-the-global-workforce",
+    "publisher": "Goldman Sachs",
+    "format": "report",
+    "published_at": null
+  },
+  {
+    "id": "source-011",
+    "title": "AI Job Displacement Statistics 2025-2030: 60+ Data Points",
+    "url": "https://almcorp.com/blog/ai-job-displacement-statistics/",
+    "publisher": "ALM",
+    "format": "article",
+    "published_at": null
+  },
+  {
+    "id": "source-012",
+    "title": "Elon Musk says AI will take all our jobs",
+    "url": "https://www.cnn.com/2024/05/23/tech/elon-musk-ai-your-job/",
+    "publisher": "CNN",
+    "format": "article",
+    "published_at": null
+  },
+  {
+    "id": "source-013",
+    "title": "From Sam Altman to António Guterres: Here's what 10 leaders said about AI at Davos 2024",
+    "url": "https://www.weforum.org/stories/2024/01/what-leaders-said-about-ai-at-davos-2024/",
+    "publisher": "World Economic Forum",
+    "format": "article",
+    "published_at": null
+  },
+  {
+    "id": "source-014",
+    "title": "Davos 2024: Sam Altman on the future of AI",
+    "url": "https://www.weforum.org/stories/2024/01/davos-2024-sam-altman-on-the-future-of-ai/",
+    "publisher": "World Economic Forum",
+    "format": "article",
+    "published_at": null
+  },
+  {
+    "id": "source-015",
+    "title": "OpenAI's Sam Altman says human-level AI is coming but will change world much less than we think",
+    "url": "https://www.cnbc.com/2024/01/16/openais-sam-altman-agi-coming-but-is-less-impactful-than-we-think.html",
+    "publisher": "CNBC",
+    "format": "article",
+    "published_at": null
+  },
+  {
+    "id": "source-016",
+    "title": "AI Will Transform the Global Economy. Let’s Make Sure It Benefits Humanity.",
+    "url": "https://www.imf.org/en/Blogs/Articles/2024/01/14/ai-will-transform-the-global-economy-lets-make-sure-it-benefits-humanity",
+    "publisher": "International Monetary Fund",
+    "format": "blog",
+    "published_at": null
+  },
+  {
+    "id": "source-017",
+    "title": "Elon Musk says AI will eventually create a situation where ‘no job is needed’",
+    "url": "https://www.cnbcafrica.com/2023/elon-musk-says-ai-will-eventually-create-a-situation-where-no-job-is-needed/",
+    "publisher": "CNBC Africa",
+    "format": "article",
+    "published_at": null
+  },
+  {
+    "id": "source-018",
+    "title": "AI tools like ChatGPT likely to complement jobs, not destroy them: ILO",
+    "url": "https://news.un.org/en/story/2023/08/1139972",
+    "publisher": "UN News",
+    "format": "article",
+    "published_at": null
+  },
+  {
+    "id": "source-019",
+    "title": "Bill Gates explains why we shouldn't be afraid of A.I.",
+    "url": "https://www.cnbc.com/2023/07/12/bill-gates-explains-why-we-shouldnt-be-afraid-of-ai.html",
+    "publisher": "CNBC",
+    "format": "article",
+    "published_at": null
+  },
+  {
+    "id": "source-020",
+    "title": "Microsoft CEO talks A.I. concerns and its impact on jobs, education",
+    "url": "https://www.cnbc.com/2023/05/17/microsoft-ceo-talks-ai-concerns-and-its-impact-on-jobs-education-.html",
+    "publisher": "CNBC",
+    "format": "article",
+    "published_at": null
+  },
+  {
+    "id": "source-021",
+    "title": "The future of jobs in the age of AI, sustainability and deglobalization",
+    "url": "https://www.weforum.org/stories/2023/05/future-of-jobs-in-the-age-of-ai-sustainability-and-deglobalization/",
+    "publisher": "World Economic Forum",
+    "format": "article",
+    "published_at": null
+  },
+  {
+    "id": "source-022",
+    "title": "IBM to pause hiring in plan to replace 7,800 jobs with AI, Bloomberg reports",
+    "url": "https://www.reuters.com/technology/ibm-pause-hiring-plans-replace-7800-jobs-with-ai-bloomberg-news-2023-05-01/",
+    "publisher": "Reuters",
+    "format": "article",
+    "published_at": null
+  },
+  {
+    "id": "source-023",
+    "title": "Future of Jobs Report 2023: Up to a Quarter of Jobs Expected to Change in Next Five Years",
+    "url": "https://www.weforum.org/press/2023/04/future-of-jobs-report-2023-up-to-a-quarter-of-jobs-expected-to-change-in-next-five-years/",
+    "publisher": "World Economic Forum",
+    "format": "press_release",
+    "published_at": null
+  },
+  {
+    "id": "source-024",
+    "title": "Generative AI could raise global GDP by 7%",
+    "url": "https://www.goldmansachs.com/insights/articles/generative-ai-could-raise-global-gdp-by-7-percent",
+    "publisher": "Goldman Sachs",
+    "format": "article",
+    "published_at": null
+  },
+  {
+    "id": "source-025",
+    "title": "AI layoffs tracker (Founder Reports)",
+    "url": "https://founderreports.com/ai-layoffs-tracker/",
+    "publisher": "Founder Reports",
+    "format": "tracker",
+    "published_at": null
+  },
+  {
+    "id": "source-026",
+    "title": "Oracle Annual Report / SEC Regulatory Filing",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001731750/2026/2026-01-01",
+    "publisher": "SEC EDGAR",
+    "format": "filing",
+    "published_at": null
+  },
+  {
+    "id": "source-027",
+    "title": "The running list of major tech layoffs in 2026 where employers cited AI",
+    "url": "https://techcrunch.com/2026/07/06/the-running-list-major-tech-layoffs-in-2026-where-employers-cited-ai/",
+    "publisher": "TechCrunch",
+    "format": "tracker",
+    "published_at": null
+  },
+  {
+    "id": "source-028",
+    "title": "2026 tech company layoffs",
+    "url": "https://www.informationweek.com/it-staffing-careers/2026-tech-company-layoffs",
+    "publisher": "InformationWeek",
+    "format": "tracker",
+    "published_at": null
+  },
+  {
+    "id": "source-029",
+    "title": "AI layoffs tracker",
+    "url": "https://programs.com/resources/ai-layoffs/",
+    "publisher": "Programs.com",
+    "format": "tracker",
+    "published_at": null
+  },
+  {
+    "id": "source-030",
+    "title": "Major tech layoffs in 2026 driven by AI restructuring",
+    "url": "https://www.artiverse.ca/major-tech-layoffs-in-2026-driven-by-ai-restructuring/",
+    "publisher": "Artiverse",
+    "format": "tracker",
+    "published_at": null
+  },
+  {
+    "id": "source-031",
+    "title": "Snap Layoffs 2026 (Intellizence)",
+    "url": "https://intellizence.com/insights/layoff-downsizing/major-companies-that-announced-mass-layoffs/",
+    "publisher": "Intellizence",
+    "format": "tracker",
+    "published_at": null
+  },
+  {
+    "id": "source-032",
+    "title": "GPTs are GPTs: An early look at the labor market impact potential of large language models",
+    "url": "https://openai.com/index/gpts-are-gpts/",
+    "publisher": "OpenAI",
+    "format": "research",
+    "published_at": null
+  },
+  {
+    "id": "source-033",
+    "title": "The AI layoff wave never arrived in 2026. Goldman says it's just delayed",
+    "url": "https://fortune.com/2026/11/16/why-no-ai-layoff-wave-goldman-sachs-outlook-recession-jobs",
+    "publisher": "Fortune",
+    "format": "article",
+    "published_at": null
+  },
+  {
+    "id": "source-034",
+    "title": "What job apocalypse? AI could add almost 2 million new jobs on net by 2030",
+    "url": "https://www.businessinsider.com/ai-effects-job-market-new-jobs-losses-2026-11",
+    "publisher": "Business Insider",
+    "format": "article",
+    "published_at": null
+  },
+  {
+    "id": "source-035",
+    "title": "AI Layoff Fears Linger Despite Data Center Revolt",
+    "url": "https://www.newsweek.com/ai-layoff-fears-persist-despite-data-center-backlash-12728903",
+    "publisher": "Newsweek",
+    "format": "article",
+    "published_at": null
+  },
+  {
+    "id": "source-036",
+    "title": "CEOs shift messaging around AI and layoffs",
+    "url": "https://www.axios.com/2026/08/20/ceos-shift-messaging-around-ai-and-layoffs",
+    "publisher": "Axios",
+    "format": "article",
+    "published_at": null
+  },
+  {
+    "id": "source-037",
+    "title": "Monday.com is the latest tech company to blame AI for layoffs — here are 20 others",
+    "url": "https://techcrunch.com/2026/07/25/the-running-list-major-tech-layoffs-in-2026-where-employers-cited-ai/",
+    "publisher": "TechCrunch",
+    "format": "tracker",
+    "published_at": null
+  },
+  {
+    "id": "source-038",
+    "title": "AI Layoffs Are Real: Who's Next and What to Do About It",
+    "url": "https://aibusinessweekly.net/p/ai-layoffs",
+    "publisher": "AI Business Weekly",
+    "format": "article",
+    "published_at": null
+  },
+  {
+    "id": "source-039",
+    "title": "Artificial Intelligence and the Economics of Adjustment",
+    "url": "https://www.imf.org/en/publications/fandd/issues/series/analytical-series/straight-talk-artificial-intelligence-and-the-economics-of-adjustment-dan-katz",
+    "publisher": "International Monetary Fund",
+    "format": "article",
+    "published_at": null
+  },
+  {
+    "id": "source-040",
+    "title": "OECD Employment Outlook 2026",
+    "url": "https://www.oecd.org/en/publications/oecd-employment-outlook-2026_7e710f54-en.html",
+    "publisher": "OECD",
+    "format": "report",
+    "published_at": null
+  },
+  {
+    "id": "source-041",
+    "title": "Artificial Intelligence and the Future of Entry-Level Work",
+    "url": "https://reports.weforum.org/docs/WEF_Artificial_Intelligence_and_the_Future_of_Entry_Level_Work_2026.pdf",
+    "publisher": "World Economic Forum",
+    "format": "report",
+    "published_at": null
+  },
+  {
+    "id": "source-042",
+    "title": "Two futures for jobs in an AI era — PwC 2026 AI Jobs Barometer",
+    "url": "https://www.pwc.com/gx/en/services/ai/ai-jobs-barometer.html",
+    "publisher": "PwC",
+    "format": "report",
+    "published_at": null
+  },
+  {
+    "id": "source-043",
+    "title": "Tracking the Impact of AI on the Labor Market",
+    "url": "https://budgetlab.yale.edu/research/tracking-impact-ai-labor-market",
+    "publisher": "The Budget Lab at Yale",
+    "format": "tracker",
+    "published_at": null
+  },
+  {
+    "id": "source-044",
+    "title": "How Will AI Affect the US Labor Market?",
+    "url": "https://www.goldmansachs.com/insights/articles/how-will-ai-affect-the-us-labor-market",
+    "publisher": "Goldman Sachs",
+    "format": "article",
+    "published_at": null
+  },
+  {
+    "id": "source-045",
+    "title": "Salesforce CEO Marc Benioff says AI won't kill entry-level jobs. He's hiring 1,000 new grads to prove it",
+    "url": "https://fortune.com/2026/04/27/salesforce-ceo-marc-benioff-hiring-1000-new-grads-ai-jobs",
+    "publisher": "Fortune",
+    "format": "article",
+    "published_at": null
+  },
+  {
+    "id": "source-046",
+    "title": "Chegg slashes 45% of workforce, blames 'new realities of AI'",
+    "url": "https://www.cnbc.com/2025/10/27/chegg-slashes-45percent-of-workforce-blames-new-realities-of-ai.html",
+    "publisher": "CNBC",
+    "format": "article",
+    "published_at": null
+  },
+  {
+    "id": "source-047",
+    "title": "U.S. Hiring Picks Up and Unemployment Falls",
+    "url": "https://www.nytimes.com/live/2026/11/06/business/jobs-report-stocks-market-economy",
+    "publisher": "The New York Times",
+    "format": "article",
+    "published_at": null
+  },
+  {
+    "id": "source-048",
+    "title": "AI cuts some Deutsche Bank corporate loan decisions to minutes",
+    "url": "https://www.reuters.com/business/finance/ai-cuts-some-deutsche-bank-corporate-loan-decisions-minutes-2026-10-26",
+    "publisher": "Reuters",
+    "format": "article",
+    "published_at": null
+  },
+  {
+    "id": "source-049",
+    "title": "Behind the Curtain: A white-collar bloodbath",
+    "url": "https://www.axios.com/2025/05/28/ai-jobs-white-collar-unemployment-anthropic",
+    "publisher": "Axios",
+    "format": "interview",
+    "published_at": "2025-05-28"
+  },
+  {
+    "id": "source-050",
+    "title": "No Widespread Displacement, but the AI Employment Gap for Young Workers Has Widened to 19%",
+    "url": "https://digitaleconomy.stanford.edu/news/canariesaug26/",
+    "publisher": "Stanford Digital Economy Lab",
+    "format": "research",
+    "published_at": "2026-08-12"
+  },
+  {
+    "id": "source-051",
+    "title": "Gartner Forecasts AI Will Drive a Net Increase of 1.7 Million Jobs by 2030",
+    "url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-10-gartner-forecasts-artificial-intelligence-will-drive-a-net-increase-of-1-7-million-jobs-by-2030",
+    "publisher": "Gartner",
+    "format": "press_release",
+    "published_at": "2026-11-10"
+  },
+  {
+    "id": "source-052",
+    "title": "The Employment Situation — October 2026",
+    "url": "https://www.bls.gov/news.release/archives/empsit_11062026.htm",
+    "publisher": "U.S. Bureau of Labor Statistics",
+    "format": "report",
+    "published_at": "2026-11-06"
+  }
+]

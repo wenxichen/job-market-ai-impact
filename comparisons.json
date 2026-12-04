@@ -1,0 +1,80 @@
+[
+  {
+    "id": "entry-level-white-collar",
+    "title": "Will AI eliminate half of entry-level white-collar jobs?",
+    "prediction_id": "dario-amodei-2025-05-28-cnbc-001",
+    "prediction_metric_id": "entry-level-loss",
+    "claim": "AI could eliminate half of entry-level white-collar jobs within one to five years.",
+    "resolution_criteria": "Track the number of entry-level white-collar jobs in a defined U.S. population against a baseline and determine how many were eliminated because of AI by the end of the stated five-year horizon. The interview does not provide a precise occupational definition or baseline.",
+    "evidence": [
+      {
+        "entry_id": "stanford-2026-08-canaries",
+        "relationship": "contextual",
+        "note": "The relative employment gap covers a narrower age group and a counterfactual comparison, so it cannot establish a 50% loss of entry-level jobs.",
+        "metric_id": "young-employment-gap"
+      }
+    ],
+    "status": "still_open",
+    "reviewed_at": "2026-12-03"
+  },
+  {
+    "id": "unemployment-scenario",
+    "title": "Has unemployment reached 10–20%?",
+    "prediction_id": "dario-amodei-2025-05-28-cnbc-001",
+    "prediction_metric_id": "unemployment",
+    "claim": "The same scenario could see U.S. unemployment reach 10–20% within one to five years.",
+    "resolution_criteria": "Monitor the U.S. unemployment rate over the window. Establish whether it enters the stated range, then investigate how much of the change is attributable to AI. The scenario gives no explicit probability.",
+    "evidence": [
+      {
+        "entry_id": "bls-2026-10-unemployment",
+        "relationship": "interim",
+        "note": "The October rate is below the scenario's range. The deadline is still open; aggregate unemployment alone cannot identify an AI effect.",
+        "metric_id": "unemployment"
+      }
+    ],
+    "status": "still_open",
+    "reviewed_at": "2026-12-03"
+  },
+  {
+    "id": "ibm-replacement",
+    "title": "Are IBM's back-office roles being replaced?",
+    "prediction_id": "arvind-krishna-2023-05-01-reuters-001",
+    "prediction_metric_id": "potential-replacements",
+    "claim": "IBM could replace approximately 7,800 roles with AI and automation, with a five-year horizon for the back-office estimate.",
+    "resolution_criteria": "Find company disclosures or comparable workforce records showing how many of the specified non-customer-facing roles were replaced by AI or automation within five years of the statement.",
+    "evidence": [
+      {
+        "entry_id": "ibm-2025-2026-workforce-reallocation",
+        "relationship": "contextual",
+        "note": "A secondary report puts U.S. job cuts in this range, but does not separately identify back-office roles replaced by automation. It cannot resolve Krishna's claim.",
+        "metric_id": "reported-cuts"
+      }
+    ],
+    "status": "still_open",
+    "reviewed_at": "2026-12-03"
+  },
+  {
+    "id": "net-jobs-2030",
+    "title": "Will AI create more jobs than it eliminates?",
+    "prediction_id": "gartner-2026-11-net-jobs",
+    "prediction_metric_id": "net-new-jobs",
+    "claim": "Gartner projects 10.6 million AI-created jobs and 8.9 million AI-displaced jobs globally by 2030.",
+    "resolution_criteria": "Compare cumulative global job creation and job losses attributable to AI over 2025–2030 using a methodology compatible with Gartner's definitions. Until a comparable measure exists, general employment and layoff indicators provide context only.",
+    "evidence": [
+      {
+        "entry_id": "bls-2026-10-unemployment",
+        "relationship": "contextual",
+        "note": "The U.S. monthly payroll increase includes every economic driver and is not the global cumulative net effect of AI.",
+        "metric_id": "payroll-change"
+      },
+      {
+        "entry_id": "challenger-2026-10-ai-cuts",
+        "relationship": "contextual",
+        "note": "These are announced U.S. cuts citing AI, not worldwide completed losses. They cannot be netted against payroll growth.",
+        "metric_id": "announced-ai-cuts"
+      }
+    ],
+    "status": "still_open",
+    "reviewed_at": "2026-12-03"
+  }
+]

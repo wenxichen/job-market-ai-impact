@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Search the full record of public predictions, reported observations, and announcements. Every entry links back to its source." />
+  <title>Archive · AI Job Market Predictions</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="app.js" defer></script>
+</head>
+<body data-page="archive">
+  <a href="#main" class="skip-link">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>AI Job Market<br /><small>Predictions &amp; evidence</small></span></a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html">Compare</a>
+        <a href="timeline.html">Timeline</a>
+        <a href="archive.html" aria-current="page">Archive</a>
+        <a href="dashboard.html">Dashboard</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="container">
+    <section class="page-intro">
+  <div><h1>Who said what, and when?</h1><p class="lede">Search the full record of public predictions, reported observations, and announcements. Every entry links back to its source.</p></div>
+  <div class="intro-meta" id="pageMeta"></div>
+</section>
+    <div id="loadError" class="error-message" role="alert" hidden></div>
+    <p id="loading" class="loading" role="status">Loading archive…</p>
+    <div id="pageContent" hidden>
+<section class="section archive-section">
+  <form id="archiveFilters" class="filter-panel" role="search">
+    <label class="field search-field"><span>Search the archive</span><input id="searchInput" name="q" type="search" placeholder="Search people, organizations, claims, or sources…" /></label>
+    <div class="filter-grid">
+      <label class="field"><span>Entry type</span><select id="entryTypeFilter" name="type"><option value="">All types</option></select></label>
+      <label class="field"><span>Topic</span><select id="topicFilter" name="topic"><option value="">All topics</option></select></label>
+      <label class="field"><span>Speaker type</span><select id="speakerTypeFilter" name="speaker"><option value="">All speaker types</option></select></label>
+      <label class="field"><span>Geography</span><select id="geographyFilter" name="geography"><option value="">All geographies</option></select></label>
+      <label class="field"><span>Year said or reported</span><select id="yearFilter" name="year"><option value="">All years</option></select></label>
+      <label class="field"><span>Sort</span><select id="sortFilter" name="sort"><option value="newest">Newest first</option><option value="oldest">Oldest first</option><option value="speaker">Speaker name</option></select></label>
+    </div>
+    <div class="filter-footer"><p id="resultsCount" aria-live="polite"></p><button type="reset" class="plain-button">Reset filters</button></div>
+  </form>
+  <div id="archiveList" class="archive-list" aria-live="polite"></div>
+</section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>AI Job Market Predictions</p>
+      <span id="lastUpdated"></span>
+    </div>
+  </footer>
+</body>
+</html>

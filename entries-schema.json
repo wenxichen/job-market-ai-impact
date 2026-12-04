@@ -1,0 +1,115 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AI job market entries",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["id", "entry_type", "text", "sound_bite", "speaker_name", "speaker_type", "organization", "country", "date_made", "topic_tags", "affected_group", "geography_scope", "citations"],
+    "properties": {
+      "id": { "type": "string", "minLength": 1 },
+      "entry_type": { "enum": ["prediction", "observation", "announcement"] },
+      "text": { "type": "string", "minLength": 1 },
+      "sound_bite": { "type": "string", "minLength": 1, "maxLength": 140, "description": "Concise editorial summary for the timeline; preserve the claim's scope and uncertainty, and do not present it as a verbatim quotation." },
+      "speaker_name": { "type": "string" },
+      "speaker_type": {
+        "enum": ["ceo", "politician", "economist", "researcher", "investor", "journalist", "institution", "institution_leader", "technologist", "other"]
+      },
+      "organization": { "type": "string" },
+      "country": { "type": "string" },
+      "date_made": { "$ref": "#/$defs/date" },
+      "topic_tags": {
+        "type": "array",
+        "items": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+        "uniqueItems": true
+      },
+      "affected_group": { "type": "string" },
+      "geography_scope": { "type": "string" },
+      "forecast_type": { "enum": ["quantitative", "qualitative", "scenario", "time-bound", "directional", "mixed"] },
+      "target_window": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["start", "end", "as_stated", "derived"],
+        "properties": {
+          "start": { "$ref": "#/$defs/date" },
+          "end": { "$ref": "#/$defs/date" },
+          "as_stated": { "type": "string" },
+          "derived": { "type": "boolean" }
+        }
+      },
+      "observed_period": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["start", "end", "as_stated"],
+        "properties": {
+          "start": { "$ref": "#/$defs/date" },
+          "end": { "$ref": "#/$defs/date" },
+          "as_stated": { "type": "string" }
+        }
+      },
+      "time_horizon_text": { "type": "string" },
+      "metric_hint": { "type": "string" },
+      "citations": {
+        "type": "array",
+        "minItems": 1,
+        "items": { "$ref": "#/$defs/citation" }
+      },
+      "metrics": {
+        "type": "array",
+        "items": { "$ref": "#/$defs/metric" }
+      },
+      "context_note": { "type": "string" },
+      "notes": { "type": "string", "description": "Internal research notes" }
+    },
+    "allOf": [
+      {
+        "if": { "properties": { "entry_type": { "const": "prediction" } } },
+        "then": { "required": ["forecast_type", "target_window"], "not": { "required": ["observed_period"] } },
+        "else": { "not": { "anyOf": [{ "required": ["target_window"] }, { "required": ["forecast_type"] }] } }
+      }
+    ]
+  },
+  "$defs": {
+    "date": { "type": ["string", "null"], "pattern": "^[0-9]{4}(-[0-9]{2}(-[0-9]{2})?)?$" },
+    "citation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source_id", "excerpt", "excerpt_type", "relationship", "retrieved_at"],
+      "properties": {
+        "source_id": { "type": "string" },
+        "excerpt": { "type": "string" },
+        "excerpt_type": { "enum": ["quote", "paraphrase", "unknown"] },
+        "relationship": { "enum": ["primary", "secondary", "unknown"] },
+        "retrieved_at": { "type": "string", "format": "date" },
+        "reported_title": { "type": "string" }
+      }
+    },
+    "metric": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "name", "value", "unit", "population", "geography", "period", "source_id"],
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "value": {
+          "oneOf": [
+            { "type": "number" },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["min", "max"],
+              "properties": { "min": { "type": "number" }, "max": { "type": "number" } }
+            }
+          ]
+        },
+        "unit": { "type": "string" },
+        "population": { "type": "string" },
+        "geography": { "type": "string" },
+        "period": { "type": "string" },
+        "source_id": { "type": "string" },
+        "baseline": { "type": "string" },
+        "note": { "type": "string" }
+      }
+    }
+  }
+}

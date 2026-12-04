@@ -1,0 +1,2559 @@
+[
+  {
+    "id": "index-dev-2026-ai-jobs",
+    "entry_type": "observation",
+    "text": "AI specialist roles grew 176% in India and 151% in the UK. 39% of skills will become outdated by 2030. 77% of employers plan to upskill staff. 86% of businesses expect AI to transform operations by 2030. AI roles are growing 7x faster than any other category. AI-skilled workers command a 56% wage premium. 1 in 4 workers is exposed to generative AI. 72% of companies use AI in at least one function. 300 million jobs globally may be exposed to automation.",
+    "sound_bite": "AI specialist roles grew 176% in India and 151% in the UK.",
+    "speaker_name": "Index.dev Research",
+    "speaker_type": "institution",
+    "organization": "Index.dev",
+    "country": "International",
+    "date_made": "2026-01-01",
+    "topic_tags": [
+      "skills-retraining",
+      "labor-market-shifts",
+      "automation-ai-exposure"
+    ],
+    "affected_group": "global workforce",
+    "geography_scope": "global",
+    "time_horizon_text": "ongoing / 2030 horizon for skills transformation",
+    "metric_hint": "176%/151% AI role growth; 39% skills outdated; 56% wage premium; 72% AI adoption; 300M jobs exposed",
+    "citations": [
+      {
+        "source_id": "source-001",
+        "excerpt": "AI specialist roles grew 176% and 151% in India and the UK. 77% of employers plan to upskill their staff. 56% wage premium for AI-skilled workers. 1 in 4 workers is exposed to generative AI.",
+        "excerpt_type": "unknown",
+        "relationship": "secondary",
+        "retrieved_at": "2026-05-03"
+      }
+    ],
+    "notes": "Aggregated from multiple credible sources including WEF, McKinsey, IMF. Good summary statistics for 2026 context.",
+    "context_note": "Mixed summary of reported statistics and forward-looking estimates from several underlying sources."
+  },
+  {
+    "id": "secondtalent-2026-ai-impact",
+    "entry_type": "observation",
+    "text": "AI is reshaping the 2026 job market: roles that are repetitive, rules-based, and digitally mediated face the highest disruption risk (customer service, office support, media). New roles are emerging in AI oversight, prompt engineering, and human-AI collaboration. Skills demands are shifting toward AI literacy and digital communication.",
+    "sound_bite": "Routine digital work faces the highest disruption risk as AI oversight roles emerge.",
+    "speaker_name": "SecondTalent Research",
+    "speaker_type": "institution",
+    "organization": "SecondTalent",
+    "country": "United States",
+    "date_made": "2026-01-01",
+    "topic_tags": [
+      "labor-market-shifts",
+      "automation-ai-exposure",
+      "skills-retraining"
+    ],
+    "affected_group": "US workforce",
+    "geography_scope": "United States",
+    "time_horizon_text": "2026 and beyond",
+    "metric_hint": "qualitative assessment of highest-risk and fastest-growing roles",
+    "citations": [
+      {
+        "source_id": "source-002",
+        "excerpt": "AI is reshaping the 2026 job market: where roles are disappearing, where new ones are emerging, and what skills employers actually want now.",
+        "excerpt_type": "unknown",
+        "relationship": "secondary",
+        "retrieved_at": "2026-05-03"
+      }
+    ],
+    "notes": "Industry research aggregating labor market trends for 2026.",
+    "context_note": "Reported industry trends and directional expectations."
+  },
+  {
+    "id": "economiclens-2026-sectoral",
+    "entry_type": "observation",
+    "text": "AI job disruption in 2026 reflects rapid reallocation of tasks and skills rather than mass unemployment. Tech, financial services, and healthcare lead AI adoption. Customer service, office support, and media roles face the highest disruption risk. Labor demand is shifting toward AI-complementary skills.",
+    "sound_bite": "Report describes rapid task reallocation rather than mass unemployment.",
+    "speaker_name": "EconomicLens Research",
+    "speaker_type": "institution",
+    "organization": "EconomicLens",
+    "country": "International",
+    "date_made": "2026-01-01",
+    "topic_tags": [
+      "labor-market-shifts",
+      "automation-ai-exposure",
+      "ai-adoption",
+      "skills-retraining"
+    ],
+    "affected_group": "global workforce by sector",
+    "geography_scope": "global",
+    "time_horizon_text": "2026",
+    "metric_hint": "qualitative sector-level disruption risk assessment",
+    "citations": [
+      {
+        "source_id": "source-003",
+        "excerpt": "AI job disruption 2026 is not a story of sudden mass unemployment. Instead, it reflects a rapid reallocation of tasks, skills, and sectoral demand.",
+        "excerpt_type": "unknown",
+        "relationship": "secondary",
+        "retrieved_at": "2026-05-03"
+      }
+    ],
+    "notes": "EconomicLens analysis aligned with OECD and ILO frameworks on automation exposure.",
+    "context_note": "Reported industry trends and directional expectations."
+  },
+  {
+    "id": "cnbc-2025-workforce-council",
+    "entry_type": "prediction",
+    "text": "89% of senior HR leaders expect AI to impact jobs at their firms in the next 12 months (2026). 45% said AI will impact nearly half or more than half of all jobs. 67% said AI is already having an impact on jobs at their organizations.",
+    "sound_bite": "89% of surveyed HR leaders expect AI to affect jobs in 2026.",
+    "speaker_name": "CNBC Workforce Executive Council",
+    "speaker_type": "institution",
+    "organization": "CNBC",
+    "country": "United States",
+    "date_made": "2025-11-14",
+    "topic_tags": [
+      "ai-adoption",
+      "skills-retraining"
+    ],
+    "affected_group": "US workforce across surveyed companies",
+    "geography_scope": "United States",
+    "time_horizon_text": "next 12 months (2026)",
+    "metric_hint": "89% expect AI impact; 45% expect half+ of jobs affected; 67% already seeing impact",
+    "citations": [
+      {
+        "source_id": "source-004",
+        "excerpt": "89% of the senior leaders surveyed say AI will impact jobs next year.",
+        "excerpt_type": "unknown",
+        "relationship": "primary",
+        "retrieved_at": "2026-05-03"
+      }
+    ],
+    "notes": "CNBC flash survey of 21 senior HR leaders in the CNBC Workforce Executive Council.",
+    "context_note": "Survey expectations and reported current impacts; these are survey responses.",
+    "forecast_type": "mixed",
+    "target_window": {
+      "start": null,
+      "end": "2026-11-14",
+      "as_stated": "next 12 months (2026)",
+      "derived": true
+    }
+  },
+  {
+    "id": "dario-amodei-2025-05-28-cnbc-001",
+    "entry_type": "prediction",
+    "text": "AI could eliminate half of entry-level white-collar jobs and push unemployment to 10–20% within one to five years.",
+    "sound_bite": "AI could eliminate half of entry-level white-collar jobs and push unemployment to 10–20%.",
+    "speaker_name": "Dario Amodei",
+    "speaker_type": "ceo",
+    "organization": "Anthropic",
+    "country": "United States",
+    "date_made": "2025-05-28",
+    "topic_tags": [
+      "job-displacement",
+      "job-transformation"
+    ],
+    "affected_group": "entry-level white-collar workers",
+    "geography_scope": "United States",
+    "time_horizon_text": "within one to five years",
+    "metric_hint": "share of entry-level white-collar jobs eliminated; unemployment rate",
+    "citations": [
+      {
+        "source_id": "source-049",
+        "excerpt": "Amodei warned of a possible 50% reduction in entry-level white-collar jobs and unemployment reaching 10–20% over the following one to five years.",
+        "excerpt_type": "paraphrase",
+        "relationship": "primary",
+        "retrieved_at": "2026-12-03"
+      },
+      {
+        "source_id": "source-005",
+        "excerpt": "The tech could eliminate half of all entry-level white-collar jobs within the next one-to-five years, Anthropic CEO Dario Amodei told Axios on Wednesday. 'Cancer is cured, the economy grows at 10% a year, the budget is balanced — and 20% of people don't have jobs,' Amodei predicted.",
+        "excerpt_type": "unknown",
+        "relationship": "secondary",
+        "retrieved_at": "2026-05-07"
+      }
+    ],
+    "notes": "Secondary-source reproduction in CNBC of Amodei remarks attributed to Axios. Added because user specifically requested Anthropic CEO coverage.",
+    "forecast_type": "quantitative",
+    "target_window": {
+      "start": "2026-05-28",
+      "end": "2030-05-28",
+      "as_stated": "within one to five years",
+      "derived": true
+    },
+    "context_note": "A possible scenario described in the original Axios interview. The previous archive summary omitted the lower bound of the unemployment range.",
+    "metrics": [
+      {
+        "id": "entry-level-loss",
+        "name": "Entry-level white-collar jobs potentially eliminated",
+        "value": 50,
+        "unit": "percent",
+        "population": "Entry-level white-collar jobs",
+        "geography": "United States",
+        "period": "May 2026–May 2030",
+        "source_id": "source-049",
+        "note": "Possible scenario, not a probability."
+      },
+      {
+        "id": "unemployment",
+        "name": "Unemployment rate in the scenario",
+        "value": {
+          "min": 10,
+          "max": 20
+        },
+        "unit": "percent",
+        "population": "Labor force",
+        "geography": "United States",
+        "period": "May 2026–May 2030",
+        "source_id": "source-049",
+        "note": "Possible scenario, not a probability."
+      }
+    ]
+  },
+  {
+    "id": "jensen-huang-2025-05-28-cnbc-001",
+    "entry_type": "prediction",
+    "text": "Every job will be affected immediately by AI, but workers are more likely to lose jobs to people who use AI than to AI itself.",
+    "sound_bite": "Workers are more likely to lose jobs to AI-enabled peers than to AI itself.",
+    "speaker_name": "Jensen Huang",
+    "speaker_type": "ceo",
+    "organization": "Nvidia",
+    "country": "United States",
+    "date_made": "2025-05-28",
+    "topic_tags": [
+      "job-transformation",
+      "job-displacement",
+      "productivity-augmentation",
+      "ai-adoption"
+    ],
+    "affected_group": "general workforce",
+    "geography_scope": "global",
+    "time_horizon_text": "immediately",
+    "metric_hint": "share of jobs affected by AI adoption",
+    "citations": [
+      {
+        "source_id": "source-005",
+        "excerpt": "Every job will be affected, and immediately. It is unquestionable. You're not going to lose your job to an AI, but you're going to lose your job to someone who uses AI.",
+        "excerpt_type": "unknown",
+        "relationship": "secondary",
+        "retrieved_at": "2026-05-07"
+      }
+    ],
+    "notes": "CNBC coverage of Huang's remarks at the Milken Institute Global Conference 2025.",
+    "forecast_type": "qualitative",
+    "target_window": {
+      "start": null,
+      "end": null,
+      "as_stated": "immediately",
+      "derived": false
+    }
+  },
+  {
+    "id": "bls-2025-employment-projections",
+    "entry_type": "prediction",
+    "text": "Over the 2023-33 period, AI is expected to primarily affect occupations whose core tasks can be most easily replicated by Generative AI. Software development jobs are projected to grow 17.9%, while paralegal jobs grow only 1.2%. Credit analysts are projected to decline 3.9% and claims adjusters to decline 4.4% — the occupations most exposed to AI replacement.",
+    "sound_bite": "By 2033, software development jobs projected to grow 17.9%; credit analyst and claims adjuster roles shrink.",
+    "speaker_name": "U.S. Bureau of Labor Statistics",
+    "speaker_type": "institution",
+    "organization": "Bureau of Labor Statistics",
+    "country": "United States",
+    "date_made": "2025-03-11",
+    "topic_tags": [
+      "future-work-policy",
+      "automation-ai-exposure"
+    ],
+    "affected_group": "US labor market across occupations",
+    "geography_scope": "United States",
+    "time_horizon_text": "2023 to 2033",
+    "metric_hint": "software devs +17.9%; paralegals +1.2%; credit analysts -3.9%; claims adjusters -4.4%",
+    "citations": [
+      {
+        "source_id": "source-006",
+        "excerpt": "AI is expected to primarily affect occupations whose core tasks can be most easily replicated by Generative AI.",
+        "excerpt_type": "unknown",
+        "relationship": "primary",
+        "retrieved_at": "2026-05-03"
+      }
+    ],
+    "notes": "BLS Occupational Employment and Wage Statistics. Authoritative US government labor market data.",
+    "forecast_type": "mixed",
+    "target_window": {
+      "start": "2023",
+      "end": "2033",
+      "as_stated": "2023 to 2033",
+      "derived": false
+    }
+  },
+  {
+    "id": "anthropic-research-team-2025-02-10-anthropic-001",
+    "entry_type": "observation",
+    "text": "AI use currently leans more toward augmentation than automation, with 57% of observed usage categorized as augmentation versus 43% as automation.",
+    "sound_bite": "57% of observed Claude usage was augmentation; 43% was automation.",
+    "speaker_name": "Anthropic research team",
+    "speaker_type": "researcher",
+    "organization": "Anthropic",
+    "country": "United States",
+    "date_made": "2025-02-10",
+    "topic_tags": [
+      "productivity-augmentation",
+      "automation-ai-exposure",
+      "ai-adoption",
+      "job-transformation"
+    ],
+    "affected_group": "occupations represented in Claude usage data",
+    "geography_scope": "primarily US-mapped occupations",
+    "time_horizon_text": "current-state evidence for coming labor-market changes",
+    "metric_hint": "augmentation share vs automation share",
+    "citations": [
+      {
+        "source_id": "source-007",
+        "excerpt": "AI use leans more toward augmentation (57%) ... compared to automation (43%)",
+        "excerpt_type": "unknown",
+        "relationship": "primary",
+        "retrieved_at": "2026-05-07"
+      }
+    ],
+    "notes": "Primary Anthropic source. More observational than predictive, but directly relevant to labor-market direction.",
+    "context_note": "Observed Claude usage, not a measure of employment or all AI usage.",
+    "observed_period": {
+      "start": null,
+      "end": null,
+      "as_stated": "current-state evidence for coming labor-market changes"
+    },
+    "metrics": [
+      {
+        "id": "augmentation",
+        "name": "Augmentation share",
+        "value": 57,
+        "unit": "percent",
+        "population": "Claude usage in the Economic Index sample",
+        "geography": "primarily US-mapped occupations",
+        "period": "Reported February 2025",
+        "source_id": "source-007",
+        "note": "Product usage, not a measure of the workforce."
+      },
+      {
+        "id": "automation",
+        "name": "Automation share",
+        "value": 43,
+        "unit": "percent",
+        "population": "Claude usage in the Economic Index sample",
+        "geography": "primarily US-mapped occupations",
+        "period": "Reported February 2025",
+        "source_id": "source-007",
+        "note": "Product usage, not a measure of jobs replaced."
+      }
+    ]
+  },
+  {
+    "id": "anthropic-2025-02-10-anthropic-002",
+    "entry_type": "prediction",
+    "text": "AI systems will have a major impact on the ways people work in the coming years.",
+    "sound_bite": "AI systems will reshape how people work in the coming years.",
+    "speaker_name": "Anthropic",
+    "speaker_type": "institution",
+    "organization": "Anthropic",
+    "country": "United States",
+    "date_made": "2025-02-10",
+    "topic_tags": [
+      "job-transformation",
+      "future-work-policy",
+      "ai-adoption"
+    ],
+    "affected_group": "workers broadly",
+    "geography_scope": "global",
+    "time_horizon_text": "in the coming years",
+    "metric_hint": "qualitative directional impact",
+    "citations": [
+      {
+        "source_id": "source-007",
+        "excerpt": "In the coming years, AI systems will have a major impact on the ways people work.",
+        "excerpt_type": "unknown",
+        "relationship": "primary",
+        "retrieved_at": "2026-05-07",
+        "reported_title": "Introducing the Anthropic Economic Index"
+      }
+    ],
+    "notes": "Primary Anthropic statement about future work impact.",
+    "forecast_type": "qualitative",
+    "target_window": {
+      "start": null,
+      "end": null,
+      "as_stated": "in the coming years",
+      "derived": false
+    }
+  },
+  {
+    "id": "world-economic-forum-2025-01-07-foj-001",
+    "entry_type": "prediction",
+    "text": "Technological change and related macrotrends are expected to shape and transform the global labour market by 2030.",
+    "sound_bite": "Technology and macroeconomic trends are expected to transform global work by 2030.",
+    "speaker_name": "World Economic Forum",
+    "speaker_type": "institution",
+    "organization": "World Economic Forum",
+    "country": "International",
+    "date_made": "2025-01-07",
+    "topic_tags": [
+      "global-labor-market",
+      "job-transformation",
+      "skills-retraining"
+    ],
+    "affected_group": "global workforce",
+    "geography_scope": "global",
+    "time_horizon_text": "by 2030",
+    "metric_hint": "direction of labor-market transformation",
+    "citations": [
+      {
+        "source_id": "source-008",
+        "excerpt": "Technological change, geoeconomic fragmentation, economic uncertainty, demographic shifts and the green transition – individually and in combination are among the major drivers expected to shape and transform the global labour market by 2030.",
+        "excerpt_type": "unknown",
+        "relationship": "primary",
+        "retrieved_at": "2026-05-07"
+      }
+    ],
+    "notes": "Primary WEF report page.",
+    "forecast_type": "qualitative",
+    "target_window": {
+      "start": null,
+      "end": "2030",
+      "as_stated": "by 2030",
+      "derived": false
+    }
+  },
+  {
+    "id": "wfe-2025-future-of-jobs",
+    "entry_type": "prediction",
+    "text": "92 million roles are projected to be displaced by 2030, while 170 million new roles emerge — a net gain of 78 million jobs globally — driven by AI, automation, and related technological change.",
+    "sound_bite": "WEF projects 78 million net new jobs by 2030: 170 million created, 92 million displaced.",
+    "speaker_name": "World Economic Forum",
+    "speaker_type": "institution",
+    "organization": "World Economic Forum",
+    "country": "International / Switzerland",
+    "date_made": "2025-01-07",
+    "topic_tags": [
+      "future-work-policy",
+      "automation-ai-exposure",
+      "job-creation"
+    ],
+    "affected_group": "global workforce across 55 economies",
+    "geography_scope": "global",
+    "time_horizon_text": "2025 to 2030",
+    "metric_hint": "92 million displaced; 170 million new roles; net +78 million",
+    "citations": [
+      {
+        "source_id": "source-009",
+        "excerpt": "92 million roles are projected to be displaced by 2030, while 170 million new roles emerge — a net gain of 78 million jobs.",
+        "excerpt_type": "unknown",
+        "relationship": "primary",
+        "retrieved_at": "2026-05-03"
+      }
+    ],
+    "notes": "WEF Future of Jobs Report 2025. Survey of 1,000+ employers representing 14M+ workers across 55 economies.",
+    "forecast_type": "mixed",
+    "target_window": {
+      "start": "2025",
+      "end": "2030",
+      "as_stated": "2025 to 2030",
+      "derived": false
+    }
+  },
+  {
+    "id": "gs-2025-ai-workforce",
+    "entry_type": "prediction",
+    "text": "Generative AI could raise the level of labor productivity in the US and developed markets by around 15% when fully adopted. Baseline job displacement from AI is estimated at 6-7% of the workforce, with a possible range of 3-14% depending on adoption speed. Unemployment may rise 0.5 percentage points above trend during the AI transition period.",
+    "sound_bite": "Full AI adoption could lift productivity 15%, with 6–7% job displacement in the base case.",
+    "speaker_name": "Goldman Sachs Research",
+    "speaker_type": "institution",
+    "organization": "Goldman Sachs",
+    "country": "United States",
+    "date_made": "2025-01-01",
+    "topic_tags": [
+      "productivity-augmentation",
+      "job-displacement",
+      "labor-market-shifts",
+      "automation-ai-exposure"
+    ],
+    "affected_group": "US and developed-market workers",
+    "geography_scope": "United States",
+    "time_horizon_text": "transition period (displacement temporary, ~2 years)",
+    "metric_hint": "15% productivity boost; 6-7% baseline displacement (range 3-14%); +0.5pp unemployment during transition",
+    "citations": [
+      {
+        "source_id": "source-010",
+        "excerpt": "Generative AI will raise the level of labor productivity in the US and other developed markets by around 15% when fully adopted. The 6-7% estimate for job displacement from AI is the team's baseline assumption, but displacement rates could vary from 3% to 14%.",
+        "excerpt_type": "unknown",
+        "relationship": "primary",
+        "retrieved_at": "2026-05-03"
+      }
+    ],
+    "notes": "Goldman Sachs Research. Examined 800+ occupations. Authors: Joseph Briggs and Devesh Kodnani.",
+    "context_note": "The forecast is conditional on adoption. The original record had a target year of 2030, but the stated transition horizon does not specify an end date.",
+    "forecast_type": "mixed",
+    "target_window": {
+      "start": null,
+      "end": null,
+      "as_stated": "transition period (displacement temporary, ~2 years)",
+      "derived": false
+    }
+  },
+  {
+    "id": "alm-2025-job-displacement",
+    "entry_type": "prediction",
+    "text": "The IMF's 2024 assessment found roughly 40% of jobs globally face meaningful exposure to AI, rising to ~60% in high-income, digitized economies. WEF Future of Jobs Report 2025 projects 92 million roles displaced by 2030 vs. 170 million new roles — a net 78 million job gain globally.",
+    "sound_bite": "40% of global jobs face AI exposure; WEF projects 78 million net new jobs by 2030.",
+    "speaker_name": "ALM Intelligence",
+    "speaker_type": "institution",
+    "organization": "ALM Intelligence",
+    "country": "United States",
+    "date_made": "2025-01-01",
+    "topic_tags": [
+      "job-displacement",
+      "job-creation",
+      "labor-market-shifts"
+    ],
+    "affected_group": "global workforce",
+    "geography_scope": "global",
+    "time_horizon_text": "2025 to 2030",
+    "metric_hint": "40% global exposure; 60% in high-income countries; 92M displaced; 170M new; net +78M",
+    "citations": [
+      {
+        "source_id": "source-011",
+        "excerpt": "40% of jobs globally face meaningful exposure to AI capabilities — a figure that rises significantly in advanced, digitized economies. In high-income countries, the IMF puts the share closer to 60%.",
+        "excerpt_type": "unknown",
+        "relationship": "secondary",
+        "retrieved_at": "2026-05-03"
+      }
+    ],
+    "notes": "Comprehensive literature review drawing on WEF, Goldman Sachs, McKinsey, IMF, BLS, Brookings.",
+    "forecast_type": "mixed",
+    "target_window": {
+      "start": "2025",
+      "end": "2030",
+      "as_stated": "2025 to 2030",
+      "derived": false
+    }
+  },
+  {
+    "id": "elon-musk-2024-05-23-cnn-001",
+    "entry_type": "prediction",
+    "text": "AI will probably eliminate the need for most human jobs, making work optional and shifting society toward universal high income.",
+    "sound_bite": "AI will likely make most jobs unnecessary and work optional.",
+    "speaker_name": "Elon Musk",
+    "speaker_type": "ceo",
+    "organization": "Tesla, SpaceX, X, xAI",
+    "country": "United States",
+    "date_made": "2024-05-23",
+    "topic_tags": [
+      "job-displacement",
+      "future-work-policy",
+      "agi-superintelligence"
+    ],
+    "affected_group": "all workers",
+    "geography_scope": "global",
+    "time_horizon_text": "not specified",
+    "metric_hint": "qualitative labor-demand collapse",
+    "citations": [
+      {
+        "source_id": "source-012",
+        "excerpt": "Probably none of us will have a job. If you want to do a job that’s kinda like a hobby, you can do a job. But otherwise, AI and the robots will provide any goods and services that you want.",
+        "excerpt_type": "unknown",
+        "relationship": "secondary",
+        "retrieved_at": "2026-05-07"
+      }
+    ],
+    "notes": "CNN article with quote embedded in article structured data from VivaTech 2024 remarks.",
+    "forecast_type": "qualitative",
+    "target_window": {
+      "start": null,
+      "end": null,
+      "as_stated": "not specified",
+      "derived": false
+    }
+  },
+  {
+    "id": "gita-gopinath-2024-01-23-wef-001",
+    "entry_type": "prediction",
+    "text": "40% of the global workforce is exposed to AI; about half of that exposed share may benefit through higher productivity, while the other half may face lower wages or displacement.",
+    "sound_bite": "40% of global jobs face AI exposure; half of those may benefit, half may face disruption.",
+    "speaker_name": "Gita Gopinath",
+    "speaker_type": "economist",
+    "organization": "International Monetary Fund",
+    "country": "International",
+    "date_made": "2024-01-23",
+    "topic_tags": [
+      "job-displacement",
+      "labor-market-shifts",
+      "productivity-augmentation",
+      "global-labor-market"
+    ],
+    "affected_group": "global workforce",
+    "geography_scope": "global",
+    "time_horizon_text": "not specified",
+    "metric_hint": "AI exposure by occupation; wage effects; displacement",
+    "citations": [
+      {
+        "source_id": "source-013",
+        "excerpt": "Everybody agrees that this is transformational, with a lot of promise, but also risks associated with it. We have a new study that shows that 40% of the global workforce is exposed to AI – that doesn't mean it's a bad thing. Some fraction of that will benefit, it will raise their productivity, that fraction is about half of that 40%, and the other half will have a hard time, maybe lower wages, displacement and so on.",
+        "excerpt_type": "unknown",
+        "relationship": "secondary",
+        "retrieved_at": "2026-05-03"
+      }
+    ],
+    "notes": "Quote reproduced by World Economic Forum article summarizing Davos remarks.",
+    "forecast_type": "quantitative",
+    "target_window": {
+      "start": null,
+      "end": null,
+      "as_stated": "not specified",
+      "derived": false
+    }
+  },
+  {
+    "id": "ursula-von-der-leyen-2024-01-23-wef-001",
+    "entry_type": "prediction",
+    "text": "AI can boost productivity at unprecedented speed and should enhance human capabilities in everyday business activity.",
+    "sound_bite": "AI could accelerate productivity and amplify human capabilities.",
+    "speaker_name": "Ursula von der Leyen",
+    "speaker_type": "politician",
+    "organization": "European Commission",
+    "country": "EU",
+    "date_made": "2024-01-23",
+    "topic_tags": [
+      "productivity-augmentation",
+      "ai-adoption"
+    ],
+    "affected_group": "businesses and workers using AI",
+    "geography_scope": "EU",
+    "time_horizon_text": "not specified",
+    "metric_hint": "labor productivity; AI adoption by firms",
+    "citations": [
+      {
+        "source_id": "source-013",
+        "excerpt": "AI can boost productivity at unprecedented speed. First movers will be rewarded, and the global race is already on without any question. Our future competitiveness depends on AI adoption in our daily businesses, and Europe must up its game and show the way to responsible use of AI. That is AI that enhances human capabilities, improves productivity and serves society.",
+        "excerpt_type": "unknown",
+        "relationship": "secondary",
+        "retrieved_at": "2026-05-03"
+      }
+    ],
+    "notes": "Quote reproduced by World Economic Forum article summarizing Davos speech.",
+    "forecast_type": "qualitative",
+    "target_window": {
+      "start": null,
+      "end": null,
+      "as_stated": "not specified",
+      "derived": false
+    }
+  },
+  {
+    "id": "antonio-guterres-2024-01-23-wef-001",
+    "entry_type": "prediction",
+    "text": "Without guardrails and broader access, AI could deepen global inequality even as it delivers major benefits.",
+    "sound_bite": "AI could deepen global inequality without safeguards and broader access.",
+    "speaker_name": "António Guterres",
+    "speaker_type": "politician",
+    "organization": "United Nations",
+    "country": "International",
+    "date_made": "2024-01-23",
+    "topic_tags": [
+      "labor-market-shifts",
+      "future-work-policy",
+      "global-labor-market"
+    ],
+    "affected_group": "workers and developing economies",
+    "geography_scope": "global",
+    "time_horizon_text": "not specified",
+    "metric_hint": "distribution of AI benefits; inequality outcomes",
+    "citations": [
+      {
+        "source_id": "source-013",
+        "excerpt": "And we need a systematic effort to increase access to AI so that developing economies can benefit from its enormous potential. We need to bridge the digital divide instead of deepening it.",
+        "excerpt_type": "unknown",
+        "relationship": "secondary",
+        "retrieved_at": "2026-05-07"
+      }
+    ],
+    "notes": "Quote reproduced by World Economic Forum article summarizing Davos address. Framed here as a prediction about inequality impacts if access remains uneven.",
+    "forecast_type": "qualitative",
+    "target_window": {
+      "start": null,
+      "end": null,
+      "as_stated": "not specified",
+      "derived": false
+    }
+  },
+  {
+    "id": "gilbert-fossoun-houngbo-2024-01-23-wef-001",
+    "entry_type": "prediction",
+    "text": "AI will transform work rather than cause an employment apocalypse, with millions of jobs lost and millions created.",
+    "sound_bite": "AI will transform work, with millions of jobs created and millions lost.",
+    "speaker_name": "Gilbert Fossoun Houngbo",
+    "speaker_type": "institution_leader",
+    "organization": "International Labour Organization",
+    "country": "International",
+    "date_made": "2024-01-23",
+    "topic_tags": [
+      "job-creation",
+      "job-displacement",
+      "job-transformation",
+      "skills-retraining"
+    ],
+    "affected_group": "global workforce",
+    "geography_scope": "global",
+    "time_horizon_text": "not specified",
+    "metric_hint": "net employment change; reskilling needs",
+    "citations": [
+      {
+        "source_id": "source-013",
+        "excerpt": "We do not believe that AI is going to [cause] an employment apocalypse. Although it is true that millions of jobs are going to be lost and millions of jobs are going to be created, the augmentation side is the transformation side.",
+        "excerpt_type": "unknown",
+        "relationship": "secondary",
+        "retrieved_at": "2026-05-07"
+      }
+    ],
+    "notes": "Quote reproduced by World Economic Forum article summarizing Davos session remarks.",
+    "forecast_type": "qualitative",
+    "target_window": {
+      "start": null,
+      "end": null,
+      "as_stated": "not specified",
+      "derived": false
+    }
+  },
+  {
+    "id": "hadi-partovi-2024-01-23-wef-001",
+    "entry_type": "prediction",
+    "text": "For many desk jobs, the bigger risk is being displaced by another worker who knows how to use AI and can be two to three times as productive.",
+    "sound_bite": "Desk workers risk being displaced by AI-enabled peers who are two to three times as productive.",
+    "speaker_name": "Hadi Partovi",
+    "speaker_type": "ceo",
+    "organization": "Code.org",
+    "country": "United States",
+    "date_made": "2024-01-23",
+    "topic_tags": [
+      "job-displacement",
+      "job-transformation",
+      "skills-retraining",
+      "productivity-augmentation"
+    ],
+    "affected_group": "desk-job workers",
+    "geography_scope": "global",
+    "time_horizon_text": "not specified",
+    "metric_hint": "worker productivity differentials from AI adoption",
+    "citations": [
+      {
+        "source_id": "source-013",
+        "excerpt": "It's losing their job to somebody else who knows how to use AI. That is going to be a much greater displacement. It's not that the worker gets replaced by just a robot or a machine in most cases, especially for desk jobs, it's that some better educated or more modernly educated worker can do that job because they can be twice as productive or three times as productive.",
+        "excerpt_type": "unknown",
+        "relationship": "secondary",
+        "retrieved_at": "2026-05-07"
+      }
+    ],
+    "notes": "Quote reproduced by World Economic Forum article summarizing Davos session remarks.",
+    "forecast_type": "qualitative",
+    "target_window": {
+      "start": null,
+      "end": null,
+      "as_stated": "not specified",
+      "derived": false
+    }
+  },
+  {
+    "id": "sam-altman-2024-01-18-wef-001",
+    "entry_type": "prediction",
+    "text": "People’s jobs will shift upward toward higher-level decision-making, abstraction, and curation.",
+    "sound_bite": "Jobs will shift toward higher-level decisions, abstraction, and curation.",
+    "speaker_name": "Sam Altman",
+    "speaker_type": "ceo",
+    "organization": "OpenAI",
+    "country": "United States",
+    "date_made": "2024-01-18",
+    "topic_tags": [
+      "job-transformation",
+      "future-work-policy"
+    ],
+    "affected_group": "general workforce",
+    "geography_scope": "global",
+    "time_horizon_text": "over time",
+    "metric_hint": "task composition within occupations",
+    "citations": [
+      {
+        "source_id": "source-014",
+        "excerpt": "I think everyone's job will look a little bit more like that. We will all operate at a little bit higher of a level of abstraction. We will all have access to a lot more capability. We'll still make decisions. They may trend more towards curation over time, but we'll make decisions about what should happen in the world.",
+        "excerpt_type": "unknown",
+        "relationship": "secondary",
+        "retrieved_at": "2026-05-03"
+      }
+    ],
+    "notes": "Quote reproduced by World Economic Forum article summarizing Davos panel remarks.",
+    "forecast_type": "qualitative",
+    "target_window": {
+      "start": null,
+      "end": null,
+      "as_stated": "over time",
+      "derived": false
+    }
+  },
+  {
+    "id": "sam-altman-2024-01-16-cnbc-001",
+    "entry_type": "prediction",
+    "text": "Even if human-level AI arrives reasonably soon, it may change jobs much less dramatically than many people expect and function more as a productivity tool than a large-scale job destroyer.",
+    "sound_bite": "Even human-level AI may change jobs less dramatically than expected.",
+    "speaker_name": "Sam Altman",
+    "speaker_type": "ceo",
+    "organization": "OpenAI",
+    "country": "United States",
+    "date_made": "2024-01-16",
+    "topic_tags": [
+      "job-transformation",
+      "productivity-augmentation",
+      "agi-superintelligence"
+    ],
+    "affected_group": "workers broadly",
+    "geography_scope": "global",
+    "time_horizon_text": "reasonably close-ish future",
+    "metric_hint": "qualitative degree of labor-market disruption",
+    "citations": [
+      {
+        "source_id": "source-015",
+        "excerpt": "It will change the world much less than we all think and it will change jobs much less than we all think.",
+        "excerpt_type": "unknown",
+        "relationship": "secondary",
+        "retrieved_at": "2026-05-07"
+      }
+    ],
+    "notes": "CNBC coverage from Davos. Distinct from Altman's separate WEF quote about jobs shifting upward toward abstraction and curation.",
+    "forecast_type": "qualitative",
+    "target_window": {
+      "start": null,
+      "end": null,
+      "as_stated": "reasonably close-ish future",
+      "derived": false
+    }
+  },
+  {
+    "id": "kristalina-georgieva-2024-01-14-imf-001",
+    "entry_type": "prediction",
+    "text": "AI will affect almost 40 percent of jobs around the world, replacing some and complementing others.",
+    "sound_bite": "AI is expected to affect nearly 40% of global jobs.",
+    "speaker_name": "Kristalina Georgieva",
+    "speaker_type": "politician",
+    "organization": "International Monetary Fund",
+    "country": "International",
+    "date_made": "2024-01-14",
+    "topic_tags": [
+      "job-displacement",
+      "productivity-augmentation",
+      "global-labor-market"
+    ],
+    "affected_group": "global workforce",
+    "geography_scope": "global",
+    "time_horizon_text": "not specified",
+    "metric_hint": "share of jobs exposed to AI",
+    "citations": [
+      {
+        "source_id": "source-016",
+        "excerpt": "AI will affect almost 40 percent of jobs around the world, replacing some and complementing others.",
+        "excerpt_type": "unknown",
+        "relationship": "primary",
+        "retrieved_at": "2026-05-03"
+      }
+    ],
+    "notes": "Public IMF blog headline/subheadline quote.",
+    "forecast_type": "quantitative",
+    "target_window": {
+      "start": null,
+      "end": null,
+      "as_stated": "not specified",
+      "derived": false
+    }
+  },
+  {
+    "id": "elon-musk-2023-11-03-cnbcafrica-001",
+    "entry_type": "prediction",
+    "text": "AI will eventually create a situation where no job is needed because AI will be able to do everything, leaving work optional and mainly for personal satisfaction.",
+    "sound_bite": "AI will eventually make work optional.",
+    "speaker_name": "Elon Musk",
+    "speaker_type": "ceo",
+    "organization": "Tesla, SpaceX, X, xAI",
+    "country": "United States",
+    "date_made": "2023-11-03",
+    "topic_tags": [
+      "job-displacement",
+      "agi-superintelligence"
+    ],
+    "affected_group": "all workers",
+    "geography_scope": "global",
+    "time_horizon_text": "eventually",
+    "metric_hint": "qualitative end-state of labor demand",
+    "citations": [
+      {
+        "source_id": "source-017",
+        "excerpt": "It’s hard to say exactly what that moment is, but there will come a point where no job is needed. You can have a job if you wanted to have a job for personal satisfaction. But the AI would be able to do everything.",
+        "excerpt_type": "unknown",
+        "relationship": "secondary",
+        "retrieved_at": "2026-05-07"
+      }
+    ],
+    "notes": "CNBC Africa/CNBC coverage of Musk speaking with UK Prime Minister Rishi Sunak at the AI Safety Summit.",
+    "forecast_type": "qualitative",
+    "target_window": {
+      "start": null,
+      "end": null,
+      "as_stated": "eventually",
+      "derived": false
+    }
+  },
+  {
+    "id": "international-labour-organization-2023-08-22-unnews-001",
+    "entry_type": "prediction",
+    "text": "Generative AI is more likely to complement jobs than destroy them by automating some tasks rather than fully automating occupations.",
+    "sound_bite": "Generative AI is more likely to complement jobs than eliminate them.",
+    "speaker_name": "International Labour Organization",
+    "speaker_type": "institution",
+    "organization": "International Labour Organization",
+    "country": "International",
+    "date_made": "2023-08-22",
+    "topic_tags": [
+      "job-transformation",
+      "automation-ai-exposure",
+      "future-work-policy"
+    ],
+    "affected_group": "global workforce",
+    "geography_scope": "global",
+    "time_horizon_text": "not specified",
+    "metric_hint": "task automation within occupations",
+    "citations": [
+      {
+        "source_id": "source-018",
+        "excerpt": "As a result, the most important impact of the technology is likely to be of augmenting work – automating some tasks within an occupation while leaving time for other duties – as opposed to fully automating occupations.",
+        "excerpt_type": "unknown",
+        "relationship": "secondary",
+        "retrieved_at": "2026-05-07"
+      }
+    ],
+    "notes": "UN News coverage of an ILO report; institution-level forecast attributed to ILO researchers.",
+    "forecast_type": "qualitative",
+    "target_window": {
+      "start": null,
+      "end": null,
+      "as_stated": "not specified",
+      "derived": false
+    }
+  },
+  {
+    "id": "international-labour-organization-2023-08-22-unnews-002",
+    "entry_type": "prediction",
+    "text": "The automating effects of generative AI may expose 5.5% of total employment in richer countries versus around 0.4% in low-income countries.",
+    "sound_bite": "AI automation may expose 5.5% of jobs in richer countries versus 0.4% in low-income countries.",
+    "speaker_name": "International Labour Organization",
+    "speaker_type": "institution",
+    "organization": "International Labour Organization",
+    "country": "International",
+    "date_made": "2023-08-22",
+    "topic_tags": [
+      "automation-ai-exposure",
+      "labor-market-shifts",
+      "global-labor-market"
+    ],
+    "affected_group": "workers in richer and low-income countries",
+    "geography_scope": "global",
+    "time_horizon_text": "not specified",
+    "metric_hint": "share of employment exposed to automation",
+    "citations": [
+      {
+        "source_id": "source-018",
+        "excerpt": "In richer countries, 5.5 per cent of total employment is potentially exposed to the automating effects of Generative AI, whereas the risk is only around 0.4 per cent in low-income countries.",
+        "excerpt_type": "unknown",
+        "relationship": "secondary",
+        "retrieved_at": "2026-05-07"
+      }
+    ],
+    "notes": "UN News coverage of an ILO report; quantitative exposure comparison.",
+    "forecast_type": "quantitative",
+    "target_window": {
+      "start": null,
+      "end": null,
+      "as_stated": "not specified",
+      "derived": false
+    }
+  },
+  {
+    "id": "bill-gates-2023-07-12-cnbc-001",
+    "entry_type": "prediction",
+    "text": "AI will have a big impact on work and education, but society can adapt to those changes much as it adapted to earlier general-purpose technologies.",
+    "sound_bite": "Society can adapt to AI’s impact on work and education, as it did with earlier technologies.",
+    "speaker_name": "Bill Gates",
+    "speaker_type": "technologist",
+    "organization": "Gates Foundation; Microsoft co-founder",
+    "country": "United States",
+    "date_made": "2023-07-12",
+    "topic_tags": [
+      "job-transformation",
+      "skills-retraining",
+      "productivity-augmentation",
+      "future-work-policy"
+    ],
+    "affected_group": "workers and students broadly",
+    "geography_scope": "global",
+    "time_horizon_text": "not specified",
+    "metric_hint": "qualitative pace and scale of adaptation",
+    "citations": [
+      {
+        "source_id": "source-019",
+        "excerpt": "For example, it will have a big impact on education, but so did handheld calculators a few decades ago and, more recently, allowing computers in the classroom.",
+        "excerpt_type": "unknown",
+        "relationship": "secondary",
+        "retrieved_at": "2026-05-07"
+      }
+    ],
+    "notes": "CNBC summary notes Gates was worried about how AI could change people's jobs; the directly visible quote is broader and compares AI to earlier technologies rather than giving a numeric jobs forecast.",
+    "forecast_type": "qualitative",
+    "target_window": {
+      "start": null,
+      "end": null,
+      "as_stated": "not specified",
+      "derived": false
+    }
+  },
+  {
+    "id": "satya-nadella-2023-05-17-cnbc-001",
+    "entry_type": "prediction",
+    "text": "AI will create real job-market displacement, but it can also create many new jobs and democratize access to knowledge and software development.",
+    "sound_bite": "AI will displace workers but could also create many new jobs.",
+    "speaker_name": "Satya Nadella",
+    "speaker_type": "ceo",
+    "organization": "Microsoft",
+    "country": "United States",
+    "date_made": "2023-05-17",
+    "topic_tags": [
+      "job-displacement",
+      "job-creation",
+      "skills-retraining",
+      "productivity-augmentation"
+    ],
+    "affected_group": "workers and learners broadly",
+    "geography_scope": "global",
+    "time_horizon_text": "not specified",
+    "metric_hint": "qualitative balance of displacement vs creation",
+    "citations": [
+      {
+        "source_id": "source-020",
+        "excerpt": "Nadella said every time a new disruptive technology emerges, there is \"real displacement\" that can happen in the job market. But Nadella said he believes AI will also create new jobs. \"I mean, there can be a billion developers. In fact, the world needs a billion developers,\" he said.",
+        "excerpt_type": "unknown",
+        "relationship": "unknown",
+        "retrieved_at": "2026-05-07"
+      }
+    ],
+    "notes": "CNBC interview coverage. Stronger as a transformation/displacement balance entry than a pure automation warning.",
+    "forecast_type": "qualitative",
+    "target_window": {
+      "start": null,
+      "end": null,
+      "as_stated": "not specified",
+      "derived": false
+    }
+  },
+  {
+    "id": "world-economic-forum-2023-05-03-wef-001",
+    "entry_type": "prediction",
+    "text": "Generative AI is expected to be adopted by nearly 75% of surveyed companies and is among the technologies most associated with expected job losses, especially for clerical and administrative roles.",
+    "sound_bite": "Nearly 75% of surveyed firms are expected to adopt generative AI; clerical roles face job losses.",
+    "speaker_name": "World Economic Forum",
+    "speaker_type": "institution",
+    "organization": "World Economic Forum",
+    "country": "International",
+    "date_made": "2023-05-03",
+    "topic_tags": [
+      "ai-adoption",
+      "job-displacement",
+      "job-transformation"
+    ],
+    "affected_group": "clerical, cashier, secretary, and accounting roles",
+    "geography_scope": "global",
+    "time_horizon_text": "next five years",
+    "metric_hint": "company adoption rate; expected occupational exposure",
+    "citations": [
+      {
+        "source_id": "source-021",
+        "excerpt": "Generative artificial intelligence is expected to be adopted by nearly 75% of surveyed companies and is second only to humanoid and industrial robots in terms of expectations of job losses, most likely to affect bank tellers, cashiers, clerks, secretaries and accounting.",
+        "excerpt_type": "unknown",
+        "relationship": "primary",
+        "retrieved_at": "2026-05-07"
+      }
+    ],
+    "notes": "WEF article summarizing Future of Jobs Report 2023 findings.",
+    "forecast_type": "quantitative",
+    "target_window": {
+      "start": null,
+      "end": "2028-05-03",
+      "as_stated": "next five years",
+      "derived": true
+    }
+  },
+  {
+    "id": "arvind-krishna-2023-05-01-reuters-001",
+    "entry_type": "prediction",
+    "text": "Roughly 7,800 IBM jobs could be replaced by AI in the coming years, with about 30% of non-customer-facing roles potentially replaced by AI and automation within five years.",
+    "sound_bite": "IBM could replace about 7,800 jobs; 30% of non-customer-facing roles at risk within five years.",
+    "speaker_name": "Arvind Krishna",
+    "speaker_type": "ceo",
+    "organization": "IBM",
+    "country": "United States",
+    "date_made": "2023-05-01",
+    "topic_tags": [
+      "job-displacement",
+      "automation-ai-exposure",
+      "job-transformation"
+    ],
+    "affected_group": "non-customer-facing back-office roles",
+    "geography_scope": "company-specific",
+    "time_horizon_text": "in the coming years; within five years",
+    "metric_hint": "jobs replaced; share of non-customer-facing roles replaced",
+    "citations": [
+      {
+        "source_id": "source-022",
+        "excerpt": "International Business Machines Corp (IBM.N) expects to pause hiring for roles as roughly 7,800 jobs could be replaced by Artificial Intelligence (AI) in the coming years, CEO Arvind Krishna told Bloomberg News on Monday. Hiring specifically in back-office functions such as human resources will be suspended or slowed, Krishna said, adding that 30% of non-customer-facing roles could be replaced by AI and automations in five years.",
+        "excerpt_type": "unknown",
+        "relationship": "secondary",
+        "retrieved_at": "2026-05-07"
+      }
+    ],
+    "notes": "Reuters report citing Krishna's remarks to Bloomberg.",
+    "forecast_type": "quantitative",
+    "target_window": {
+      "start": null,
+      "end": "2028-05-01",
+      "as_stated": "in the coming years; within five years",
+      "derived": true
+    },
+    "metrics": [
+      {
+        "id": "potential-replacements",
+        "name": "IBM roles potentially replaced",
+        "value": 7800,
+        "unit": "jobs",
+        "population": "Non-customer-facing IBM roles",
+        "geography": "IBM",
+        "period": "Within five years of May 2023",
+        "source_id": "source-022",
+        "note": "Reported estimate, conditional on AI and automation adoption."
+      }
+    ]
+  },
+  {
+    "id": "world-economic-forum-2023-04-30-foj-001",
+    "entry_type": "prediction",
+    "text": "Nearly a quarter of jobs globally will change by 2027, with 69 million new jobs created and 83 million eliminated.",
+    "sound_bite": "By 2027, 69 million jobs projected to be created and 83 million eliminated.",
+    "speaker_name": "World Economic Forum",
+    "speaker_type": "institution",
+    "organization": "World Economic Forum",
+    "country": "International",
+    "date_made": "2023-04-30",
+    "topic_tags": [
+      "job-creation",
+      "job-displacement",
+      "global-labor-market"
+    ],
+    "affected_group": "global workforce",
+    "geography_scope": "global",
+    "time_horizon_text": "by 2027",
+    "metric_hint": "share of jobs changing; jobs created; jobs eliminated; net employment",
+    "citations": [
+      {
+        "source_id": "source-023",
+        "excerpt": "Some 23% of jobs are expected to change by 2027, with 69 million new jobs created and 83 million eliminated.",
+        "excerpt_type": "unknown",
+        "relationship": "primary",
+        "retrieved_at": "2026-05-07"
+      }
+    ],
+    "notes": "WEF press release summarizing Future of Jobs Report 2023. Institution-level forecast rather than an individual quote.",
+    "forecast_type": "quantitative",
+    "target_window": {
+      "start": null,
+      "end": "2027",
+      "as_stated": "by 2027",
+      "derived": false
+    }
+  },
+  {
+    "id": "saadia-zahidi-2023-04-30-wef-001",
+    "entry_type": "prediction",
+    "text": "Rapid AI advancement risks adding more uncertainty to livelihoods unless governments and businesses invest in education, reskilling, and social support for the jobs transition.",
+    "sound_bite": "AI could unsettle livelihoods without investment in reskilling and social support.",
+    "speaker_name": "Saadia Zahidi",
+    "speaker_type": "institution_leader",
+    "organization": "World Economic Forum",
+    "country": "International",
+    "date_made": "2023-04-30",
+    "topic_tags": [
+      "skills-retraining",
+      "job-transformation",
+      "future-work-policy"
+    ],
+    "affected_group": "workers facing labor-market transition",
+    "geography_scope": "global",
+    "time_horizon_text": "next five years",
+    "metric_hint": "reskilling investment; transition support",
+    "citations": [
+      {
+        "source_id": "source-023",
+        "excerpt": "For people around the world, the past three years have been filled with upheaval and uncertainty for their lives and livelihoods, with COVID-19, geopolitical and economic shifts, and the rapid advancement of AI and other technologies now risks adding more uncertainty. The good news is that there is a clear way forward to ensure resilience. Governments and businesses must invest in supporting the shift to the jobs of the future through the education, reskilling and social support structures that can ensure individuals are at the heart of the future of work.",
+        "excerpt_type": "unknown",
+        "relationship": "primary",
+        "retrieved_at": "2026-05-07"
+      }
+    ],
+    "notes": "Quote from WEF Managing Director in report press release.",
+    "forecast_type": "qualitative",
+    "target_window": {
+      "start": null,
+      "end": "2028-04-30",
+      "as_stated": "next five years",
+      "derived": true
+    }
+  },
+  {
+    "id": "joseph-briggs-devesh-kodnani-2023-04-05-gs-001",
+    "entry_type": "prediction",
+    "text": "Shifts in workflows triggered by generative AI could expose the equivalent of 300 million full-time jobs to automation.",
+    "sound_bite": "AI could expose the equivalent of 300 million full-time jobs to automation.",
+    "speaker_name": "Joseph Briggs and Devesh Kodnani",
+    "speaker_type": "economist",
+    "organization": "Goldman Sachs Research",
+    "country": "United States",
+    "date_made": "2023-04-05",
+    "topic_tags": [
+      "automation-ai-exposure",
+      "job-displacement",
+      "global-labor-market"
+    ],
+    "affected_group": "global workforce",
+    "geography_scope": "global",
+    "time_horizon_text": "not specified",
+    "metric_hint": "full-time equivalent jobs exposed to automation",
+    "citations": [
+      {
+        "source_id": "source-024",
+        "excerpt": "Shifts in workflows triggered by these advances could expose the equivalent of 300 million full-time jobs to automation.",
+        "excerpt_type": "unknown",
+        "relationship": "primary",
+        "retrieved_at": "2026-05-03"
+      }
+    ],
+    "notes": "Goldman Sachs summary article quoting Goldman Sachs Research economists.",
+    "forecast_type": "quantitative",
+    "target_window": {
+      "start": null,
+      "end": null,
+      "as_stated": "not specified",
+      "derived": false
+    }
+  },
+  {
+    "id": "joseph-briggs-devesh-kodnani-2023-04-05-gs-002",
+    "entry_type": "prediction",
+    "text": "Most jobs and industries are more likely to be complemented rather than substituted by AI, even if labor-market effects are significant.",
+    "sound_bite": "AI is more likely to complement most jobs than replace them.",
+    "speaker_name": "Joseph Briggs and Devesh Kodnani",
+    "speaker_type": "economist",
+    "organization": "Goldman Sachs Research",
+    "country": "United States",
+    "date_made": "2023-04-05",
+    "topic_tags": [
+      "job-transformation",
+      "automation-ai-exposure",
+      "productivity-augmentation"
+    ],
+    "affected_group": "jobs and industries with partial AI exposure",
+    "geography_scope": "global",
+    "time_horizon_text": "not specified",
+    "metric_hint": "share of tasks automated vs complemented",
+    "citations": [
+      {
+        "source_id": "source-024",
+        "excerpt": "Although the impact of AI on the labor market is likely to be significant, most jobs and industries are only partially exposed to automation and are thus more likely to be complemented rather than substituted by AI.",
+        "excerpt_type": "unknown",
+        "relationship": "primary",
+        "retrieved_at": "2026-05-03"
+      }
+    ],
+    "notes": "Goldman Sachs summary article quoting Goldman Sachs Research economists.",
+    "forecast_type": "qualitative",
+    "target_window": {
+      "start": null,
+      "end": null,
+      "as_stated": "not specified",
+      "derived": false
+    }
+  },
+  {
+    "id": "challenger-gray-christmas-2026-06-tracking",
+    "entry_type": "observation",
+    "text": "AI became the single most-cited reason for U.S. job cuts for four consecutive months (March–June 2026). Through June 2026, AI was cited in 101,743 U.S. job cuts — nearly double the 54,836 attributed to AI in all of 2025. Technology sector accounted for 139,156 announced cuts through June 2026, up 83% year-over-year. AI was named in 87,714 layoffs in the first five months of 2026 alone, accounting for 40% of all May 2026 cuts.",
+    "sound_bite": "AI cited in 101,743 announced U.S. job cuts in the first half of 2026.",
+    "speaker_name": "Challenger, Gray & Christmas",
+    "speaker_type": "institution",
+    "organization": "Challenger, Gray & Christmas",
+    "country": "United States",
+    "date_made": "2026-06",
+    "topic_tags": [
+      "job-displacement",
+      "ai-adoption",
+      "labor-market-shifts"
+    ],
+    "affected_group": "U.S. workforce broadly; tech sector most acutely affected",
+    "geography_scope": "United States",
+    "time_horizon_text": "January–June 2026 (reported June 2026)",
+    "metric_hint": "101,743 AI-cited U.S. cuts through June 2026; 54,836 in full-year 2025; 139,156 total tech cuts; 83% YoY increase",
+    "citations": [
+      {
+        "source_id": "source-025",
+        "excerpt": "AI has led all reasons for layoffs for four straight months, from March through June 2026. Through June 2026, AI has been cited in 101,743 U.S. job cuts, nearly double the 54,836 attributed to it in all of 2025.",
+        "excerpt_type": "unknown",
+        "relationship": "secondary",
+        "retrieved_at": "2026-07-11",
+        "reported_title": "Challenger Monthly Job Cut Report, June 2026"
+      }
+    ],
+    "notes": "Most systematic aggregation of AI-cited layoff data available. Key meta-data point. Full June Challenger report should be retrieved for exact monthly breakdown. [NOTE: This is documented historical event data, not a prediction about future AI impact.]",
+    "context_note": "Counts announced cuts and reported reasons, not necessarily completed separations.",
+    "observed_period": {
+      "start": "2026-01",
+      "end": "2026-06",
+      "as_stated": "January–June 2026 (reported June 2026)"
+    }
+  },
+  {
+    "id": "oracle-2026-06-22-regulatory-filing",
+    "entry_type": "observation",
+    "text": "Oracle reduced its workforce by 21,000 employees over fiscal year 2026 — a 13% reduction — explicitly citing AI adoption and deployment as the cause in an annual regulatory filing, stating that AI technologies 'have resulted, and may continue to result, in reductions to our workforce.'",
+    "sound_bite": "Oracle cut 21,000 jobs in FY2026, citing AI-driven workforce reductions.",
+    "speaker_name": "Oracle",
+    "speaker_type": "institution",
+    "organization": "Oracle",
+    "country": "United States",
+    "date_made": "2026-06-22",
+    "topic_tags": [
+      "job-displacement",
+      "ai-adoption"
+    ],
+    "affected_group": "Oracle global workforce",
+    "geography_scope": "global",
+    "time_horizon_text": "fiscal year 2026 (ending May 31, 2026)",
+    "metric_hint": "21,000 job cuts; 13% workforce reduction; AI explicitly cited",
+    "citations": [
+      {
+        "source_id": "source-026",
+        "excerpt": "The adoption and deployment of AI technologies across our operations have resulted, and may continue to result, in reductions to our workforce.",
+        "excerpt_type": "unknown",
+        "relationship": "primary",
+        "retrieved_at": "2026-07-11"
+      }
+    ],
+    "notes": "One of the clearest documented cases of AI-driven workforce reduction by a major company. Forward-looking qualifier included in the filing. [NOTE: This is documented historical event data, not a prediction about future AI impact.]",
+    "observed_period": {
+      "start": null,
+      "end": "2026-05-31",
+      "as_stated": "fiscal year 2026 (ending May 31, 2026)"
+    }
+  },
+  {
+    "id": "gitlab-2026-06-03-layoffs",
+    "entry_type": "observation",
+    "text": "GitLab laid off roughly 350 workers, about 14% of its staff, to fund AI infrastructure investment and handle surging traffic from AI workflows.",
+    "sound_bite": "GitLab cut about 350 jobs to fund AI infrastructure.",
+    "speaker_name": "GitLab",
+    "speaker_type": "institution",
+    "organization": "GitLab",
+    "country": "United States",
+    "date_made": "2026-06-03",
+    "topic_tags": [
+      "job-displacement",
+      "ai-adoption",
+      "job-transformation"
+    ],
+    "affected_group": "GitLab workforce",
+    "geography_scope": "global",
+    "time_horizon_text": "June 2026",
+    "metric_hint": "350 job cuts; 14% of staff; AI infrastructure investment cited",
+    "citations": [
+      {
+        "source_id": "source-027",
+        "excerpt": "GitLab laid off roughly 350 workers, about 14% of its staff, to fund AI infrastructure investment and handle surging traffic from AI workflows.",
+        "excerpt_type": "unknown",
+        "relationship": "secondary",
+        "retrieved_at": "2026-07-11",
+        "reported_title": "GitLab Layoffs June 2026 (TechCrunch)"
+      }
+    ],
+    "notes": "GitLab explicitly framed the cuts as reallocation toward AI infrastructure, not cost-cutting. [NOTE: This is documented historical event data, not a prediction about future AI impact.]",
+    "observed_period": {
+      "start": "2026-06",
+      "end": "2026-06",
+      "as_stated": "June 2026"
+    }
+  },
+  {
+    "id": "intuit-2026-06-restructure",
+    "entry_type": "announcement",
+    "text": "Intuit announced plans to eliminate roughly 3,000 jobs, about 17% of its total workforce, in a restructuring centered on reducing complexity and reallocating resources toward AI.",
+    "sound_bite": "Intuit announced plans to cut about 3,000 jobs and shift resources toward AI.",
+    "speaker_name": "Intuit",
+    "speaker_type": "institution",
+    "organization": "Intuit",
+    "country": "United States",
+    "date_made": "2026-06",
+    "topic_tags": [
+      "job-displacement",
+      "ai-adoption"
+    ],
+    "affected_group": "Intuit global workforce",
+    "geography_scope": "United States / global",
+    "time_horizon_text": "mid-2026",
+    "metric_hint": "~3,000 job cuts; 17% of workforce; resources redirected to AI",
+    "citations": [
+      {
+        "source_id": "source-028",
+        "excerpt": "Intuit announced plans to eliminate roughly 3,000 jobs — about 17% of its total workforce — in a restructuring centered on reducing complexity and reallocating resources toward AI.",
+        "excerpt_type": "unknown",
+        "relationship": "secondary",
+        "retrieved_at": "2026-07-11",
+        "reported_title": "Intuit Restructuring June 2026 (InformationWeek)"
+      }
+    ],
+    "notes": "Large percentage of workforce affected; strong AI restructuring framing. [NOTE: This is documented historical event data, not a prediction about future AI impact.]",
+    "observed_period": {
+      "start": null,
+      "end": null,
+      "as_stated": "mid-2026"
+    }
+  },
+  {
+    "id": "meta-2026-05-20-layoffs",
+    "entry_type": "observation",
+    "text": "Meta laid off about 8,000 employees, roughly 10% of its workforce, while moving about 7,000 employees into new AI-focused roles — suggesting partial workforce transformation rather than pure displacement.",
+    "sound_bite": "Meta cut about 8,000 jobs while moving about 7,000 employees into AI roles.",
+    "speaker_name": "Meta",
+    "speaker_type": "institution",
+    "organization": "Meta Platforms",
+    "country": "United States",
+    "date_made": "2026-05-20",
+    "topic_tags": [
+      "job-displacement",
+      "ai-adoption",
+      "job-transformation"
+    ],
+    "affected_group": "Meta workforce",
+    "geography_scope": "global",
+    "time_horizon_text": "May 2026",
+    "metric_hint": "~8,000 cuts (10%); ~7,000 moved to AI roles; net significant headcount reduction",
+    "citations": [
+      {
+        "source_id": "source-028",
+        "excerpt": "Meta laid off about 8,000 employees, roughly 10% of its workforce, while moving about 7,000 employees into new AI-focused roles.",
+        "excerpt_type": "unknown",
+        "relationship": "secondary",
+        "retrieved_at": "2026-07-11",
+        "reported_title": "Meta Layoffs May 2026 (InformationWeek / Reuters)"
+      }
+    ],
+    "notes": "Notable for the scale of re-skilling component; suggests AI transformation with both displacement and augmentation elements. [NOTE: This is documented historical event data, not a prediction about future AI impact.]",
+    "observed_period": {
+      "start": "2026-05",
+      "end": "2026-05",
+      "as_stated": "May 2026"
+    }
+  },
+  {
+    "id": "amazon-2026-01-corporate-layoffs",
+    "entry_type": "observation",
+    "text": "Amazon cut 16,000 corporate jobs following 14,000 cuts in October 2025, continuing a restructuring focused on AI-driven efficiency and management layer flattening, affecting roughly 9% of Amazon's corporate workforce within a three-month window.",
+    "sound_bite": "Amazon cut 16,000 corporate jobs after 14,000 cuts in October 2025.",
+    "speaker_name": "Amazon",
+    "speaker_type": "institution",
+    "organization": "Amazon",
+    "country": "United States",
+    "date_made": "2026-01",
+    "topic_tags": [
+      "job-displacement",
+      "ai-adoption",
+      "labor-market-shifts"
+    ],
+    "affected_group": "Amazon corporate workforce",
+    "geography_scope": "United States / global",
+    "time_horizon_text": "Oct 2025 – Jan 2026",
+    "metric_hint": "16,000 cuts (Jan 2026) + 14,000 cuts (Oct 2025); ~9% of corporate workforce in ~3 months",
+    "citations": [
+      {
+        "source_id": "source-029",
+        "excerpt": "Following a round of 14,000 corporate job eliminations in late 2025, Amazon continued its workforce reductions with another 16,000 corporate jobs cut at the start of 2026.",
+        "excerpt_type": "unknown",
+        "relationship": "secondary",
+        "retrieved_at": "2026-07-11",
+        "reported_title": "Amazon Corporate Layoffs 2025-2026 (Programs.com)"
+      }
+    ],
+    "notes": "Very large absolute numbers; AWS and corporate support functions most affected. Pattern of consecutive large rounds. [NOTE: This is documented historical event data, not a prediction about future AI impact.]",
+    "observed_period": {
+      "start": "2025-10",
+      "end": "2026-01",
+      "as_stated": "Oct 2025 – Jan 2026"
+    }
+  },
+  {
+    "id": "microsoft-2026-05-layoffs",
+    "entry_type": "observation",
+    "text": "Microsoft eliminated about 4,800 roles, roughly 2.1% of its global workforce, citing a restructuring to accelerate investment in AI engineering and reduce middle management and customer-success layers — a year after announcing 9,100 layoffs in May 2025.",
+    "sound_bite": "Microsoft cut about 4,800 roles while shifting investment toward AI engineering.",
+    "speaker_name": "Microsoft",
+    "speaker_type": "institution",
+    "organization": "Microsoft",
+    "country": "United States",
+    "date_made": "2026-05",
+    "topic_tags": [
+      "job-displacement",
+      "ai-adoption"
+    ],
+    "affected_group": "Microsoft global workforce",
+    "geography_scope": "global",
+    "time_horizon_text": "May 2026 (follows May 2025 cuts)",
+    "metric_hint": "4,800 cuts (2.1% of global workforce); also 9,100 in May 2025; AI engineering investment cited",
+    "citations": [
+      {
+        "source_id": "source-027",
+        "excerpt": "Microsoft said Monday that it has eliminated about 4,800 roles, or 2.1% of its global workforce, adding to the string of AI-related layoffs hitting the tech world.",
+        "excerpt_type": "unknown",
+        "relationship": "secondary",
+        "retrieved_at": "2026-07-11",
+        "reported_title": "Microsoft Layoffs May 2026 (TechCrunch)"
+      }
+    ],
+    "notes": "Microsoft's stated framing of 'accelerating investment in AI engineering' while cutting customer-success and middle management is a clear AI-efficiency narrative. [NOTE: This is documented historical event data, not a prediction about future AI impact.]",
+    "observed_period": {
+      "start": "2026-05",
+      "end": "2026-05",
+      "as_stated": "May 2026 (follows May 2025 cuts)"
+    }
+  },
+  {
+    "id": "cloudflare-2026-layoffs",
+    "entry_type": "observation",
+    "text": "Cloudflare slashed approximately 20% of its workforce, about 1,100 people, explicitly citing increased AI usage as a driver of the cuts.",
+    "sound_bite": "Cloudflare cut about 1,100 jobs, citing increased AI usage.",
+    "speaker_name": "Cloudflare",
+    "speaker_type": "institution",
+    "organization": "Cloudflare",
+    "country": "United States",
+    "date_made": "2026",
+    "topic_tags": [
+      "job-displacement",
+      "ai-adoption"
+    ],
+    "affected_group": "Cloudflare workforce",
+    "geography_scope": "global",
+    "time_horizon_text": "2026",
+    "metric_hint": "~1,100 job cuts; 20% of workforce; AI usage cited as reason",
+    "citations": [
+      {
+        "source_id": "source-030",
+        "excerpt": "Cloudflare slashed 20% of its workforce, about 1,100 people, citing increased AI usage.",
+        "excerpt_type": "unknown",
+        "relationship": "secondary",
+        "retrieved_at": "2026-07-11",
+        "reported_title": "Cloudflare Layoffs 2026 (Artiverse)"
+      }
+    ],
+    "notes": "20% cut is one of the highest percentage impacts among named companies; explicitly AI-cited. [NOTE: This is documented historical event data, not a prediction about future AI impact.]",
+    "observed_period": {
+      "start": "2026",
+      "end": "2026",
+      "as_stated": "2026"
+    }
+  },
+  {
+    "id": "cisco-2026-05-layoffs",
+    "entry_type": "announcement",
+    "text": "Cisco announced plans to cut about 4,000 jobs, under 5% of its global workforce, realigning resources around silicon, optics, security, and AI as part of a broader restructuring.",
+    "sound_bite": "Cisco plans about 4,000 job cuts while shifting resources toward AI and other priorities.",
+    "speaker_name": "Cisco",
+    "speaker_type": "institution",
+    "organization": "Cisco Systems",
+    "country": "United States",
+    "date_made": "2026-05",
+    "topic_tags": [
+      "job-displacement",
+      "ai-adoption"
+    ],
+    "affected_group": "Cisco global workforce",
+    "geography_scope": "global",
+    "time_horizon_text": "May 2026",
+    "metric_hint": "~4,000 cuts; <5% of workforce; AI and infrastructure investment cited",
+    "citations": [
+      {
+        "source_id": "source-029",
+        "excerpt": "Cisco plans to cut about 4,000 jobs to refocus on AI, affecting less than 5% of its workforce.",
+        "excerpt_type": "unknown",
+        "relationship": "secondary",
+        "retrieved_at": "2026-07-11",
+        "reported_title": "Cisco Layoffs May 2026 (Programs.com)"
+      }
+    ],
+    "notes": "Cisco frames this as proactive refocusing around AI, silicon, and security rather than pure cost-cutting. [NOTE: This is documented historical event data, not a prediction about future AI impact.]",
+    "observed_period": {
+      "start": null,
+      "end": null,
+      "as_stated": "May 2026"
+    }
+  },
+  {
+    "id": "atlassian-2026-layoffs",
+    "entry_type": "observation",
+    "text": "Atlassian cut 1,600 jobs, 10% of its global workforce, to rebalance toward AI and enterprise sales following a period of over-hiring relative to AI-driven productivity gains.",
+    "sound_bite": "Atlassian cut 1,600 jobs to rebalance toward AI and enterprise sales.",
+    "speaker_name": "Atlassian",
+    "speaker_type": "institution",
+    "organization": "Atlassian",
+    "country": "United States",
+    "date_made": "2026",
+    "topic_tags": [
+      "job-displacement",
+      "ai-adoption",
+      "job-transformation"
+    ],
+    "affected_group": "Atlassian global workforce",
+    "geography_scope": "global",
+    "time_horizon_text": "2026",
+    "metric_hint": "1,600 cuts; 10% of workforce; AI era cited as reason",
+    "citations": [
+      {
+        "source_id": "source-029",
+        "excerpt": "Atlassian announced a 10% reduction in its global workforce due to changes needed for the 'AI era'.",
+        "excerpt_type": "unknown",
+        "relationship": "secondary",
+        "retrieved_at": "2026-07-11",
+        "reported_title": "Atlassian Layoffs 2026 (Programs.com)"
+      }
+    ],
+    "notes": "Atlassian was explicit about 'AI era' framing; smaller absolute number but strong thematic alignment. [NOTE: This is documented historical event data, not a prediction about future AI impact.]",
+    "observed_period": {
+      "start": "2026",
+      "end": "2026",
+      "as_stated": "2026"
+    }
+  },
+  {
+    "id": "dell-2026-layoffs",
+    "entry_type": "observation",
+    "text": "Dell cut approximately 11,000 jobs, about 10% of its workforce, incurring $569 million in severance costs, as part of a restructuring driven by AI-related shifts in demand.",
+    "sound_bite": "Dell cut about 11,000 jobs amid AI-related demand shifts.",
+    "speaker_name": "Dell",
+    "speaker_type": "institution",
+    "organization": "Dell Technologies",
+    "country": "United States",
+    "date_made": "2026",
+    "topic_tags": [
+      "job-displacement",
+      "ai-adoption"
+    ],
+    "affected_group": "Dell global workforce",
+    "geography_scope": "global",
+    "time_horizon_text": "2026",
+    "metric_hint": "~11,000 cuts; ~10% of workforce; $569M severance; AI-linked demand shifts",
+    "citations": [
+      {
+        "source_id": "source-030",
+        "excerpt": "Dell's 11,000-job reduction — about 10% — came with $569 million in severance costs.",
+        "excerpt_type": "unknown",
+        "relationship": "secondary",
+        "retrieved_at": "2026-07-11",
+        "reported_title": "Dell Layoffs 2026 (Artiverse)"
+      }
+    ],
+    "notes": "Large absolute numbers; high severance cost signals a planned, systematic restructuring rather than reactive cuts. [NOTE: This is documented historical event data, not a prediction about future AI impact.]",
+    "observed_period": {
+      "start": "2026",
+      "end": "2026",
+      "as_stated": "2026"
+    }
+  },
+  {
+    "id": "block-2026-layoffs",
+    "entry_type": "observation",
+    "text": "Block cut 4,000 jobs, nearly half its workforce, explicitly citing AI tools and new ways of working as the primary driver of its restructuring.",
+    "sound_bite": "Block cut 4,000 jobs, citing AI tools and new ways of working.",
+    "speaker_name": "Block",
+    "speaker_type": "institution",
+    "organization": "Block (formerly Square)",
+    "country": "United States",
+    "date_made": "2026",
+    "topic_tags": [
+      "job-displacement",
+      "ai-adoption",
+      "job-transformation"
+    ],
+    "affected_group": "Block workforce",
+    "geography_scope": "United States / global",
+    "time_horizon_text": "2026",
+    "metric_hint": "~4,000 cuts; ~50% of workforce; AI tools and new ways of working cited",
+    "citations": [
+      {
+        "source_id": "source-030",
+        "excerpt": "Block cut 4,000 jobs, nearly half its workforce, citing AI tools and new ways of working.",
+        "excerpt_type": "unknown",
+        "relationship": "secondary",
+        "retrieved_at": "2026-07-11",
+        "reported_title": "Block Layoffs 2026 (Artiverse)"
+      }
+    ],
+    "notes": "One of the most dramatic percentage reductions; explicitly cites AI tools as the primary reason. [NOTE: This is documented historical event data, not a prediction about future AI impact.]",
+    "observed_period": {
+      "start": "2026",
+      "end": "2026",
+      "as_stated": "2026"
+    }
+  },
+  {
+    "id": "snap-2026-layoffs",
+    "entry_type": "observation",
+    "text": "Snap cut 1,000 jobs, 16% of its workforce, citing rapid advancements in artificial intelligence as the primary driver of its restructuring.",
+    "sound_bite": "Snap cut 1,000 jobs, citing advances in AI.",
+    "speaker_name": "Snap",
+    "speaker_type": "institution",
+    "organization": "Snap",
+    "country": "United States",
+    "date_made": "2026",
+    "topic_tags": [
+      "job-displacement",
+      "ai-adoption"
+    ],
+    "affected_group": "Snap workforce",
+    "geography_scope": "United States / global",
+    "time_horizon_text": "2026",
+    "metric_hint": "~1,000 cuts; 16% of workforce; AI advancements cited",
+    "citations": [
+      {
+        "source_id": "source-031",
+        "excerpt": "Snap is cutting 1,000 jobs after an activist investor said it 'Over-Hired' — citing rapid advancements in AI.",
+        "excerpt_type": "unknown",
+        "relationship": "secondary",
+        "retrieved_at": "2026-07-11"
+      }
+    ],
+    "notes": "Snap's company statement explicitly cited AI advancements; activist investor context adds secondary framing. [NOTE: This is documented historical event data, not a prediction about future AI impact.]",
+    "observed_period": {
+      "start": "2026",
+      "end": "2026",
+      "as_stated": "2026"
+    }
+  },
+  {
+    "id": "gm-2026-it-layoffs",
+    "entry_type": "observation",
+    "text": "General Motors eliminated 500–600 IT jobs, with AI cited as a contributing factor in the restructuring.",
+    "sound_bite": "GM cut 500–600 IT jobs, citing AI as a contributing factor.",
+    "speaker_name": "General Motors",
+    "speaker_type": "institution",
+    "organization": "General Motors",
+    "country": "United States",
+    "date_made": "2026",
+    "topic_tags": [
+      "job-displacement",
+      "ai-adoption"
+    ],
+    "affected_group": "GM IT workforce",
+    "geography_scope": "United States",
+    "time_horizon_text": "2026",
+    "metric_hint": "500–600 IT job cuts; AI cited as a contributing factor",
+    "citations": [
+      {
+        "source_id": "source-030",
+        "excerpt": "General Motors eliminated 500 to 600 IT jobs, with AI cited as a factor.",
+        "excerpt_type": "unknown",
+        "relationship": "secondary",
+        "retrieved_at": "2026-07-11",
+        "reported_title": "GM IT Layoffs 2026 (Artiverse)"
+      }
+    ],
+    "notes": "GM is notable for being a non-tech company with explicit AI-cited cuts; suggests cross-sector AI-driven restructuring beyond pure tech. [NOTE: This is documented historical event data, not a prediction about future AI impact.]",
+    "observed_period": {
+      "start": "2026",
+      "end": "2026",
+      "as_stated": "2026"
+    }
+  },
+  {
+    "id": "ibm-2025-2026-workforce-reallocation",
+    "entry_type": "observation",
+    "text": "IBM cut between 3,000 and 9,000 U.S. jobs between late 2025 and spring 2026, while planning to triple its AI and hybrid-cloud hiring — a clear reallocation pattern from traditional IT roles to AI-specific roles.",
+    "sound_bite": "IBM reportedly cut 3,000–9,000 U.S. jobs while planning to expand AI and hybrid-cloud hiring.",
+    "speaker_name": "IBM",
+    "speaker_type": "institution",
+    "organization": "IBM",
+    "country": "United States",
+    "date_made": "2025-10",
+    "topic_tags": [
+      "job-displacement",
+      "ai-adoption",
+      "job-transformation"
+    ],
+    "affected_group": "IBM U.S. workforce (primarily traditional IT)",
+    "geography_scope": "United States",
+    "time_horizon_text": "late 2025 – spring 2026",
+    "metric_hint": "3,000–9,000 U.S. job cuts; simultaneous tripling of AI/hybrid-cloud hiring",
+    "citations": [
+      {
+        "source_id": "source-030",
+        "excerpt": "IBM's cuts range from 3,000 to 9,000 U.S. jobs between late 2025 and spring 2026. The company plans to triple AI and hybrid-cloud hiring.",
+        "excerpt_type": "unknown",
+        "relationship": "secondary",
+        "retrieved_at": "2026-07-11",
+        "reported_title": "IBM Layoffs 2025-2026 (Artiverse)"
+      }
+    ],
+    "notes": "IBM is the clearest example of a major company explicitly framing this as workforce reallocation rather than pure cost reduction. Worth noting in dataset commentary. [NOTE: This is documented historical event data, not a prediction about future AI impact.]",
+    "context_note": "The report covers cuts and a hiring plan; the published/report date in the original archive is only month-precise and may precede the period covered.",
+    "observed_period": {
+      "start": null,
+      "end": null,
+      "as_stated": "late 2025 – spring 2026"
+    },
+    "metrics": [
+      {
+        "id": "reported-cuts",
+        "name": "Reported U.S. job cuts",
+        "value": {
+          "min": 3000,
+          "max": 9000
+        },
+        "unit": "jobs",
+        "population": "IBM U.S. workforce",
+        "geography": "United States",
+        "period": "Late 2025–spring 2026",
+        "source_id": "source-030",
+        "note": "Secondary tracker; the roles, mechanism and scope do not establish AI replacement."
+      }
+    ]
+  },
+  {
+    "id": "tyna-eloundou-sam-manning-pamela-mishkin-daniel-rock-2023-03-17-openai-001",
+    "entry_type": "prediction",
+    "text": "Large language models could affect at least 10% of work tasks for about 80% of the U.S. workforce, and at least 50% of tasks for about 19% of workers.",
+    "sound_bite": "LLMs could affect at least 10% of tasks for roughly 80% of U.S. workers.",
+    "speaker_name": "Tyna Eloundou, Sam Manning, Pamela Mishkin, and Daniel Rock",
+    "speaker_type": "researcher",
+    "organization": "OpenAI, OpenResearch, and University of Pennsylvania",
+    "country": "United States",
+    "date_made": "2023-03-17",
+    "topic_tags": [
+      "automation-ai-exposure",
+      "job-transformation"
+    ],
+    "affected_group": "U.S. workforce",
+    "geography_scope": "United States",
+    "time_horizon_text": "early estimate of potential LLM impact",
+    "metric_hint": "share of workers with 10%+ and 50%+ tasks affected",
+    "citations": [
+      {
+        "source_id": "source-032",
+        "excerpt": "approximately 80% of the U.S. workforce could have at least 10% of their work tasks affected ... while around 19% of workers may see at least 50% of their tasks impacted",
+        "excerpt_type": "unknown",
+        "relationship": "primary",
+        "retrieved_at": "2026-05-07"
+      }
+    ],
+    "notes": "Primary OpenAI research page. Important baseline for task exposure since 2023.",
+    "context_note": "Model-based exposure estimate; exposure of tasks is not a forecast of jobs lost.",
+    "forecast_type": "quantitative",
+    "target_window": {
+      "start": null,
+      "end": null,
+      "as_stated": "early estimate of potential LLM impact",
+      "derived": false
+    }
+  },
+  {
+    "id": "goldman-sachs-2026-11-layoff-outlook",
+    "entry_type": "prediction",
+    "text": "In its 2027 U.S. outlook, Goldman Sachs said the feared AI-driven layoff wave did not materialize in 2026 and that the layoff rate remained historically low. It expects a 'slightly softer low-hire, low-fire form of full employment' to last one more year 'before AI displacement begins to have a larger impact in subsequent years.' Goldman estimated up to 9% of workers — roughly one in 11 — could be displaced during the AI transition, and warned that the full consequences of AI for the labor market might not become apparent until a recession hits.",
+    "sound_bite": "Goldman expects greater displacement after 2027; up to 9% of workers could be displaced in the AI transition.",
+    "speaker_name": "Goldman Sachs Research",
+    "speaker_type": "institution",
+    "organization": "Goldman Sachs",
+    "country": "United States",
+    "date_made": "2026-11-16",
+    "topic_tags": [
+      "job-displacement",
+      "labor-market-shifts",
+      "ai-adoption"
+    ],
+    "affected_group": "US workforce",
+    "geography_scope": "United States / global",
+    "time_horizon_text": "2027 and subsequent years",
+    "metric_hint": "up to 9% displaced (~1 in 11); 2026 layoff rate historically low",
+    "citations": [
+      {
+        "source_id": "source-033",
+        "excerpt": "\"This year began with fears of a looming AI-driven layoff wave, but the layoff rate instead remained historically low,\" Goldman economists wrote in their 2027 U.S. outlook... They expect this \"slightly softer low-hire, low-fire form of full employment\" will last one more year \"before AI displacement begins to have a larger impact in subsequent years.\"",
+        "excerpt_type": "unknown",
+        "relationship": "secondary",
+        "retrieved_at": "2026-11-21"
+      }
+    ],
+    "notes": "Goldman Sachs 2027 U.S. outlook reported by Fortune (2026-11-16). Up to 9% displacement figure from Oct 2026 analysis by Joseph Briggs. Forward-looking.",
+    "context_note": "The statement mixes reported 2026 conditions with expectations for subsequent years; no final displacement deadline is stated.",
+    "forecast_type": "qualitative",
+    "target_window": {
+      "start": "2027",
+      "end": null,
+      "as_stated": "2027 and subsequent years",
+      "derived": false
+    }
+  },
+  {
+    "id": "gartner-2026-11-net-jobs",
+    "entry_type": "prediction",
+    "text": "Gartner projects that AI will lead to 10.6 million new jobs globally between 2025 and 2030 while causing 8.9 million job losses — a net gain of roughly 1.7 million jobs before the decade is out. It estimates that more than 20% of workers (about 435.5 million) will need to adapt to AI effects, including what work they do and how they do it.",
+    "sound_bite": "Gartner projects 1.7 million net new jobs from AI by 2030.",
+    "speaker_name": "Gartner",
+    "speaker_type": "institution",
+    "organization": "Gartner",
+    "country": "International",
+    "date_made": "2026-11-10",
+    "topic_tags": [
+      "job-creation",
+      "job-displacement",
+      "ai-adoption",
+      "labor-market-shifts"
+    ],
+    "affected_group": "global workforce",
+    "geography_scope": "global",
+    "time_horizon_text": "2025-2030",
+    "metric_hint": "+10.6M created; -8.9M lost; net ~+1.7M; >20% (~435.5M) must adapt",
+    "citations": [
+      {
+        "source_id": "source-051",
+        "excerpt": "Gartner estimates AI will create 10.6 million jobs and eliminate 8.9 million worldwide by 2030, leaving a net increase of 1.7 million.",
+        "excerpt_type": "paraphrase",
+        "relationship": "primary",
+        "retrieved_at": "2026-12-03"
+      },
+      {
+        "source_id": "source-034",
+        "excerpt": "Gartner projects that AI will lead to 10.6 million new jobs globally between 2025 and 2030, while resulting in a loss of 8.9 million jobs... more than 20% of workers, or 435.5 million, would need to adapt to AI effects.",
+        "excerpt_type": "unknown",
+        "relationship": "secondary",
+        "retrieved_at": "2026-11-21"
+      }
+    ],
+    "notes": "Gartner forecast reported by Business Insider, November 2026.",
+    "forecast_type": "quantitative",
+    "target_window": {
+      "start": "2025",
+      "end": "2030",
+      "as_stated": "2025-2030",
+      "derived": false
+    },
+    "metrics": [
+      {
+        "id": "net-new-jobs",
+        "name": "Projected net jobs created by AI",
+        "value": 1700000,
+        "unit": "jobs",
+        "population": "Global workforce",
+        "geography": "Global",
+        "period": "2025–2030",
+        "source_id": "source-051",
+        "note": "Gartner's forecast, not a measured total."
+      }
+    ]
+  },
+  {
+    "id": "challenger-2026-10-ai-cuts",
+    "entry_type": "observation",
+    "text": "Challenger, Gray & Christmas counted 121,401 announced U.S. job cuts attributed to AI from January through October 2026 — about 20% of all announced cuts that year, and more than double the 54,836 AI-attributed cuts in all of 2025. AI was the second-most cited reason behind economic conditions (130,531 announced cuts). October itself saw only 1,265 AI-attributed cuts, the lowest monthly total of 2026.",
+    "sound_bite": "121,401 announced U.S. job cuts cited AI through October 2026.",
+    "speaker_name": "Challenger, Gray & Christmas",
+    "speaker_type": "institution",
+    "organization": "Challenger, Gray & Christmas",
+    "country": "United States",
+    "date_made": "2026-11",
+    "topic_tags": [
+      "job-displacement",
+      "ai-adoption",
+      "labor-market-shifts"
+    ],
+    "affected_group": "US workforce",
+    "geography_scope": "United States",
+    "time_horizon_text": "January-October 2026",
+    "metric_hint": "121,401 AI-attributed cuts (~20%); 1,265 in October; 2nd-most cited reason",
+    "citations": [
+      {
+        "source_id": "source-035",
+        "excerpt": "Through October, the technology had been cited in 121,401 announced job cuts, around 20 percent of the year's total, making it the second-most cited reason behind economic conditions, which accounted for 130,531.",
+        "excerpt_type": "unknown",
+        "relationship": "secondary",
+        "retrieved_at": "2026-11-21"
+      }
+    ],
+    "notes": "Challenger tracking data through October 2026, reported by Newsweek. [NOTE: documented tracking data, not a prediction.]",
+    "context_note": "Counts announcements citing AI, not completed separations or a causal estimate.",
+    "observed_period": {
+      "start": "2026-01",
+      "end": "2026-10",
+      "as_stated": "January-October 2026"
+    },
+    "metrics": [
+      {
+        "id": "announced-ai-cuts",
+        "name": "Announced cuts citing AI",
+        "value": 121401,
+        "unit": "jobs",
+        "population": "Announced U.S. job cuts",
+        "geography": "United States",
+        "period": "January–October 2026",
+        "source_id": "source-035",
+        "note": "Challenger figure reported by Newsweek; announced cuts, not completed separations or causal estimates."
+      }
+    ]
+  },
+  {
+    "id": "axios-2026-08-ceo-messaging",
+    "entry_type": "observation",
+    "text": "CEOs are stepping back from framing AI as a labor-replacement tool, stressing 'AI is reshaping how we work' rather than 'AI is replacing workers.' AI was the most commonly cited reason for U.S. job cuts in July 2026, the fifth consecutive month, with employers attributing nearly 113,000 announced cuts — about 24% of all announced cuts — to AI. Etsy CEO Kruti Patel Goyal said 220 job cuts 'weren't driven by AI'; Patreon CEO Jack Conte said a 20% reduction 'wasn't based on a belief AI could replace humans'; Microsoft's Amy Coleman said 4,800 eliminated roles were 'not being replaced by AI' while acknowledging AI is changing how work gets done.",
+    "sound_bite": "CEOs are backing away from framing AI as a direct replacement for workers.",
+    "speaker_name": "Axios",
+    "speaker_type": "journalist",
+    "organization": "Axios",
+    "country": "United States",
+    "date_made": "2026-08-20",
+    "topic_tags": [
+      "job-displacement",
+      "ai-adoption",
+      "job-transformation",
+      "future-work-policy"
+    ],
+    "affected_group": "US workforce",
+    "geography_scope": "United States",
+    "time_horizon_text": "2026",
+    "metric_hint": "~113,000 AI-attributed cuts (~24%) through mid-2026",
+    "citations": [
+      {
+        "source_id": "source-036",
+        "excerpt": "AI was the most commonly cited reason for U.S. job cuts in July, the fifth consecutive month... This year, employers have attributed nearly 113,000 announced job cuts — about 24% of all announced cuts — to AI.",
+        "excerpt_type": "unknown",
+        "relationship": "unknown",
+        "retrieved_at": "2026-11-21"
+      }
+    ],
+    "notes": "Axios analysis of Challenger data and corporate statements, August 2026.",
+    "context_note": "Analysis of reported announcements and executive statements.",
+    "observed_period": {
+      "start": null,
+      "end": "2026-07",
+      "as_stated": "2026"
+    }
+  },
+  {
+    "id": "monday-com-2026-07-layoffs",
+    "entry_type": "announcement",
+    "text": "Monday.com said in an SEC filing it will lay off about 20% of its workforce — just over 600 employees — as part of a 'restructuring plan' tied to its 'ongoing transformation of its product, marketing, and go-to-market strategy' in support of 'a leaner, more focused operating model' while continuing its AI-driven growth strategy. Co-founder Eran Zinman told employees the move 'was not made to reduce costs or replace people with AI,' framing it as adapting to a new AI-first vision.",
+    "sound_bite": "Monday.com plans to cut over 600 jobs while pursuing an AI-first strategy.",
+    "speaker_name": "Monday.com",
+    "speaker_type": "institution",
+    "organization": "Monday.com",
+    "country": "Israel",
+    "date_made": "2026-07-25",
+    "topic_tags": [
+      "job-displacement",
+      "ai-adoption",
+      "job-transformation"
+    ],
+    "affected_group": "Monday.com workforce",
+    "geography_scope": "global",
+    "time_horizon_text": "July 2026",
+    "metric_hint": "~20% of workforce; just over 600 employees",
+    "citations": [
+      {
+        "source_id": "source-037",
+        "excerpt": "the company said in an SEC filing that it will lay off about 20% of its workforce, or just over 600 employees, as part of a \"restructuring plan\"... Co-founder Eran Zinman told employees in a LinkedIn memo that the move \"was not made to reduce costs or replace people with AI.\"",
+        "excerpt_type": "unknown",
+        "relationship": "secondary",
+        "retrieved_at": "2026-11-21"
+      }
+    ],
+    "notes": "Observed layoff announcement, July 2026, via TechCrunch tracking list. [NOTE: documented historical event data, not a prediction.]",
+    "context_note": "The company announced a plan; the report does not establish that all planned cuts occurred or were caused by AI.",
+    "observed_period": {
+      "start": null,
+      "end": null,
+      "as_stated": "July 2026"
+    }
+  },
+  {
+    "id": "stanford-2026-08-canaries",
+    "entry_type": "observation",
+    "text": "Stanford's 'Canaries in the Coal Mine' study found employment for workers aged 22-25 in occupations highly exposed to AI was about 19% below where it would have been had it kept pace with less-exposed peers, with no comparable gap for experienced workers. The authors noted they do not see 'widespread, economy-wide job displacement associated with AI,' but early-career workers appear most affected.",
+    "sound_bite": "Employment of 22–25-year-olds in highly AI-exposed jobs is 19% below a peer-based benchmark.",
+    "speaker_name": "Stanford Digital Economy Lab (Brynjolfsson et al.)",
+    "speaker_type": "researcher",
+    "organization": "Stanford Digital Economy Lab",
+    "country": "United States",
+    "date_made": "2026-08-12",
+    "topic_tags": [
+      "job-displacement",
+      "automation-ai-exposure",
+      "job-transformation"
+    ],
+    "affected_group": "early-career workers aged 22-25 in AI-exposed occupations",
+    "geography_scope": "United States",
+    "time_horizon_text": "revised August 2026",
+    "metric_hint": "19% relative employment shortfall for 22-25-year-olds in AI-exposed occupations",
+    "citations": [
+      {
+        "source_id": "source-050",
+        "excerpt": "In the ADP payroll sample, employment of workers aged 22–25 in occupations with high AI exposure was about 19% below the level implied by growth among less-exposed peers through June 2026. The authors interpret this as descriptive evidence.",
+        "excerpt_type": "paraphrase",
+        "relationship": "primary",
+        "retrieved_at": "2026-12-03"
+      },
+      {
+        "source_id": "source-038",
+        "excerpt": "Stanford's Digital Economy Lab found that employment for workers aged 22 to 25 in AI-exposed occupations is 19% below where it would be if it had kept pace with less-exposed peers, with no similar gap for experienced workers, according to the \"Canaries in the Coal Mine\" paper (revised August 2026).",
+        "excerpt_type": "unknown",
+        "relationship": "secondary",
+        "retrieved_at": "2026-11-21"
+      }
+    ],
+    "notes": "Secondary reporting on Stanford Digital Economy Lab's 'Canaries in the Coal Mine' paper. Primary paper not independently read. Original Stanford research summary reviewed on 2026-12-03; the previous secondary citation is retained.",
+    "context_note": "Descriptive comparison of employment trends by age and exposure, not a causal estimate.",
+    "observed_period": {
+      "start": "2022-11",
+      "end": "2026-06",
+      "as_stated": "revised August 2026"
+    },
+    "metrics": [
+      {
+        "id": "young-employment-gap",
+        "name": "Employment gap relative to less-exposed peers",
+        "value": -19,
+        "unit": "percent",
+        "population": "Workers aged 22–25 in highly AI-exposed occupations (ADP sample)",
+        "geography": "United States",
+        "period": "June 2026",
+        "source_id": "source-050",
+        "note": "Relative to a comparison group; not the share of jobs eliminated or a causal estimate."
+      }
+    ]
+  },
+  {
+    "id": "imf-2026-06-ai-adjustment",
+    "entry_type": "prediction",
+    "text": "IMF First Deputy Managing Director Dan Katz argued that the aggregate labor-market impact of AI depends critically on how economies adjust. IMF staff estimate roughly 40% of jobs globally could be affected by AI in some way (changed tasks, skills, or structure) — not necessarily eliminated — with about 60% in advanced economies. Near-term gains may be strongest for high- and low-skill workers while demand for middle-skill and entry-level positions could weaken; the net impact is likely positive if productivity gains expand demand and create new tasks.",
+    "sound_bite": "AI could affect 40% of global jobs, with outcomes depending on economic adjustment.",
+    "speaker_name": "Dan Katz",
+    "speaker_type": "economist",
+    "organization": "International Monetary Fund",
+    "country": "International",
+    "date_made": "2026-06-25",
+    "topic_tags": [
+      "labor-market-shifts",
+      "job-transformation",
+      "skills-retraining",
+      "future-work-policy"
+    ],
+    "affected_group": "global workforce",
+    "geography_scope": "global",
+    "time_horizon_text": "adjustment over coming years",
+    "metric_hint": "~40% of jobs globally affected (~60% advanced economies)",
+    "citations": [
+      {
+        "source_id": "source-039",
+        "excerpt": "IMF staff estimate: approximately 40 percent of jobs globally could be affected by AI in some way (changed tasks, skill requirements, organizational structure), not necessarily eliminated... demand for middle-skill and entry-level positions could weaken.",
+        "excerpt_type": "unknown",
+        "relationship": "primary",
+        "retrieved_at": "2026-11-21"
+      }
+    ],
+    "notes": "IMF Finance & Development 'Straight Talk' piece by Dan Katz, published 2026-06-25.",
+    "forecast_type": "qualitative",
+    "target_window": {
+      "start": null,
+      "end": null,
+      "as_stated": "adjustment over coming years",
+      "derived": false
+    }
+  },
+  {
+    "id": "oecd-2026-07-employment-outlook",
+    "entry_type": "observation",
+    "text": "The OECD Employment Outlook 2026 found labour markets continued to show resilience over the past year even as signs of weakening emerged, with the average OECD unemployment rate relatively stable at 4.9% in May 2026 and employment and participation near record highs (72.1% and 76.7% in Q1 2026). It noted that local labour markets are being reshaped by technology shocks including AI, with some regions losing manufacturing jobs while others create more service and non-routine work.",
+    "sound_bite": "OECD unemployment remained relatively stable at 4.9% in May 2026.",
+    "speaker_name": "OECD",
+    "speaker_type": "institution",
+    "organization": "OECD",
+    "country": "International",
+    "date_made": "2026-07-07",
+    "topic_tags": [
+      "labor-market-shifts",
+      "ai-adoption",
+      "future-work-policy"
+    ],
+    "affected_group": "OECD workforce",
+    "geography_scope": "global",
+    "time_horizon_text": "2026",
+    "metric_hint": "OECD unemployment 4.9% (May 2026); employment rate 72.1% (Q1 2026)",
+    "citations": [
+      {
+        "source_id": "source-040",
+        "excerpt": "Labour Markets continue to be resilient, even as signs of weakening emerge... Local labour markets are also being reshaped by trade and technology shocks, including artificial intelligence, with some losing manufacturing jobs while others are creating more service jobs and non-routine work.",
+        "excerpt_type": "unknown",
+        "relationship": "primary",
+        "retrieved_at": "2026-11-21"
+      }
+    ],
+    "notes": "OECD Employment Outlook 2026, published 2026-07-07.",
+    "observed_period": {
+      "start": null,
+      "end": "2026-05",
+      "as_stated": "2026"
+    }
+  },
+  {
+    "id": "wef-2026-06-entry-level",
+    "entry_type": "observation",
+    "text": "The World Economic Forum's report 'Artificial Intelligence and the Future of Entry-Level Work' (June 2026) found that globally more than one in three young workers (37%) are employed in occupations with medium to high exposure to AI-driven task change — including 75% in Eastern Asia and 69% in Northern America. Business leaders were split on direction: 36% of executives believed AI would increase entry-level jobs while 38% expected a reduction; 39% of entry-level workers believed AI would increase their job security, while 18% expected it to decrease.",
+    "sound_bite": "37% of young workers globally hold jobs with medium to high exposure to AI-driven task change.",
+    "speaker_name": "World Economic Forum",
+    "speaker_type": "institution",
+    "organization": "World Economic Forum",
+    "country": "International",
+    "date_made": "2026-06",
+    "topic_tags": [
+      "job-displacement",
+      "job-creation",
+      "automation-ai-exposure",
+      "skills-retraining"
+    ],
+    "affected_group": "entry-level / young workers",
+    "geography_scope": "global",
+    "time_horizon_text": "2026-2030",
+    "metric_hint": "37% of young workers in medium/high AI-exposure occupations; executives 36% vs 38%",
+    "citations": [
+      {
+        "source_id": "source-041",
+        "excerpt": "Globally, more than one in three (37%) young workers are employed in occupations with medium to high exposure to AI-driven task change... 36% of executive leaders believe AI will increase entry-level jobs, while 38% expect a reduction.",
+        "excerpt_type": "unknown",
+        "relationship": "primary",
+        "retrieved_at": "2026-11-21"
+      }
+    ],
+    "notes": "WEF Insight Report, June 2026, in collaboration with PwC.",
+    "context_note": "Research about occupational exposure and survey expectations, not a count of jobs eliminated.",
+    "observed_period": {
+      "start": null,
+      "end": null,
+      "as_stated": "2026-2030"
+    }
+  },
+  {
+    "id": "pwc-2026-06-ai-jobs-barometer",
+    "entry_type": "observation",
+    "text": "PwC's 2026 AI Jobs Barometer finds AI linked to rising productivity, wages and headcount rather than only cost-cutting: productivity growth is 40% higher at the most AI-exposed companies than the least, and headcount growth at the most AI-exposed companies is outpacing the least exposed. It describes a two-track labour market — jobs 'professionalised' by AI growing twice as fast as 'democratised' jobs, with 42% faster wage growth since 2021; the most AI-exposed junior roles are 7x more likely to demand senior skills, while 'seniorised' entry-level roles grew 35% since 2019.",
+    "sound_bite": "Productivity growth is 40% higher at the most AI-exposed firms than at the least exposed.",
+    "speaker_name": "PwC",
+    "speaker_type": "institution",
+    "organization": "PwC",
+    "country": "International",
+    "date_made": "2026-06-15",
+    "topic_tags": [
+      "productivity-augmentation",
+      "job-creation",
+      "skills-retraining",
+      "labor-market-shifts"
+    ],
+    "affected_group": "global workforce",
+    "geography_scope": "global",
+    "time_horizon_text": "2026 report (trends since 2019/2021)",
+    "metric_hint": "+40% productivity growth; 2x professionalised job growth; 42% faster wage growth; 7x senior-skill demand; +35% seniorised entry roles",
+    "citations": [
+      {
+        "source_id": "source-042",
+        "excerpt": "Productivity growth is 40% higher at companies most exposed to AI versus least... jobs 'professionalised' by AI are growing twice as fast as jobs 'democratised' by AI with 42% faster wage growth since 2021.",
+        "excerpt_type": "unknown",
+        "relationship": "primary",
+        "retrieved_at": "2026-11-21"
+      }
+    ],
+    "notes": "PwC 2026 AI Jobs Barometer, published 2026-06-15.",
+    "context_note": "Observed associations between exposure, productivity, wages and headcount; not a causal estimate.",
+    "observed_period": {
+      "start": null,
+      "end": null,
+      "as_stated": "2026 report (trends since 2019/2021)"
+    }
+  },
+  {
+    "id": "yale-budget-lab-2026-09-tracking",
+    "entry_type": "observation",
+    "text": "The Budget Lab at Yale's ongoing tracking finds the US occupational mix is 'not yet changing in ways that clearly align with the introduction of AI,' that measures of AI usage 'show no connection to changes in employment or unemployment,' and that a synthetic differences-in-differences analysis 'does not yet clearly indicate an AI-related labor market footprint.' An earlier May 2026 analysis described an early-2026 labor market with low layoffs but also low hiring.",
+    "sound_bite": "Yale tracking finds no clear AI-related shift in the U.S. occupational mix or employment.",
+    "speaker_name": "The Budget Lab at Yale",
+    "speaker_type": "institution",
+    "organization": "Yale University",
+    "country": "United States",
+    "date_made": "2026-09-15",
+    "topic_tags": [
+      "labor-market-shifts",
+      "automation-ai-exposure",
+      "future-work-policy"
+    ],
+    "affected_group": "US workforce",
+    "geography_scope": "United States",
+    "time_horizon_text": "updated September 2026",
+    "metric_hint": "no measurable AI footprint in employment/unemployment data to date",
+    "citations": [
+      {
+        "source_id": "source-043",
+        "excerpt": "The occupational mix is not yet changing in ways that clearly align with the introduction of AI into the workforce... Measures of AI usage show no connection to changes in employment or unemployment.",
+        "excerpt_type": "unknown",
+        "relationship": "primary",
+        "retrieved_at": "2026-11-21"
+      }
+    ],
+    "notes": "Yale Budget Lab tracking page, published 2026-07-16, updated 2026-09-15.",
+    "observed_period": {
+      "start": null,
+      "end": "2026-09",
+      "as_stated": "updated September 2026"
+    }
+  },
+  {
+    "id": "goldman-sachs-2026-briggs-6-7pct",
+    "entry_type": "prediction",
+    "text": "Goldman Sachs Research economist Joseph Briggs' base case is that firms adopt AI at scale over about 10 years and 6-7% of workers are displaced during that transition, lifting the US unemployment rate by about 0.6 percentage points; if the transition is more frontloaded, 'the impacts on the economy are much larger.' Entry-level knowledge and content-creation workers are seen as most exposed to new AI deployments, though Briggs cautions this is 'not a foregone conclusion.'",
+    "sound_bite": "Goldman’s base case: AI could displace 6–7% of workers over a roughly 10-year transition.",
+    "speaker_name": "Joseph Briggs (Goldman Sachs Research)",
+    "speaker_type": "economist",
+    "organization": "Goldman Sachs",
+    "country": "United States",
+    "date_made": "2026",
+    "topic_tags": [
+      "job-displacement",
+      "ai-adoption",
+      "labor-market-shifts"
+    ],
+    "affected_group": "US workforce; entry-level knowledge workers",
+    "geography_scope": "United States / global",
+    "time_horizon_text": "~10-year adoption period",
+    "metric_hint": "6-7% displaced over ~10 years; +0.6pp unemployment; 300M jobs exposed globally",
+    "citations": [
+      {
+        "source_id": "source-044",
+        "excerpt": "In Briggs' base case, the timeline for firms to adopt AI on a wide scale is around 10 years, and 6-7% of workers will be displaced during that transition period... If it takes place over a decade, Goldman Sachs Research expects to see a 0.6 percentage point increase in the unemployment rate.",
+        "excerpt_type": "unknown",
+        "relationship": "primary",
+        "retrieved_at": "2026-11-21"
+      }
+    ],
+    "notes": "Goldman Sachs Research, 2026. Distinct from the Nov 2026 2027-outlook and the 2023 'two-thirds of jobs' estimate.",
+    "forecast_type": "quantitative",
+    "target_window": {
+      "start": null,
+      "end": null,
+      "as_stated": "~10-year adoption period",
+      "derived": false
+    }
+  },
+  {
+    "id": "benioff-2026-04-27-entry-level-hiring",
+    "entry_type": "announcement",
+    "text": "Salesforce CEO Marc Benioff pushed back on the idea that AI will eliminate entry-level jobs, announcing the company is hiring 1,000 new graduates and interns to build its AI systems: 'You are right they said AI would kill entry-level jobs. Meanwhile these grads and interns are building it—powering Agentforce & Headless360 at Salesforce.' He said the company needs 'more capacity because we have more demand than ever.' Separately, Salesforce has cut about 4,000 customer support roles since 2025.",
+    "sound_bite": "Salesforce announced plans to hire 1,000 graduates and interns for AI work.",
+    "speaker_name": "Marc Benioff",
+    "speaker_type": "ceo",
+    "organization": "Salesforce",
+    "country": "United States",
+    "date_made": "2026-04-27",
+    "topic_tags": [
+      "job-creation",
+      "skills-retraining",
+      "ai-adoption"
+    ],
+    "affected_group": "entry-level workers; Salesforce workforce",
+    "geography_scope": "United States",
+    "time_horizon_text": "April 2026",
+    "metric_hint": "1,000 new grads/interns hired; unemployment for 20-24yo near 5.6% (down from 9.2% peak)",
+    "citations": [
+      {
+        "source_id": "source-045",
+        "excerpt": "'We're hiring 1,000 new grads & interns right now to ride the AI exponential... You are right they said AI would kill entry-level jobs. Meanwhile these grads and interns are building it—powering Agentforce & Headless360 at Salesforce,' he said... 'I need more capacity because we have more demand than ever,' he said.",
+        "excerpt_type": "unknown",
+        "relationship": "secondary",
+        "retrieved_at": "2026-11-21"
+      }
+    ],
+    "notes": "Fortune, 2026-04-27. Quote from Benioff's X post.",
+    "context_note": "Hiring announcement, not completed hires; includes discussion of prior cuts.",
+    "observed_period": {
+      "start": null,
+      "end": null,
+      "as_stated": "April 2026"
+    }
+  },
+  {
+    "id": "chegg-2025-10-27-layoffs",
+    "entry_type": "announcement",
+    "text": "Chegg said it would lay off about 45% of its workforce — 388 employees — as the 'new realities' of artificial intelligence and reduced traffic from internet search led to plummeting revenue, and it replaced its CEO. The cuts followed a prior ~22% (248-employee) reduction in May 2025.",
+    "sound_bite": "Chegg announced cuts to 45% of its workforce, citing AI and declining search traffic.",
+    "speaker_name": "Chegg",
+    "speaker_type": "institution",
+    "organization": "Chegg",
+    "country": "United States",
+    "date_made": "2025-10-27",
+    "topic_tags": [
+      "job-displacement",
+      "ai-adoption"
+    ],
+    "affected_group": "Chegg workforce",
+    "geography_scope": "United States",
+    "time_horizon_text": "October 2025",
+    "metric_hint": "388 layoffs (~45%); prior 248 (~22%) in May 2025",
+    "citations": [
+      {
+        "source_id": "source-046",
+        "excerpt": "Chegg said on Monday it would lay off about 45% of its workforce, or 388 employees, as the 'new realities' of artificial intelligence and diminished traffic from internet search have led to plummeting revenue.",
+        "excerpt_type": "unknown",
+        "relationship": "secondary",
+        "retrieved_at": "2026-11-21"
+      }
+    ],
+    "notes": "CNBC, 2025-10-27. Documented historical event, not a prediction.",
+    "context_note": "Planned layoffs were announced; the archive does not establish that all cuts had been completed.",
+    "observed_period": {
+      "start": null,
+      "end": null,
+      "as_stated": "October 2025"
+    }
+  },
+  {
+    "id": "nyt-2026-11-06-october-jobs",
+    "entry_type": "observation",
+    "text": "The October 2026 U.S. jobs report showed hiring picking up and unemployment falling, with white-collar sectors mostly adding jobs: professional and business services added 70,000, financial activities added 7,000, while information employment fell slightly. Reporting noted AI 'does not appear to be leading to widespread job losses' but may be 'depressing hiring, particularly for entry-level positions in sectors including financial services and information.'",
+    "sound_bite": "October jobs report: professional and business services added 70,000 jobs.",
+    "speaker_name": "The New York Times (BLS data)",
+    "speaker_type": "journalist",
+    "organization": "The New York Times",
+    "country": "United States",
+    "date_made": "2026-11-06",
+    "topic_tags": [
+      "labor-market-shifts",
+      "automation-ai-exposure"
+    ],
+    "affected_group": "US workforce",
+    "geography_scope": "United States",
+    "time_horizon_text": "October 2026 data",
+    "metric_hint": "professional/business services +70,000; financial +7,000; information slightly down",
+    "citations": [
+      {
+        "source_id": "source-047",
+        "excerpt": "White-collar sectors mostly added jobs last month. Professional and business services... added 70,000 jobs. The financial sector added 7,000, while employment in the information sector fell slightly... [AI] does not appear to be leading to widespread job losses. But there are some indications that the rise of the technology is depressing hiring, particularly for entry-level positions.",
+        "excerpt_type": "unknown",
+        "relationship": "secondary",
+        "retrieved_at": "2026-11-21"
+      }
+    ],
+    "notes": "NYT live coverage of the October 2026 jobs report, 2026-11-06. Observed data, not a prediction.",
+    "context_note": "Reported labor-market statistics, not an estimate of AI-caused employment change.",
+    "observed_period": {
+      "start": "2026-10",
+      "end": "2026-10",
+      "as_stated": "October 2026 data"
+    }
+  },
+  {
+    "id": "deutsche-bank-2026-10-ai-efficiency",
+    "entry_type": "observation",
+    "text": "Deutsche Bank said AI is helping cut some smaller corporate lending decisions from weeks to minutes, and that AI has reduced some technology project times from about two years to three to six months. The bank reported €300 million in first-half 2026 operating efficiencies and plans more than €2.5 billion in additional technology spending between 2026 and 2028, per Reuters.",
+    "sound_bite": "Deutsche Bank says AI cuts some lending decisions from weeks to minutes.",
+    "speaker_name": "Deutsche Bank",
+    "speaker_type": "institution",
+    "organization": "Deutsche Bank",
+    "country": "Germany",
+    "date_made": "2026-10-26",
+    "topic_tags": [
+      "productivity-augmentation",
+      "ai-adoption"
+    ],
+    "affected_group": "banking operations and technology staff",
+    "geography_scope": "global",
+    "time_horizon_text": "2026",
+    "metric_hint": "loan decisions weeks→minutes; project times 2 years→3-6 months; €300M H1 2026 efficiencies; €2.5B tech spend 2026-2028",
+    "citations": [
+      {
+        "source_id": "source-048",
+        "excerpt": "AI is helping Deutsche Bank cut decisions for some smaller corporate lending from weeks to just minutes, its new technology chief said... AI cuts tech project times from years to months.",
+        "excerpt_type": "unknown",
+        "relationship": "secondary",
+        "retrieved_at": "2026-11-21"
+      }
+    ],
+    "notes": "Reuters, 2026-10-26 and 2026-06-18. Observed productivity data, not a prediction.",
+    "context_note": "Company-reported efficiency and investment plans, not economy-wide productivity.",
+    "observed_period": {
+      "start": null,
+      "end": null,
+      "as_stated": "2026"
+    }
+  },
+  {
+    "id": "bls-2026-10-unemployment",
+    "entry_type": "observation",
+    "text": "U.S. unemployment was 4.1% in October 2026 (seasonally adjusted). Nonfarm payroll employment increased by 165,000 during the month.",
+    "sound_bite": "U.S. unemployment at 4.1%; nonfarm payrolls rose by 165,000 in October 2026.",
+    "speaker_name": "U.S. Bureau of Labor Statistics",
+    "speaker_type": "institution",
+    "organization": "Bureau of Labor Statistics",
+    "country": "United States",
+    "date_made": "2026-11-06",
+    "topic_tags": [
+      "labor-market-shifts",
+      "job-creation"
+    ],
+    "affected_group": "U.S. labor force and nonfarm payroll employees",
+    "geography_scope": "United States",
+    "time_horizon_text": "October 2026",
+    "metric_hint": "Unemployment rate and monthly nonfarm payroll change",
+    "observed_period": {
+      "start": "2026-10",
+      "end": "2026-10",
+      "as_stated": "October 2026"
+    },
+    "citations": [
+      {
+        "source_id": "source-052",
+        "excerpt": "The October 2026 household survey reported 4.1% unemployment; the establishment survey reported 165,000 additional nonfarm jobs.",
+        "excerpt_type": "paraphrase",
+        "relationship": "primary",
+        "retrieved_at": "2026-12-03"
+      }
+    ],
+    "context_note": "Economy-wide measures across all causes of labor-market change. The payroll and unemployment estimates are from different surveys.",
+    "metrics": [
+      {
+        "id": "unemployment",
+        "name": "Unemployment rate",
+        "value": 4.1,
+        "unit": "percent",
+        "population": "Civilian labor force, seasonally adjusted",
+        "geography": "United States",
+        "period": "October 2026",
+        "source_id": "source-052",
+        "note": "All causes; the release does not isolate AI."
+      },
+      {
+        "id": "payroll-change",
+        "name": "Monthly change in nonfarm payroll employment",
+        "value": 165000,
+        "unit": "jobs",
+        "population": "Nonfarm payroll employees, seasonally adjusted",
+        "geography": "United States",
+        "period": "October 2026",
+        "source_id": "source-052",
+        "note": "Net change across all causes, not AI-attributed job creation."
+      }
+    ]
+  }
+]

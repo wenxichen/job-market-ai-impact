@@ -1,31 +1,39 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Prediction Detail · AI Job Market Predictions</title>
-    <meta
-      name="description"
-      content="Detailed source-backed prediction entry from the AI Job Market Predictions archive."
-    />
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <header class="hero hero-compact">
-      <div class="container">
-        <p class="eyebrow">Prediction detail</p>
-        <h1 id="detailTitle">Loading…</h1>
-        <p class="lede" id="detailSubtitle"></p>
-        <p><a class="back-link" href="./index.html">← Back to archive</a></p>
-      </div>
-    </header>
-
-    <main class="container detail-layout">
-      <section class="prediction-card detail-card" id="detailCard"></section>
-    </main>
-
-    <script src="prediction-detail.js" defer></script>
-    <footer class="page-footer"><span class="last-updated" data-last-updated hidden></span></footer>
-    <script src="last-updated.js" defer></script>
-  </body>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="A sourced entry from the AI Job Market Predictions archive." />
+  <title>Entry detail · AI Job Market Predictions</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="app.js" defer></script>
+</head>
+<body data-page="detail">
+  <a href="#main" class="skip-link">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>AI Job Market<br /><small>Predictions &amp; evidence</small></span></a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html">Compare</a>
+        <a href="timeline.html">Timeline</a>
+        <a href="archive.html" aria-current="page">Archive</a>
+        <a href="dashboard.html">Dashboard</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="container">
+    <div class="detail-back"><a href="archive.html" class="text-link">← Back to archive</a></div>
+    <div id="loadError" class="error-message" role="alert" hidden></div>
+    <p id="loading" class="loading" role="status">Loading archive…</p>
+    <div id="pageContent" hidden>
+<div id="entryDetail" class="detail-content" aria-live="polite"></div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>AI Job Market Predictions</p>
+      <span id="lastUpdated"></span>
+    </div>
+  </footer>
+</body>
 </html>
