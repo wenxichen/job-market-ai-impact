@@ -5,13 +5,15 @@
   "items": {
     "type": "object",
     "additionalProperties": false,
-    "required": ["id", "title", "prediction_id", "claim", "resolution_criteria", "evidence", "status", "reviewed_at"],
+    "required": ["id", "title", "prediction_id", "claim", "direction", "direction_label", "resolution_criteria", "evidence", "status", "reviewed_at"],
     "properties": {
       "id": { "type": "string", "minLength": 1 },
       "title": { "type": "string", "minLength": 1 },
       "prediction_id": { "type": "string" },
       "prediction_metric_id": { "type": "string" },
       "claim": { "type": "string" },
+      "direction": { "enum": ["positive", "negative", "mixed", "neutral"], "description": "Predicted labor-market direction, independent of accuracy or resolution status." },
+      "direction_label": { "type": "string", "minLength": 1, "description": "The predicted outcome and its direction, e.g. ↑ Employment or ↑ Unemployment." },
       "resolution_criteria": { "type": "string" },
       "evidence": {
         "type": "array",

@@ -2,6 +2,14 @@
 
 Record completed project changes in reverse chronological order. Describe the date, what changed, and any material limitations. Future work belongs in [IMPLEMENTATION_PLAN.md](IMPLEMENTATION_PLAN.md).
 
+## 2026-12-03 — Compare forecast direction and coverage
+
+- Added positive, negative, mixed, and neutral direction labels and colors to the forecast side of comparison cards, independently of their review status. Kept teal for evidence and the existing blue forecast type on other pages.
+- Added search and direction/status filters with coverage counts to keep the expanded Compare page navigable.
+- Expanded from four to 42 comparisons covering all 34 archived predictions. Split several multi-claim forecasts, including four BLS occupational projections, into independently assessable items. Preserved the original comparison and entry IDs.
+- Added ten selectively sourced observations and their ten source records (76 archive entries and 62 sources in total), and structured relevant existing metrics. The 2023–2025 BLS interim occupational comparisons use different projection vintages; other evidence often differs in geography, denominator or measure. Documented scope and limits on each card.
+- Thirteen comparisons remain open and 29 have insufficient evidence for a verdict. No unsupported met/missed outcomes were assigned. The owner-maintained requirements and deferred History page are unchanged.
+
 ## 2026-12-03 — Timeline sound bites
 
 - Added a concise editorial sound bite for each of the 66 entries and made it the prominent headline in both timeline modes. Full entry text remains available on expansion, with source links and entry detail URLs preserved.

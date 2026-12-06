@@ -4,22 +4,22 @@ The owner-maintained [REQUIREMENTS.md](REQUIREMENTS.md) defines the product. Thi
 
 ## Current release
 
-**Status:** Implemented locally on December 3, 2026, following owner approval. Ready for review.
+**Status:** Four-page revamp implemented; forecast direction and expanded comparison coverage updated locally on December 3, 2026. Ready for owner review.
 
 - Prioritize the website revamp over collecting new data. Provide the first four pages (Compare, Timeline, Archive, Dashboard) and both timeline views, using the existing collection as the foundation. Keep the archive and existing detail links usable.
-- Start Compare with three to five sourced examples. Prioritize entry-level work, layoffs, and job creation where suitable evidence is available.
+- The initial four comparisons have been expanded to cover all archived predictions. Keep individual claims separate where a source makes multiple forecasts, and distinguish quantified outcomes from open-ended scenarios.
 - Review the existing data labels before using them in navigation, filters, or totals. Include labor market and productivity observations alongside layoff observations, and distinguish announced cuts from measured job losses.
 - History is deferred. When the owner approves that page, start with a small number of sourced historical examples. Expand the dataset after the page structure, visual design, and comparison experience are established.
 
 ## Current data inventory
 
-The migration retains all 65 original entry IDs and their archived citations, adds one BLS observation and three further primary-source citations, and introduces four curated comparisons. The live archive now contains 66 entries (34 predictions, 27 observations, and 5 announcements) and 52 distinct sources. The obsolete CSV, previous flat JSON collection, and its schema have been removed. Research notes remain available as supporting material.
+The migration retains all 65 original entry IDs and their archived citations. The December 3 comparison expansion adds ten evidence observations and ten cited sources to the initial release. The live archive contains 76 entries (34 predictions, 37 observations, and 5 announcements), 62 distinct sources, and 42 comparisons covering all 34 archived prediction records. The obsolete CSV, previous flat JSON collection, and its schema remain removed. Research notes remain available as supporting material.
 
 | File | Contents |
 | --- | --- |
-| `sources.json` / `sources-schema.json` | 52 source records and their schema |
-| `entries.json` / `entries-schema.json` | 66 archive records and their schema |
-| `comparisons.json` / `comparisons-schema.json` | Four curated comparisons and their schema |
+| `sources.json` / `sources-schema.json` | 62 source records and their schema |
+| `entries.json` / `entries-schema.json` | 76 archive records and their schema |
+| `comparisons.json` / `comparisons-schema.json` | 42 comparisons covering 34 predictions and their schema |
 
 ## Pre-migration audit
 
@@ -63,7 +63,7 @@ Fields:
 - **Citation:** `source_id`, `excerpt`, `excerpt_type` (quote, paraphrase, unknown), `relationship` (primary, secondary, unknown), `retrieved_at`. Keep the excerpt and retrieval date with the individual citation because readers may retrieve the same page at different times and cite different passages.
 - **Target window / observed period:** `start`, `end`, `as_stated`; for a forecast target, include whether the dates were derived. Allow partial dates and unknown bounds instead of inventing precision.
 - **Metric (optional):** metric name, value or range, unit, population, geography, period and baseline when applicable. Use only for claims with identifiable metrics; keep detailed qualifiers.
-- **Comparison:** `id`, `prediction_id`, `claim` (the particular part being evaluated), `resolution_criteria`, `evidence` (entry IDs with direct, interim, or contextual relationships and relevant limitations), `status`, `reviewed_at`.
+- **Comparison:** `id`, `prediction_id`, `claim` (the particular part being evaluated), `direction` (positive, negative, mixed, neutral), `direction_label` (the outcome and its movement), `resolution_criteria`, `evidence` (entry IDs with direct, interim, or contextual relationships and relevant limitations), `status`, `reviewed_at`. Direction captures the predicted labor-market effect, not the forecast's truth or numeric sign: for example, higher unemployment is negative, whereas higher employment is positive.
 
 For example, the two existing Anthropic Economic Index entries can share a source ID for `https://www.anthropic.com/news/the-anthropic-economic-index`. The research team's usage breakdown can be classified as an observation, while the forward-looking statement remains a prediction. Their excerpts and retrieval metadata remain attached to the relevant entries. A comparison can link these or other entries when the evidence is relevant, without assigning a blanket verdict to a source or speaker.
 
@@ -88,13 +88,17 @@ For example, the two existing Anthropic Economic Index entries can share a sourc
 
 ## Follow-up tasks
 
-- [ ] Expand curated comparisons to cover every sufficiently measurable archived prediction. Link relevant evidence, define resolution criteria, record its limitations, and update the comparison status as evidence becomes available.
+- [x] Expand curated comparisons to cover every sufficiently measurable archived prediction. All 34 archived prediction records now have at least one comparison, including qualitative claims labeled insufficient evidence where no defined test or comparable outcome is available.
+- [x] Add direction-specific forecast colors and text labels on Compare, with searchable comparisons and direction/status filters. As requested by the owner, this is a Compare-specific exception to the general blue prediction color; timeline and archive type colors remain unchanged.
+- [ ] Continue reviewing evidence as forecast windows mature; add evaluations of additional distinct claims within existing records where useful. Prioritize comparable measurements over collecting more loosely related context. Currently 13 comparisons are still open and 29 have insufficient evidence; none has a final met/missed verdict.
 
 ## Local verification
 
+- Verified the expanded JSON collections against the constraints used in the project schemas, checked every source and evidence link by ID, preserved original entries and comparison anchors, and confirmed all 34 predictions have comparisons. Checked JavaScript syntax and rendered all 42 cards in the local browser, including positive and negative coloring, combined filters, and reset.
+
 - Checked declared schema constraints, unique IDs and URLs, references between source, entry and comparison records, and preservation of every legacy citation. A standalone JSON Schema validator was unavailable; the checks covered the constraints used by these schemas.
 - Opened all four pages in the browser and exercised both timeline modes, archive search, entry type filtering, reset, and a legacy detail URL. Confirmed no horizontal overflow at a 390-pixel viewport on the four pages.
-- Data coverage is still limited to the existing archive and a few selectively verified sources. The four comparisons remain open, and contextual evidence cannot settle the forecasts. History remains deferred.
+- Data coverage has been expanded selectively using official occupational employment estimates, productivity and labor turnover releases, Census AI-use research, revised ILO exposure and global employment estimates, Anthropic usage research, the latest Challenger report, a workplace productivity study, and a first-hand IBM CEO interview. Most evidence is contextual, and it cannot settle forecasts with different definitions, populations, time windows or causal claims. History remains deferred.
 
 ## Additional source candidates
 

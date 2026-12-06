@@ -128,7 +128,19 @@
       "end": "2026-11-14",
       "as_stated": "next 12 months (2026)",
       "derived": true
-    }
+    },
+    "metrics": [
+      {
+        "id": "leaders-expect-impact",
+        "name": "Surveyed HR leaders expecting job impacts",
+        "value": 89,
+        "unit": "percent",
+        "population": "Surveyed senior HR leaders",
+        "geography": "Surveyed firms",
+        "period": "Next 12 months",
+        "source_id": "source-004"
+      }
+    ]
   },
   {
     "id": "dario-amodei-2025-05-28-cnbc-001",
@@ -273,7 +285,53 @@
       "end": "2033",
       "as_stated": "2023 to 2033",
       "derived": false
-    }
+    },
+    "metrics": [
+      {
+        "id": "software-developers",
+        "name": "Projected employment change — Software developers",
+        "value": 17.9,
+        "unit": "percent",
+        "population": "Software developers",
+        "geography": "United States",
+        "period": "2023–2033",
+        "source_id": "source-006",
+        "baseline": "1,692,100 jobs (2023 projection vintage)"
+      },
+      {
+        "id": "paralegals",
+        "name": "Projected employment change — Paralegals and legal assistants",
+        "value": 1.2,
+        "unit": "percent",
+        "population": "Paralegals and legal assistants",
+        "geography": "United States",
+        "period": "2023–2033",
+        "source_id": "source-006",
+        "baseline": "366,200 jobs (2023 projection vintage)"
+      },
+      {
+        "id": "credit-analysts",
+        "name": "Projected employment change — Credit analysts",
+        "value": -3.9,
+        "unit": "percent",
+        "population": "Credit analysts",
+        "geography": "United States",
+        "period": "2023–2033",
+        "source_id": "source-006",
+        "baseline": "73,700 jobs (2023 projection vintage)"
+      },
+      {
+        "id": "claims-adjusters",
+        "name": "Projected employment change — Claims adjusters, examiners, and investigators",
+        "value": -4.4,
+        "unit": "percent",
+        "population": "Claims adjusters, examiners, and investigators",
+        "geography": "United States",
+        "period": "2023–2033",
+        "source_id": "source-006",
+        "baseline": "345,200 jobs (2023 projection vintage)"
+      }
+    ]
   },
   {
     "id": "anthropic-research-team-2025-02-10-anthropic-001",
@@ -446,7 +504,20 @@
       "end": "2030",
       "as_stated": "2025 to 2030",
       "derived": false
-    }
+    },
+    "metrics": [
+      {
+        "id": "net-jobs",
+        "name": "Projected net jobs created",
+        "value": 78000000,
+        "unit": "jobs",
+        "population": "Global employment",
+        "geography": "Global",
+        "period": "2025–2030",
+        "source_id": "source-009",
+        "note": "All drivers in WEF's Future of Jobs survey, not AI alone."
+      }
+    ]
   },
   {
     "id": "gs-2025-ai-workforce",
@@ -485,7 +556,42 @@
       "end": null,
       "as_stated": "transition period (displacement temporary, ~2 years)",
       "derived": false
-    }
+    },
+    "metrics": [
+      {
+        "id": "productivity-level",
+        "name": "Potential productivity level increase",
+        "value": 15,
+        "unit": "percent",
+        "population": "U.S. and developed-market labor productivity",
+        "geography": "U.S. and developed markets",
+        "period": "Full adoption",
+        "source_id": "source-010"
+      },
+      {
+        "id": "displaced-share",
+        "name": "Potential workforce displacement",
+        "value": {
+          "min": 6,
+          "max": 7
+        },
+        "unit": "percent",
+        "population": "Workforce",
+        "geography": "United States",
+        "period": "AI adoption transition",
+        "source_id": "source-010"
+      },
+      {
+        "id": "unemployment-increase",
+        "name": "Potential unemployment above trend",
+        "value": 0.5,
+        "unit": "percentage_points",
+        "population": "Labor force",
+        "geography": "United States",
+        "period": "AI adoption transition",
+        "source_id": "source-010"
+      }
+    ]
   },
   {
     "id": "alm-2025-job-displacement",
@@ -522,7 +628,19 @@
       "end": "2030",
       "as_stated": "2025 to 2030",
       "derived": false
-    }
+    },
+    "metrics": [
+      {
+        "id": "net-jobs",
+        "name": "Restated WEF projected net jobs",
+        "value": 78000000,
+        "unit": "jobs",
+        "population": "Global employment",
+        "geography": "Global",
+        "period": "2025–2030",
+        "source_id": "source-011"
+      }
+    ]
   },
   {
     "id": "elon-musk-2024-05-23-cnn-001",
@@ -597,7 +715,20 @@
       "end": null,
       "as_stated": "not specified",
       "derived": false
-    }
+    },
+    "metrics": [
+      {
+        "id": "global-exposure",
+        "name": "Global jobs potentially exposed to AI",
+        "value": 40,
+        "unit": "percent",
+        "population": "Global workforce",
+        "geography": "Global",
+        "period": "Potential exposure",
+        "source_id": "source-013",
+        "note": "Modeled potential exposure, not realized job loss."
+      }
+    ]
   },
   {
     "id": "ursula-von-der-leyen-2024-01-23-wef-001",
@@ -856,7 +987,20 @@
       "end": null,
       "as_stated": "not specified",
       "derived": false
-    }
+    },
+    "metrics": [
+      {
+        "id": "global-exposure",
+        "name": "Jobs potentially affected by AI",
+        "value": 40,
+        "unit": "percent",
+        "population": "Global workforce",
+        "geography": "Global",
+        "period": "Potential exposure",
+        "source_id": "source-016",
+        "note": "Modeled potential exposure, not realized job loss."
+      }
+    ]
   },
   {
     "id": "elon-musk-2023-11-03-cnbcafrica-001",
@@ -966,7 +1110,20 @@
       "end": null,
       "as_stated": "not specified",
       "derived": false
-    }
+    },
+    "metrics": [
+      {
+        "id": "high-income-automation",
+        "name": "Potential automation exposure in richer countries",
+        "value": 5.5,
+        "unit": "percent",
+        "population": "Employment in richer countries",
+        "geography": "High-income countries",
+        "period": "2023 model",
+        "source_id": "source-018",
+        "note": "Modeled potential exposure, not realized job loss."
+      }
+    ]
   },
   {
     "id": "bill-gates-2023-07-12-cnbc-001",
@@ -1079,7 +1236,20 @@
       "end": "2028-05-03",
       "as_stated": "next five years",
       "derived": true
-    }
+    },
+    "metrics": [
+      {
+        "id": "adoption",
+        "name": "Surveyed companies expected to adopt generative AI",
+        "value": 75,
+        "unit": "percent",
+        "population": "Companies in WEF survey",
+        "geography": "Global",
+        "period": "By 2028",
+        "source_id": "source-021",
+        "note": "Approximate share."
+      }
+    ]
   },
   {
     "id": "arvind-krishna-2023-05-01-reuters-001",
@@ -1166,7 +1336,20 @@
       "end": "2027",
       "as_stated": "by 2027",
       "derived": false
-    }
+    },
+    "metrics": [
+      {
+        "id": "net-jobs",
+        "name": "Projected net employment change",
+        "value": -14000000,
+        "unit": "jobs",
+        "population": "Global employment",
+        "geography": "Global",
+        "period": "2023–2027",
+        "source_id": "source-023",
+        "note": "69 million new jobs less 83 million eliminated; all macrotrends."
+      }
+    ]
   },
   {
     "id": "saadia-zahidi-2023-04-30-wef-001",
@@ -1240,7 +1423,19 @@
       "end": null,
       "as_stated": "not specified",
       "derived": false
-    }
+    },
+    "metrics": [
+      {
+        "id": "fte-exposure",
+        "name": "Full-time-equivalent work potentially exposed",
+        "value": 300000000,
+        "unit": "FTEs",
+        "population": "Global work tasks",
+        "geography": "Global",
+        "period": "Potential exposure",
+        "source_id": "source-024"
+      }
+    ]
   },
   {
     "id": "joseph-briggs-devesh-kodnani-2023-04-05-gs-002",
@@ -1862,7 +2057,19 @@
       "end": null,
       "as_stated": "early estimate of potential LLM impact",
       "derived": false
-    }
+    },
+    "metrics": [
+      {
+        "id": "workers-exposed",
+        "name": "Workers with at least 10% of tasks exposed",
+        "value": 80,
+        "unit": "percent",
+        "population": "U.S. workforce",
+        "geography": "United States",
+        "period": "Potential LLM exposure",
+        "source_id": "source-032"
+      }
+    ]
   },
   {
     "id": "goldman-sachs-2026-11-layoff-outlook",
@@ -1900,7 +2107,20 @@
       "end": null,
       "as_stated": "2027 and subsequent years",
       "derived": false
-    }
+    },
+    "metrics": [
+      {
+        "id": "max-displacement",
+        "name": "Potential workers displaced during the transition",
+        "value": 9,
+        "unit": "percent",
+        "population": "Workers",
+        "geography": "United States",
+        "period": "AI adoption transition",
+        "source_id": "source-033",
+        "note": "Upper estimate, not a central forecast."
+      }
+    ]
   },
   {
     "id": "gartner-2026-11-net-jobs",
@@ -2174,7 +2394,20 @@
       "end": null,
       "as_stated": "adjustment over coming years",
       "derived": false
-    }
+    },
+    "metrics": [
+      {
+        "id": "global-exposure",
+        "name": "Jobs potentially affected by AI",
+        "value": 40,
+        "unit": "percent",
+        "population": "Global workforce",
+        "geography": "Global",
+        "period": "Potential exposure",
+        "source_id": "source-039",
+        "note": "Modeled potential exposure, not realized job loss."
+      }
+    ]
   },
   {
     "id": "oecd-2026-07-employment-outlook",
@@ -2283,7 +2516,42 @@
       "start": null,
       "end": null,
       "as_stated": "2026 report (trends since 2019/2021)"
-    }
+    },
+    "metrics": [
+      {
+        "id": "productivity-growth-gap",
+        "name": "Relative productivity growth advantage of most AI-exposed companies",
+        "value": 40,
+        "unit": "percent",
+        "population": "Most vs. least AI-exposed companies",
+        "geography": "Global",
+        "period": "2026 report",
+        "source_id": "source-042",
+        "note": "Exposure association; not a causal productivity-level increment."
+      },
+      {
+        "id": "wage-growth-gap",
+        "name": "Relative wage growth advantage of AI-professionalised jobs",
+        "value": 42,
+        "unit": "percent",
+        "population": "AI-professionalised vs. AI-democratised jobs",
+        "geography": "Global",
+        "period": "Since 2021",
+        "source_id": "source-042",
+        "note": "Relative growth difference, not percentage-point difference or a causal estimate."
+      },
+      {
+        "id": "senior-skill-demand",
+        "name": "Relative demand for senior skills in highly AI-exposed junior roles",
+        "value": 7,
+        "unit": "times",
+        "population": "Highly AI-exposed junior roles",
+        "geography": "Global",
+        "period": "2026 report",
+        "source_id": "source-042",
+        "note": "Relative likelihood, not causal evidence."
+      }
+    ]
   },
   {
     "id": "yale-budget-lab-2026-09-tracking",
@@ -2355,7 +2623,32 @@
       "end": null,
       "as_stated": "~10-year adoption period",
       "derived": false
-    }
+    },
+    "metrics": [
+      {
+        "id": "displaced-share",
+        "name": "Potential workforce displacement",
+        "value": {
+          "min": 6,
+          "max": 7
+        },
+        "unit": "percent",
+        "population": "Workers",
+        "geography": "United States",
+        "period": "Approximately ten-year adoption transition",
+        "source_id": "source-044"
+      },
+      {
+        "id": "unemployment-increase",
+        "name": "Potential increase in unemployment",
+        "value": 0.6,
+        "unit": "percentage_points",
+        "population": "U.S. labor force",
+        "geography": "United States",
+        "period": "Approximately ten-year adoption transition",
+        "source_id": "source-044"
+      }
+    ]
   },
   {
     "id": "benioff-2026-04-27-entry-level-hiring",
@@ -2555,5 +2848,564 @@
         "note": "Net change across all causes, not AI-attributed job creation."
       }
     ]
+  },
+  {
+    "id": "census-2026-ai-use",
+    "entry_type": "observation",
+    "text": "Between November 2025 and January 2026, 18% of firms reported AI use in a business function; workers used AI for tasks at 23% of firms. Among AI-using firms, 66% used AI solely to augment tasks rather than automate them.",
+    "sound_bite": "18% of U.S. firms use AI in business functions; most AI users report augmentation only.",
+    "speaker_name": "U.S. Census Bureau",
+    "speaker_type": "institution",
+    "organization": "U.S. Census Bureau",
+    "country": "United States",
+    "date_made": "2026-04",
+    "topic_tags": [
+      "ai-adoption",
+      "productivity-augmentation",
+      "job-transformation"
+    ],
+    "affected_group": "U.S. employer businesses",
+    "geography_scope": "United States",
+    "observed_period": {
+      "start": "2025-11",
+      "end": "2026-01",
+      "as_stated": "November 2025–January 2026"
+    },
+    "citations": [
+      {
+        "source_id": "source-053",
+        "excerpt": "Business Trends and Outlook Survey research reports business-function AI use, worker task use and task augmentation.",
+        "excerpt_type": "paraphrase",
+        "relationship": "primary",
+        "retrieved_at": "2026-12-03"
+      }
+    ],
+    "metrics": [
+      {
+        "id": "firm-adoption",
+        "name": "Firms using AI in a business function",
+        "value": 18,
+        "unit": "percent",
+        "population": "U.S. employer firms",
+        "geography": "United States",
+        "period": "Nov 2025–Jan 2026",
+        "source_id": "source-053"
+      },
+      {
+        "id": "worker-task-use",
+        "name": "Firms where workers use AI for tasks",
+        "value": 23,
+        "unit": "percent",
+        "population": "U.S. employer firms",
+        "geography": "United States",
+        "period": "Nov 2025–Jan 2026",
+        "source_id": "source-053"
+      },
+      {
+        "id": "augmentation-only",
+        "name": "AI-using firms reporting solely task augmentation",
+        "value": 66,
+        "unit": "percent",
+        "population": "AI-using firms",
+        "geography": "United States",
+        "period": "Nov 2025–Jan 2026",
+        "source_id": "source-053"
+      }
+    ],
+    "context_note": "Survey-based firm estimates, not the percentage of individual workers or jobs affected. Business use, task augmentation and job loss are different outcomes."
+  },
+  {
+    "id": "ilo-2025-refined-exposure",
+    "entry_type": "observation",
+    "text": "The ILO's refined occupational exposure model estimates that one quarter of global employment is in occupations with some generative AI exposure. The highest exposure gradient includes 3.3% of global employment; any exposure is estimated at 34% in high-income and 11% in low-income countries.",
+    "sound_bite": "One in four workers globally is in an occupation with some generative AI exposure.",
+    "speaker_name": "International Labour Organization",
+    "speaker_type": "institution",
+    "organization": "International Labour Organization",
+    "country": "International",
+    "date_made": "2025-05-20",
+    "topic_tags": [
+      "automation-ai-exposure",
+      "global-labor-market",
+      "job-transformation"
+    ],
+    "affected_group": "Workers across occupational and income groups",
+    "geography_scope": "Global",
+    "observed_period": {
+      "start": "2025",
+      "end": "2025",
+      "as_stated": "2025 refined exposure model"
+    },
+    "citations": [
+      {
+        "source_id": "source-054",
+        "excerpt": "The updated model estimates exposure by task and occupation, with higher exposure in high-income economies.",
+        "excerpt_type": "paraphrase",
+        "relationship": "primary",
+        "retrieved_at": "2026-12-03"
+      }
+    ],
+    "metrics": [
+      {
+        "id": "global-exposure",
+        "name": "Employment with some GenAI exposure",
+        "value": 25,
+        "unit": "percent",
+        "population": "Global employment",
+        "geography": "Global",
+        "period": "2025 model",
+        "source_id": "source-054"
+      },
+      {
+        "id": "highest-exposure",
+        "name": "Employment in highest exposure gradient",
+        "value": 3.3,
+        "unit": "percent",
+        "population": "Global employment",
+        "geography": "Global",
+        "period": "2025 model",
+        "source_id": "source-054"
+      },
+      {
+        "id": "high-income-exposure",
+        "name": "Employment with some GenAI exposure",
+        "value": 34,
+        "unit": "percent",
+        "population": "Employment in high-income countries",
+        "geography": "High-income countries",
+        "period": "2025 model",
+        "source_id": "source-054"
+      },
+      {
+        "id": "low-income-exposure",
+        "name": "Employment with some GenAI exposure",
+        "value": 11,
+        "unit": "percent",
+        "population": "Employment in low-income countries",
+        "geography": "Low-income countries",
+        "period": "2025 model",
+        "source_id": "source-054"
+      }
+    ],
+    "context_note": "A modeled potential-exposure index, not observed automation or layoffs; definitions differ from the ILO's 2023 index and IMF estimates."
+  },
+  {
+    "id": "bls-2025-occupation-employment",
+    "entry_type": "observation",
+    "text": "The 2025 National Employment Matrix estimates 1,717,800 software developers, 404,900 paralegals and legal assistants, 64,700 credit analysts, and 376,100 claims adjusters, examiners and investigators. Relative changes are calculated against the 2023 figures in the original BLS projection article.",
+    "sound_bite": "2025 employment estimates show growth in three tracked occupations and a decline in credit analysts.",
+    "speaker_name": "U.S. Bureau of Labor Statistics",
+    "speaker_type": "institution",
+    "organization": "U.S. Bureau of Labor Statistics",
+    "country": "United States",
+    "date_made": "2026-08-27",
+    "topic_tags": [
+      "labor-market-shifts",
+      "job-creation",
+      "job-displacement"
+    ],
+    "affected_group": "Four selected occupations",
+    "geography_scope": "United States",
+    "observed_period": {
+      "start": "2023",
+      "end": "2025",
+      "as_stated": "2023 baseline and 2025 estimate"
+    },
+    "citations": [
+      {
+        "source_id": "source-055",
+        "excerpt": "2025 National Employment Matrix employment counts for the four occupations.",
+        "excerpt_type": "paraphrase",
+        "relationship": "primary",
+        "retrieved_at": "2026-12-03"
+      },
+      {
+        "source_id": "source-006",
+        "excerpt": "2023 National Employment Matrix counts in the original AI impact article.",
+        "excerpt_type": "paraphrase",
+        "relationship": "primary",
+        "retrieved_at": "2026-12-03"
+      }
+    ],
+    "metrics": [
+      {
+        "id": "software-developers",
+        "name": "Estimated employment change — Software developers",
+        "value": 1.5,
+        "unit": "percent",
+        "population": "Software developers",
+        "geography": "United States",
+        "period": "2023–2025",
+        "source_id": "source-055",
+        "baseline": "1,692,100 jobs (2023 projection vintage)",
+        "note": "2025 estimate: 1,717,800. Cross-vintage calculation; revisions may affect the comparison."
+      },
+      {
+        "id": "paralegals",
+        "name": "Estimated employment change — Paralegals and legal assistants",
+        "value": 10.6,
+        "unit": "percent",
+        "population": "Paralegals and legal assistants",
+        "geography": "United States",
+        "period": "2023–2025",
+        "source_id": "source-055",
+        "baseline": "366,200 jobs (2023 projection vintage)",
+        "note": "2025 estimate: 404,900. Cross-vintage calculation; revisions may affect the comparison."
+      },
+      {
+        "id": "credit-analysts",
+        "name": "Estimated employment change — Credit analysts",
+        "value": -12.2,
+        "unit": "percent",
+        "population": "Credit analysts",
+        "geography": "United States",
+        "period": "2023–2025",
+        "source_id": "source-055",
+        "baseline": "73,700 jobs (2023 projection vintage)",
+        "note": "2025 estimate: 64,700. Cross-vintage calculation; revisions may affect the comparison."
+      },
+      {
+        "id": "claims-adjusters",
+        "name": "Estimated employment change — Claims adjusters, examiners, and investigators",
+        "value": 9.0,
+        "unit": "percent",
+        "population": "Claims adjusters, examiners, and investigators",
+        "geography": "United States",
+        "period": "2023–2025",
+        "source_id": "source-055",
+        "baseline": "345,200 jobs (2023 projection vintage)",
+        "note": "2025 estimate: 376,100. Cross-vintage calculation; revisions may affect the comparison."
+      }
+    ],
+    "context_note": "Comparison crosses projection vintages. Revisions and other economic drivers can affect changes; the figures are not AI-attributed job changes."
+  },
+  {
+    "id": "bls-2026-q3-productivity",
+    "entry_type": "observation",
+    "text": "Preliminary third-quarter 2026 estimates show nonfarm business labor productivity increased 2.1% from the same quarter one year earlier.",
+    "sound_bite": "U.S. nonfarm business productivity rose 2.1% year over year in Q3 2026.",
+    "speaker_name": "U.S. Bureau of Labor Statistics",
+    "speaker_type": "institution",
+    "organization": "U.S. Bureau of Labor Statistics",
+    "country": "United States",
+    "date_made": "2026-11-05",
+    "topic_tags": [
+      "productivity-augmentation",
+      "labor-market-shifts"
+    ],
+    "affected_group": "Nonfarm business sector",
+    "geography_scope": "United States",
+    "observed_period": {
+      "start": "2025-09",
+      "end": "2026-09",
+      "as_stated": "Q3 2025 to Q3 2026"
+    },
+    "citations": [
+      {
+        "source_id": "source-056",
+        "excerpt": "The preliminary release reports year-over-year change in nonfarm business output per hour.",
+        "excerpt_type": "paraphrase",
+        "relationship": "primary",
+        "retrieved_at": "2026-12-03"
+      }
+    ],
+    "metrics": [
+      {
+        "id": "productivity-yoy",
+        "name": "Labor productivity change, year over year",
+        "value": 2.1,
+        "unit": "percent",
+        "population": "Nonfarm business sector",
+        "geography": "United States",
+        "period": "Q3 2026 vs Q3 2025",
+        "source_id": "source-056"
+      }
+    ],
+    "context_note": "Preliminary all-cause change in output per hour; not a causal estimate of AI's contribution or the long-run productivity level effect."
+  },
+  {
+    "id": "anthropic-2026-01-economic-index",
+    "entry_type": "observation",
+    "text": "Anthropic's January Economic Index classifies November 2025 Claude.ai conversations as 52% augmentation and 45% automation, with the remainder outside these categories.",
+    "sound_bite": "In November 2025 Claude.ai conversations, augmentation accounted for 52% and automation for 45%.",
+    "speaker_name": "Anthropic Research",
+    "speaker_type": "institution",
+    "organization": "Anthropic",
+    "country": "International",
+    "date_made": "2026-01-15",
+    "topic_tags": [
+      "ai-adoption",
+      "productivity-augmentation",
+      "automation-ai-exposure"
+    ],
+    "affected_group": "Claude.ai conversations",
+    "geography_scope": "Global",
+    "observed_period": {
+      "start": "2025-11",
+      "end": "2025-11",
+      "as_stated": "November 2025 Claude.ai usage"
+    },
+    "citations": [
+      {
+        "source_id": "source-057",
+        "excerpt": "The January Economic Index reports the November Claude.ai interaction classifications.",
+        "excerpt_type": "paraphrase",
+        "relationship": "primary",
+        "retrieved_at": "2026-12-03"
+      }
+    ],
+    "metrics": [
+      {
+        "id": "augmentation",
+        "name": "Augmentation share of Claude.ai conversations",
+        "value": 52,
+        "unit": "percent",
+        "population": "Claude.ai conversations",
+        "geography": "Global",
+        "period": "Nov 2025",
+        "source_id": "source-057"
+      },
+      {
+        "id": "automation",
+        "name": "Automation share of Claude.ai conversations",
+        "value": 45,
+        "unit": "percent",
+        "population": "Claude.ai conversations",
+        "geography": "Global",
+        "period": "Nov 2025",
+        "source_id": "source-057"
+      }
+    ],
+    "context_note": "A product-specific interaction classification, not a representative labor market measure or count of jobs."
+  },
+  {
+    "id": "challenger-2026-11-ai-cuts",
+    "entry_type": "observation",
+    "text": "U.S. employers announced 142,393 job cuts citing AI from January through November 2026, including 20,992 in November. AI accounted for 21% of year-to-date announced cuts.",
+    "sound_bite": "U.S. employers announced 142,393 cuts citing AI in January–November 2026.",
+    "speaker_name": "Challenger, Gray & Christmas",
+    "speaker_type": "institution",
+    "organization": "Challenger, Gray & Christmas",
+    "country": "United States",
+    "date_made": "2026-12-03",
+    "topic_tags": [
+      "job-displacement",
+      "labor-market-shifts"
+    ],
+    "affected_group": "U.S. employers",
+    "geography_scope": "United States",
+    "observed_period": {
+      "start": "2026-01",
+      "end": "2026-11",
+      "as_stated": "January–November 2026"
+    },
+    "citations": [
+      {
+        "source_id": "source-058",
+        "excerpt": "The November job-cut report identifies announced cuts attributed to AI and their share of total announcements.",
+        "excerpt_type": "paraphrase",
+        "relationship": "primary",
+        "retrieved_at": "2026-12-03"
+      }
+    ],
+    "metrics": [
+      {
+        "id": "announced-ai-cuts",
+        "name": "Announced job cuts citing AI",
+        "value": 142393,
+        "unit": "jobs",
+        "population": "U.S. employers' announced cuts",
+        "geography": "United States",
+        "period": "Jan–Nov 2026",
+        "source_id": "source-058"
+      },
+      {
+        "id": "november-ai-cuts",
+        "name": "Announced job cuts citing AI in November",
+        "value": 20992,
+        "unit": "jobs",
+        "population": "U.S. employers' announced cuts",
+        "geography": "United States",
+        "period": "Nov 2026",
+        "source_id": "source-058"
+      }
+    ],
+    "context_note": "Announced employer plans citing AI; not a count of completed layoffs, independently established AI causation, or all workforce displacement."
+  },
+  {
+    "id": "bls-2026-10-jolts",
+    "entry_type": "observation",
+    "text": "In October 2026, there were 7.7 million job openings, 5.4 million hires, and 1.6 million layoffs and discharges. The layoffs and discharges rate was 1.0%.",
+    "sound_bite": "October 2026: 5.4 million U.S. hires and a 1.0% layoffs and discharges rate.",
+    "speaker_name": "U.S. Bureau of Labor Statistics",
+    "speaker_type": "institution",
+    "organization": "U.S. Bureau of Labor Statistics",
+    "country": "United States",
+    "date_made": "2026-12-01",
+    "topic_tags": [
+      "labor-market-shifts",
+      "job-creation",
+      "job-displacement"
+    ],
+    "affected_group": "Nonfarm employment",
+    "geography_scope": "United States",
+    "observed_period": {
+      "start": "2026-10",
+      "end": "2026-10",
+      "as_stated": "October 2026"
+    },
+    "citations": [
+      {
+        "source_id": "source-059",
+        "excerpt": "Seasonally adjusted JOLTS monthly openings, hires and layoffs/discharges.",
+        "excerpt_type": "paraphrase",
+        "relationship": "primary",
+        "retrieved_at": "2026-12-03"
+      }
+    ],
+    "metrics": [
+      {
+        "id": "hires",
+        "name": "Monthly hires",
+        "value": 5400000,
+        "unit": "jobs",
+        "population": "Nonfarm establishments",
+        "geography": "United States",
+        "period": "Oct 2026",
+        "source_id": "source-059"
+      },
+      {
+        "id": "layoffs-rate",
+        "name": "Layoffs and discharges rate",
+        "value": 1.0,
+        "unit": "percent",
+        "population": "Nonfarm employment",
+        "geography": "United States",
+        "period": "Oct 2026",
+        "source_id": "source-059"
+      }
+    ],
+    "context_note": "All-cause, seasonally adjusted monthly labor flows; openings and hires do not measure newly created jobs, and layoffs do not isolate AI."
+  },
+  {
+    "id": "ilo-2026-world-employment",
+    "entry_type": "observation",
+    "text": "The ILO estimates the global unemployment rate was 4.9% in 2025, unchanged from 2024.",
+    "sound_bite": "Estimated global unemployment was 4.9% in 2025, unchanged from 2024.",
+    "speaker_name": "International Labour Organization",
+    "speaker_type": "institution",
+    "organization": "International Labour Organization",
+    "country": "International",
+    "date_made": "2026-01-14",
+    "topic_tags": [
+      "global-labor-market",
+      "labor-market-shifts"
+    ],
+    "affected_group": "Global labor force",
+    "geography_scope": "Global",
+    "observed_period": {
+      "start": "2025",
+      "end": "2025",
+      "as_stated": "2025 annual estimate"
+    },
+    "citations": [
+      {
+        "source_id": "source-060",
+        "excerpt": "The ILO's 2026 trends report estimates 2025 global unemployment.",
+        "excerpt_type": "paraphrase",
+        "relationship": "primary",
+        "retrieved_at": "2026-12-03"
+      }
+    ],
+    "metrics": [
+      {
+        "id": "unemployment",
+        "name": "Estimated global unemployment rate",
+        "value": 4.9,
+        "unit": "percent",
+        "population": "Global labor force",
+        "geography": "Global",
+        "period": "2025",
+        "source_id": "source-060"
+      }
+    ],
+    "context_note": "Model-based aggregate labor market estimate. Does not identify job creation, displacement or causation due to AI."
+  },
+  {
+    "id": "qje-2025-generative-ai-at-work",
+    "entry_type": "observation",
+    "text": "A study of 5,172 customer support agents found access to a generative AI assistant increased issues resolved per hour by 15% on average.",
+    "sound_bite": "A study of 5,172 support agents found AI assistance increased hourly issue resolution by 15%.",
+    "speaker_name": "Erik Brynjolfsson, Danielle Li and Lindsey R. Raymond",
+    "speaker_type": "researcher",
+    "organization": "The Quarterly Journal of Economics",
+    "country": "United States",
+    "date_made": "2025-02-04",
+    "topic_tags": [
+      "productivity-augmentation",
+      "job-transformation"
+    ],
+    "affected_group": "Customer support agents",
+    "geography_scope": "Study firm",
+    "observed_period": {
+      "start": null,
+      "end": null,
+      "as_stated": "Study period reported in the paper"
+    },
+    "citations": [
+      {
+        "source_id": "source-061",
+        "excerpt": "The study reports an average productivity effect measured by issues resolved per hour.",
+        "excerpt_type": "paraphrase",
+        "relationship": "primary",
+        "retrieved_at": "2026-12-03"
+      }
+    ],
+    "metrics": [
+      {
+        "id": "productivity-gain",
+        "name": "Average increase in issues resolved per hour",
+        "value": 15,
+        "unit": "percent",
+        "population": "5,172 customer support agents",
+        "geography": "Study firm",
+        "period": "Study period",
+        "source_id": "source-061"
+      }
+    ],
+    "context_note": "A study of a particular workplace and task, not the typical effect across desk jobs or the aggregate economy."
+  },
+  {
+    "id": "ibm-2025-05-krishna-hr-update",
+    "entry_type": "observation",
+    "text": "IBM CEO Arvind Krishna said AI agents had taken over work previously done by a couple hundred HR workers. He said IBM's total employment had grown as it hired in other areas.",
+    "sound_bite": "IBM's CEO reports AI taking over work done by hundreds of HR workers, while overall employment grew.",
+    "speaker_name": "Arvind Krishna",
+    "speaker_type": "ceo",
+    "organization": "IBM",
+    "country": "United States",
+    "date_made": "2025-05-06",
+    "topic_tags": [
+      "job-displacement",
+      "job-creation",
+      "productivity-augmentation"
+    ],
+    "affected_group": "IBM human resources workers",
+    "geography_scope": "IBM",
+    "observed_period": {
+      "start": null,
+      "end": null,
+      "as_stated": "Reported in May 2025 interview; measurement period unspecified"
+    },
+    "citations": [
+      {
+        "source_id": "source-062",
+        "excerpt": "Krishna described AI taking over work done by a few hundred HR employees, while the company expanded hiring elsewhere.",
+        "excerpt_type": "paraphrase",
+        "relationship": "primary",
+        "retrieved_at": "2026-12-03"
+      }
+    ],
+    "context_note": "Company CEO's account of work replaced, not an independently verified headcount of eliminated roles. The reported HR subset is narrower than the original entire back-office estimate."
   }
 ]

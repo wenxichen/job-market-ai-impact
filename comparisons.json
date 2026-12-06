@@ -15,7 +15,9 @@
       }
     ],
     "status": "still_open",
-    "reviewed_at": "2026-12-03"
+    "reviewed_at": "2026-12-03",
+    "direction": "negative",
+    "direction_label": "↓ Entry-level jobs"
   },
   {
     "id": "unemployment-scenario",
@@ -33,7 +35,9 @@
       }
     ],
     "status": "still_open",
-    "reviewed_at": "2026-12-03"
+    "reviewed_at": "2026-12-03",
+    "direction": "negative",
+    "direction_label": "↑ Unemployment"
   },
   {
     "id": "ibm-replacement",
@@ -44,6 +48,11 @@
     "resolution_criteria": "Find company disclosures or comparable workforce records showing how many of the specified non-customer-facing roles were replaced by AI or automation within five years of the statement.",
     "evidence": [
       {
+        "entry_id": "ibm-2025-05-krishna-hr-update",
+        "relationship": "contextual",
+        "note": "The CEO reports work replaced in HR, a subset of the forecast population. The interview does not establish how many of the 7,800 roles were eliminated or a comparable five-year count."
+      },
+      {
         "entry_id": "ibm-2025-2026-workforce-reallocation",
         "relationship": "contextual",
         "note": "A secondary report puts U.S. job cuts in this range, but does not separately identify back-office roles replaced by automation. It cannot resolve Krishna's claim.",
@@ -51,7 +60,9 @@
       }
     ],
     "status": "still_open",
-    "reviewed_at": "2026-12-03"
+    "reviewed_at": "2026-12-03",
+    "direction": "negative",
+    "direction_label": "↓ Back-office jobs"
   },
   {
     "id": "net-jobs-2030",
@@ -68,13 +79,853 @@
         "metric_id": "payroll-change"
       },
       {
-        "entry_id": "challenger-2026-10-ai-cuts",
+        "entry_id": "challenger-2026-11-ai-cuts",
         "relationship": "contextual",
-        "note": "These are announced U.S. cuts citing AI, not worldwide completed losses. They cannot be netted against payroll growth.",
+        "note": "Announced U.S. cuts citing AI are not completed worldwide losses. They cannot be netted against payroll growth.",
         "metric_id": "announced-ai-cuts"
       }
     ],
     "status": "still_open",
+    "reviewed_at": "2026-12-03",
+    "direction": "positive",
+    "direction_label": "↑ Net jobs"
+  },
+  {
+    "id": "hr-leaders-ai-impact",
+    "title": "Did HR leaders see AI affect jobs by late 2026?",
+    "prediction_id": "cnbc-2025-workforce-council",
+    "claim": "89% of surveyed HR leaders expected AI to impact jobs at their firms within 12 months.",
+    "direction": "neutral",
+    "direction_label": "Job impact / adoption",
+    "resolution_criteria": "The stated horizon has passed. A follow-up of the same firms, with a defined meaning of job impact, is needed; general AI adoption is not a substitute for that outcome.",
+    "evidence": [
+      {
+        "entry_id": "census-2026-ai-use",
+        "relationship": "contextual",
+        "note": "This measures adoption across U.S. employer firms, not realized job impacts among the original HR survey respondents.",
+        "metric_id": "firm-adoption"
+      }
+    ],
+    "status": "insufficient_evidence",
+    "reviewed_at": "2026-12-03",
+    "prediction_metric_id": "leaders-expect-impact"
+  },
+  {
+    "id": "ai-affects-every-job",
+    "title": "Is AI affecting every job?",
+    "prediction_id": "jensen-huang-2025-05-28-cnbc-001",
+    "claim": "Huang expects AI to affect every job immediately, with AI-skilled workers potentially displacing others.",
+    "direction": "mixed",
+    "direction_label": "↑ AI skills · displacement risk",
+    "resolution_criteria": "Specify what constitutes an affected job, a measurement window, and a way to identify workers replaced by AI-skilled colleagues.",
+    "evidence": [
+      {
+        "entry_id": "census-2026-ai-use",
+        "relationship": "contextual",
+        "note": "AI use is reported across some firms, but firm-level use cannot establish effects on every worker.",
+        "metric_id": "worker-task-use"
+      },
+      {
+        "entry_id": "stanford-2026-08-canaries",
+        "relationship": "contextual",
+        "note": "The age-specific employment gap is relevant to competitive risk, but does not identify replacements by AI users.",
+        "metric_id": "young-employment-gap"
+      }
+    ],
+    "status": "insufficient_evidence",
     "reviewed_at": "2026-12-03"
+  },
+  {
+    "id": "bls-software-developers",
+    "title": "Will employment of software developers grow by 2033?",
+    "prediction_id": "bls-2025-employment-projections",
+    "claim": "BLS projects employment of software developers to grow by 17.9% between 2023 and 2033.",
+    "direction": "positive",
+    "direction_label": "↑ Employment",
+    "resolution_criteria": "Compare the 2033 employment estimate for this occupation with its 2023 baseline of 1,692,100 jobs, checking changes in occupational definitions and data revisions. The projection incorporates all drivers, not AI alone.",
+    "evidence": [
+      {
+        "entry_id": "bls-2025-occupation-employment",
+        "relationship": "interim",
+        "note": "2025 employment was estimated at 1,717,800 relative to 1,692,100 in 2023 (+1.5%). This cross-vintage interim estimate is not the final 2033 outcome and may reflect revisions.",
+        "metric_id": "software-developers"
+      }
+    ],
+    "status": "still_open",
+    "reviewed_at": "2026-12-03",
+    "prediction_metric_id": "software-developers"
+  },
+  {
+    "id": "bls-paralegals",
+    "title": "Will employment of paralegals and legal assistants grow by 2033?",
+    "prediction_id": "bls-2025-employment-projections",
+    "claim": "BLS projects employment of paralegals and legal assistants to grow by 1.2% between 2023 and 2033.",
+    "direction": "positive",
+    "direction_label": "↑ Employment",
+    "resolution_criteria": "Compare the 2033 employment estimate for this occupation with its 2023 baseline of 366,200 jobs, checking changes in occupational definitions and data revisions. The projection incorporates all drivers, not AI alone.",
+    "evidence": [
+      {
+        "entry_id": "bls-2025-occupation-employment",
+        "relationship": "interim",
+        "note": "2025 employment was estimated at 404,900 relative to 366,200 in 2023 (+10.6%). This cross-vintage interim estimate is not the final 2033 outcome and may reflect revisions.",
+        "metric_id": "paralegals"
+      }
+    ],
+    "status": "still_open",
+    "reviewed_at": "2026-12-03",
+    "prediction_metric_id": "paralegals"
+  },
+  {
+    "id": "bls-credit-analysts",
+    "title": "Will employment of credit analysts decline by 2033?",
+    "prediction_id": "bls-2025-employment-projections",
+    "claim": "BLS projects employment of credit analysts to decline by 3.9% between 2023 and 2033.",
+    "direction": "negative",
+    "direction_label": "↓ Employment",
+    "resolution_criteria": "Compare the 2033 employment estimate for this occupation with its 2023 baseline of 73,700 jobs, checking changes in occupational definitions and data revisions. The projection incorporates all drivers, not AI alone.",
+    "evidence": [
+      {
+        "entry_id": "bls-2025-occupation-employment",
+        "relationship": "interim",
+        "note": "2025 employment was estimated at 64,700 relative to 73,700 in 2023 (-12.2%). This cross-vintage interim estimate is not the final 2033 outcome and may reflect revisions.",
+        "metric_id": "credit-analysts"
+      }
+    ],
+    "status": "still_open",
+    "reviewed_at": "2026-12-03",
+    "prediction_metric_id": "credit-analysts"
+  },
+  {
+    "id": "bls-claims-adjusters",
+    "title": "Will employment of claims adjusters, examiners, and investigators decline by 2033?",
+    "prediction_id": "bls-2025-employment-projections",
+    "claim": "BLS projects employment of claims adjusters, examiners, and investigators to decline by 4.4% between 2023 and 2033.",
+    "direction": "negative",
+    "direction_label": "↓ Employment",
+    "resolution_criteria": "Compare the 2033 employment estimate for this occupation with its 2023 baseline of 345,200 jobs, checking changes in occupational definitions and data revisions. The projection incorporates all drivers, not AI alone.",
+    "evidence": [
+      {
+        "entry_id": "bls-2025-occupation-employment",
+        "relationship": "interim",
+        "note": "2025 employment was estimated at 376,100 relative to 345,200 in 2023 (+9.0%). This cross-vintage interim estimate is not the final 2033 outcome and may reflect revisions.",
+        "metric_id": "claims-adjusters"
+      }
+    ],
+    "status": "still_open",
+    "reviewed_at": "2026-12-03",
+    "prediction_metric_id": "claims-adjusters"
+  },
+  {
+    "id": "anthropic-work-transformation",
+    "title": "How extensively is AI changing everyday work?",
+    "prediction_id": "anthropic-2025-02-10-anthropic-002",
+    "claim": "Anthropic expects major changes in how people work in the coming years.",
+    "direction": "neutral",
+    "direction_label": "Work transformation",
+    "resolution_criteria": "Define the threshold for a major change, the occupations and end date; compare task composition and workflows before and after adoption.",
+    "evidence": [
+      {
+        "entry_id": "census-2026-ai-use",
+        "relationship": "contextual",
+        "note": "Some firms report workers using AI on tasks; no measure of major changes to all work.",
+        "metric_id": "worker-task-use"
+      },
+      {
+        "entry_id": "anthropic-2026-01-economic-index",
+        "relationship": "contextual",
+        "note": "Claude usage shows patterns of augmentation, not economy-wide transformation.",
+        "metric_id": "augmentation"
+      }
+    ],
+    "status": "insufficient_evidence",
+    "reviewed_at": "2026-12-03"
+  },
+  {
+    "id": "wef-2030-work-transformation",
+    "title": "Is technology transforming the labor market by 2030?",
+    "prediction_id": "world-economic-forum-2025-01-07-foj-001",
+    "claim": "Technology and related macrotrends are expected to reshape the global labor market by 2030.",
+    "direction": "neutral",
+    "direction_label": "Work transformation",
+    "resolution_criteria": "The end year is stated, but no threshold specifies transformation. Track changes in occupational composition, tasks, and skills against pre-2025 baselines.",
+    "evidence": [
+      {
+        "entry_id": "ilo-2025-refined-exposure",
+        "relationship": "contextual",
+        "note": "Occupational exposure estimates identify potential changes, not realized changes attributable to technology.",
+        "metric_id": "global-exposure"
+      }
+    ],
+    "status": "insufficient_evidence",
+    "reviewed_at": "2026-12-03"
+  },
+  {
+    "id": "wef-2030-net-jobs",
+    "title": "Will the world gain 78 million jobs by 2030?",
+    "prediction_id": "wfe-2025-future-of-jobs",
+    "claim": "WEF projects 170 million jobs created and 92 million displaced across economic and technological trends, a net gain of 78 million.",
+    "direction": "positive",
+    "direction_label": "↑ Net jobs",
+    "resolution_criteria": "Compare global structural job creation and elimination over 2025–2030 using WEF-compatible definitions; the forecast includes macrotrends other than AI.",
+    "evidence": [
+      {
+        "entry_id": "ilo-2026-world-employment",
+        "relationship": "contextual",
+        "note": "Global unemployment is an aggregate labor-market indicator, not a structural job creation/displacement total.",
+        "metric_id": "unemployment"
+      }
+    ],
+    "status": "still_open",
+    "reviewed_at": "2026-12-03",
+    "prediction_metric_id": "net-jobs"
+  },
+  {
+    "id": "goldman-2025-productivity",
+    "title": "Could AI raise productivity by 15%?",
+    "prediction_id": "gs-2025-ai-workforce",
+    "claim": "Goldman Sachs estimates a roughly 15% higher productivity level once AI is fully adopted.",
+    "direction": "positive",
+    "direction_label": "↑ Productivity",
+    "resolution_criteria": "Define full adoption, a comparable productivity baseline and an AI-free counterfactual. No calendar deadline is stated.",
+    "evidence": [
+      {
+        "entry_id": "bls-2026-q3-productivity",
+        "relationship": "contextual",
+        "note": "Annual growth in economy-wide productivity is not the cumulative level increase caused by AI.",
+        "metric_id": "productivity-yoy"
+      },
+      {
+        "entry_id": "census-2026-ai-use",
+        "relationship": "contextual",
+        "note": "The survey measures adoption, not attainment of Goldman's full-adoption condition.",
+        "metric_id": "firm-adoption"
+      },
+      {
+        "entry_id": "pwc-2026-06-ai-jobs-barometer",
+        "relationship": "contextual",
+        "note": "The relative growth gap between more and less AI-exposed firms is not the 15% causal, long-run level effect.",
+        "metric_id": "productivity-growth-gap"
+      }
+    ],
+    "status": "insufficient_evidence",
+    "reviewed_at": "2026-12-03",
+    "prediction_metric_id": "productivity-level"
+  },
+  {
+    "id": "goldman-2025-displacement",
+    "title": "Will AI displace 6–7% of workers?",
+    "prediction_id": "gs-2025-ai-workforce",
+    "claim": "Goldman Sachs' baseline estimates 6–7% displacement during the AI transition, with a wider range depending on adoption speed.",
+    "direction": "negative",
+    "direction_label": "↓ Employment / displacement",
+    "resolution_criteria": "Track unique workers displaced because of AI during a defined adoption transition, with a common workforce denominator. No final date is given.",
+    "evidence": [
+      {
+        "entry_id": "challenger-2026-11-ai-cuts",
+        "relationship": "contextual",
+        "note": "These are announced cuts in one country, not a workforce percentage or cumulative completed displacement.",
+        "metric_id": "announced-ai-cuts"
+      }
+    ],
+    "status": "insufficient_evidence",
+    "reviewed_at": "2026-12-03",
+    "prediction_metric_id": "displaced-share"
+  },
+  {
+    "id": "goldman-2025-unemployment",
+    "title": "Will AI lift unemployment above trend?",
+    "prediction_id": "gs-2025-ai-workforce",
+    "claim": "Goldman Sachs estimates unemployment could rise 0.5 percentage points above trend during the transition.",
+    "direction": "negative",
+    "direction_label": "↑ Unemployment",
+    "resolution_criteria": "Estimate the counterfactual unemployment trend and AI-attributable deviation during the transition; the scenario does not identify an end date.",
+    "evidence": [
+      {
+        "entry_id": "bls-2026-10-unemployment",
+        "relationship": "contextual",
+        "note": "This is the actual unemployment level, not the deviation from a no-AI trend.",
+        "metric_id": "unemployment"
+      }
+    ],
+    "status": "insufficient_evidence",
+    "reviewed_at": "2026-12-03",
+    "prediction_metric_id": "unemployment-increase"
+  },
+  {
+    "id": "alm-2030-net-jobs",
+    "title": "ALM's outlook: will global job creation exceed displacement?",
+    "prediction_id": "alm-2025-job-displacement",
+    "claim": "ALM repeats WEF's 170 million created and 92 million displaced projection; it is not an independent forecast.",
+    "direction": "positive",
+    "direction_label": "↑ Net jobs",
+    "resolution_criteria": "Use the same global 2025–2030 definitions as the original WEF forecast. Do not count the two statements as independent estimates.",
+    "evidence": [
+      {
+        "entry_id": "ilo-2026-world-employment",
+        "relationship": "contextual",
+        "note": "Global unemployment gives broad context, not comparable cumulative structural employment flows.",
+        "metric_id": "unemployment"
+      }
+    ],
+    "status": "still_open",
+    "reviewed_at": "2026-12-03",
+    "prediction_metric_id": "net-jobs"
+  },
+  {
+    "id": "musk-2024-optional-work",
+    "title": "Is AI making most jobs unnecessary?",
+    "prediction_id": "elon-musk-2024-05-23-cnn-001",
+    "claim": "Musk expects AI to remove the need for most human jobs and make work optional.",
+    "direction": "negative",
+    "direction_label": "↓ Need for human jobs",
+    "resolution_criteria": "Define when work becomes optional, what counts as a job becoming unnecessary, and how many workers still depend on earnings; no deadline is supplied.",
+    "evidence": [
+      {
+        "entry_id": "ilo-2025-refined-exposure",
+        "relationship": "contextual",
+        "note": "Exposure is modeled potential, not evidence of a majority of jobs becoming unnecessary.",
+        "metric_id": "global-exposure"
+      },
+      {
+        "entry_id": "ilo-2026-world-employment",
+        "relationship": "contextual",
+        "note": "Global unemployment is not a measure of whether working is economically optional.",
+        "metric_id": "unemployment"
+      }
+    ],
+    "status": "insufficient_evidence",
+    "reviewed_at": "2026-12-03"
+  },
+  {
+    "id": "gopinath-exposure-benefits",
+    "title": "Are AI's benefits and risks evenly distributed?",
+    "prediction_id": "gita-gopinath-2024-01-23-wef-001",
+    "claim": "Gopinath estimates 40% of global jobs are exposed to AI, with roughly half of the exposed group benefiting and half facing possible wage or employment losses.",
+    "direction": "mixed",
+    "direction_label": "↑ Productivity · wage/job loss risk",
+    "resolution_criteria": "Track outcomes for workers classified using the original IMF exposure definitions, comparing productivity, wages and employment with a counterfactual. No deadline is stated.",
+    "evidence": [
+      {
+        "entry_id": "ilo-2025-refined-exposure",
+        "relationship": "contextual",
+        "note": "The ILO estimates exposure with a different methodology; it does not measure the realized split between benefits and losses.",
+        "metric_id": "global-exposure"
+      }
+    ],
+    "status": "insufficient_evidence",
+    "reviewed_at": "2026-12-03",
+    "prediction_metric_id": "global-exposure"
+  },
+  {
+    "id": "eu-productivity",
+    "title": "Is AI boosting productivity at unprecedented speed?",
+    "prediction_id": "ursula-von-der-leyen-2024-01-23-wef-001",
+    "claim": "Von der Leyen expects AI to enhance human capabilities and accelerate productivity.",
+    "direction": "positive",
+    "direction_label": "↑ Productivity",
+    "resolution_criteria": "Define unprecedented speed and the relevant geography, timeframe and historical comparison; isolate AI-attributable productivity changes.",
+    "evidence": [
+      {
+        "entry_id": "bls-2026-q3-productivity",
+        "relationship": "contextual",
+        "note": "U.S. economy-wide productivity is not a measure of AI's causal contribution in Europe or globally.",
+        "metric_id": "productivity-yoy"
+      },
+      {
+        "entry_id": "qje-2025-generative-ai-at-work",
+        "relationship": "contextual",
+        "note": "A workplace study documents a task-specific increase; it cannot establish unprecedented economy-wide growth.",
+        "metric_id": "productivity-gain"
+      }
+    ],
+    "status": "insufficient_evidence",
+    "reviewed_at": "2026-12-03"
+  },
+  {
+    "id": "guterres-inequality",
+    "title": "Is AI deepening global inequality?",
+    "prediction_id": "antonio-guterres-2024-01-23-wef-001",
+    "claim": "Without safeguards and broad access, Guterres warns AI could deepen inequality.",
+    "direction": "negative",
+    "direction_label": "↑ Inequality",
+    "resolution_criteria": "Specify an inequality metric, time window and policy conditions, and examine AI's causal impact across groups.",
+    "evidence": [
+      {
+        "entry_id": "ilo-2025-refined-exposure",
+        "relationship": "contextual",
+        "note": "Differences in exposure by national income show uneven potential effects; they do not demonstrate increased income inequality.",
+        "metric_id": "high-income-exposure"
+      },
+      {
+        "entry_id": "pwc-2026-06-ai-jobs-barometer",
+        "relationship": "contextual",
+        "note": "Different wage-growth patterns between job groups suggest uneven outcomes, but cannot establish aggregate inequality or causation.",
+        "metric_id": "wage-growth-gap"
+      }
+    ],
+    "status": "insufficient_evidence",
+    "reviewed_at": "2026-12-03"
+  },
+  {
+    "id": "houngbo-jobs-transformation",
+    "title": "Is AI transforming rather than destroying work?",
+    "prediction_id": "gilbert-fossoun-houngbo-2024-01-23-wef-001",
+    "claim": "Houngbo expects millions of jobs to be created and lost rather than an employment apocalypse.",
+    "direction": "mixed",
+    "direction_label": "↑ Job creation · job loss",
+    "resolution_criteria": "Establish a window and thresholds for gross AI-attributed creation and loss and a definition of an employment apocalypse.",
+    "evidence": [
+      {
+        "entry_id": "challenger-2026-11-ai-cuts",
+        "relationship": "contextual",
+        "note": "U.S. announced AI-related cuts provide one side of the picture, not world-wide gross losses or gains.",
+        "metric_id": "announced-ai-cuts"
+      },
+      {
+        "entry_id": "ilo-2026-world-employment",
+        "relationship": "contextual",
+        "note": "Global unemployment cannot distinguish AI effects from other drivers.",
+        "metric_id": "unemployment"
+      }
+    ],
+    "status": "insufficient_evidence",
+    "reviewed_at": "2026-12-03"
+  },
+  {
+    "id": "partovi-productivity-risk",
+    "title": "Can AI users become two to three times as productive?",
+    "prediction_id": "hadi-partovi-2024-01-23-wef-001",
+    "claim": "Partovi warns that desk workers may be displaced by colleagues who use AI and achieve two to three times their productivity.",
+    "direction": "mixed",
+    "direction_label": "↑ Productivity · displacement risk",
+    "resolution_criteria": "Measure comparable desk-worker output with and without AI, and document resulting worker substitution. The statement gives no representative task, population or deadline.",
+    "evidence": [
+      {
+        "entry_id": "qje-2025-generative-ai-at-work",
+        "relationship": "contextual",
+        "note": "15% average improvement in one support task is neither a representative desk-work estimate nor a direct test of the 2–3× potential.",
+        "metric_id": "productivity-gain"
+      }
+    ],
+    "status": "insufficient_evidence",
+    "reviewed_at": "2026-12-03"
+  },
+  {
+    "id": "altman-higher-level-work",
+    "title": "Are jobs shifting toward higher-level decisions?",
+    "prediction_id": "sam-altman-2024-01-18-wef-001",
+    "claim": "Altman expects work to move toward higher-level decision-making, abstraction and curation.",
+    "direction": "neutral",
+    "direction_label": "Task shift",
+    "resolution_criteria": "Track changes in the share of work time spent on specific higher-level tasks across occupations; the statement gives no threshold or time window.",
+    "evidence": [
+      {
+        "entry_id": "anthropic-2026-01-economic-index",
+        "relationship": "contextual",
+        "note": "Augmentation of a conversation does not establish a shift toward higher-level decision-making across jobs.",
+        "metric_id": "augmentation"
+      },
+      {
+        "entry_id": "pwc-2026-06-ai-jobs-barometer",
+        "relationship": "contextual",
+        "note": "Demand for senior skills in junior roles suggests changing job requirements, not a direct measure of time spent on higher-level decisions.",
+        "metric_id": "senior-skill-demand"
+      }
+    ],
+    "status": "insufficient_evidence",
+    "reviewed_at": "2026-12-03"
+  },
+  {
+    "id": "altman-augmentation",
+    "title": "Will human-level AI be more of a tool than a job destroyer?",
+    "prediction_id": "sam-altman-2024-01-16-cnbc-001",
+    "claim": "Altman expects even human-level AI to change work less dramatically than many expect, mainly supporting productivity.",
+    "direction": "positive",
+    "direction_label": "↑ Augmentation",
+    "resolution_criteria": "Define human-level AI, the benchmark for dramatic change, and a post-attainment window for measuring net employment and productivity.",
+    "evidence": [
+      {
+        "entry_id": "census-2026-ai-use",
+        "relationship": "contextual",
+        "note": "Augmentation is common among current AI-using firms, but the human-level AI condition is not established.",
+        "metric_id": "augmentation-only"
+      },
+      {
+        "entry_id": "qje-2025-generative-ai-at-work",
+        "relationship": "contextual",
+        "note": "This study tests a narrower AI tool, not the human-level AI scenario.",
+        "metric_id": "productivity-gain"
+      }
+    ],
+    "status": "insufficient_evidence",
+    "reviewed_at": "2026-12-03"
+  },
+  {
+    "id": "imf-2024-exposure",
+    "title": "Could AI affect 40% of global jobs?",
+    "prediction_id": "kristalina-georgieva-2024-01-14-imf-001",
+    "claim": "Georgieva cites IMF estimates that nearly 40% of jobs could be affected, partly through substitution and partly through complementarity.",
+    "direction": "neutral",
+    "direction_label": "Potential AI exposure",
+    "resolution_criteria": "Replicate the IMF exposure framework or measure realized task impacts with the same population and thresholds; there is no calendar deadline.",
+    "evidence": [
+      {
+        "entry_id": "ilo-2025-refined-exposure",
+        "relationship": "contextual",
+        "note": "The ILO's estimate is also exposure, not actual job loss; the model is different and cannot directly confirm or reject 40%.",
+        "metric_id": "global-exposure"
+      }
+    ],
+    "status": "insufficient_evidence",
+    "reviewed_at": "2026-12-03",
+    "prediction_metric_id": "global-exposure"
+  },
+  {
+    "id": "musk-2023-no-jobs",
+    "title": "Will working become entirely optional?",
+    "prediction_id": "elon-musk-2023-11-03-cnbcafrica-001",
+    "claim": "Musk predicts AI will eventually do everything and remove the need for jobs.",
+    "direction": "negative",
+    "direction_label": "↓ Need for human jobs",
+    "resolution_criteria": "Identify the point when paid work is no longer needed for livelihoods and test across the relevant population. The statement does not specify when.",
+    "evidence": [
+      {
+        "entry_id": "ilo-2026-world-employment",
+        "relationship": "contextual",
+        "note": "The unemployment rate cannot show whether all work has become optional.",
+        "metric_id": "unemployment"
+      },
+      {
+        "entry_id": "ilo-2025-refined-exposure",
+        "relationship": "contextual",
+        "note": "Occupational exposure does not establish full task replacement.",
+        "metric_id": "global-exposure"
+      }
+    ],
+    "status": "insufficient_evidence",
+    "reviewed_at": "2026-12-03"
+  },
+  {
+    "id": "ilo-2023-complementarity",
+    "title": "Is AI complementing more jobs than it destroys?",
+    "prediction_id": "international-labour-organization-2023-08-22-unnews-001",
+    "claim": "ILO expects generative AI to complement many jobs through partial task automation rather than eliminate entire occupations.",
+    "direction": "positive",
+    "direction_label": "↑ Augmentation",
+    "resolution_criteria": "Track job-level augmentation and elimination using comparable categories and a defined global time window.",
+    "evidence": [
+      {
+        "entry_id": "census-2026-ai-use",
+        "relationship": "contextual",
+        "note": "66% of AI-using firms report augmentation only. This is firm-level task use, not a count of jobs complemented or lost.",
+        "metric_id": "augmentation-only"
+      },
+      {
+        "entry_id": "anthropic-2026-01-economic-index",
+        "relationship": "contextual",
+        "note": "Claude.ai interactions measure product usage, not the employment balance.",
+        "metric_id": "augmentation"
+      }
+    ],
+    "status": "insufficient_evidence",
+    "reviewed_at": "2026-12-03"
+  },
+  {
+    "id": "ilo-2023-income-exposure",
+    "title": "Is automation exposure higher in richer countries?",
+    "prediction_id": "international-labour-organization-2023-08-22-unnews-002",
+    "claim": "The 2023 ILO model estimates potential automation exposure at 5.5% of employment in richer countries versus 0.4% in low-income countries.",
+    "direction": "neutral",
+    "direction_label": "Potential automation exposure",
+    "resolution_criteria": "Repeat the original automation-specific exposure model on comparable occupations and income groups. The newer index uses different gradients and cannot be treated as the same measure.",
+    "evidence": [
+      {
+        "entry_id": "ilo-2025-refined-exposure",
+        "relationship": "contextual",
+        "note": "The refined index estimates 34% of high-income employment has some exposure, versus 11% in low-income countries; these are broader than the 2023 automation-only estimates.",
+        "metric_id": "high-income-exposure"
+      }
+    ],
+    "status": "insufficient_evidence",
+    "reviewed_at": "2026-12-03",
+    "prediction_metric_id": "high-income-automation"
+  },
+  {
+    "id": "gates-adaptation",
+    "title": "Are workers and institutions adapting to AI?",
+    "prediction_id": "bill-gates-2023-07-12-cnbc-001",
+    "claim": "Gates expects society to adapt to AI's large effects on education and work as it has with earlier technologies.",
+    "direction": "neutral",
+    "direction_label": "Workforce adaptation",
+    "resolution_criteria": "Define adaptation outcomes (for example sustained employment, access to retraining, or education outcomes) and a time horizon.",
+    "evidence": [
+      {
+        "entry_id": "census-2026-ai-use",
+        "relationship": "contextual",
+        "note": "Reported augmentation indicates changes at adopting firms, but does not measure successful society-wide adaptation.",
+        "metric_id": "augmentation-only"
+      }
+    ],
+    "status": "insufficient_evidence",
+    "reviewed_at": "2026-12-03"
+  },
+  {
+    "id": "nadella-job-creation-loss",
+    "title": "Is AI creating new jobs as it displaces others?",
+    "prediction_id": "satya-nadella-2023-05-17-cnbc-001",
+    "claim": "Nadella expects meaningful displacement alongside new employment and broader access to software development.",
+    "direction": "mixed",
+    "direction_label": "↑ Job creation · job loss",
+    "resolution_criteria": "Measure both new jobs and eliminated jobs attributable to AI over a defined period; no count or deadline is specified.",
+    "evidence": [
+      {
+        "entry_id": "challenger-2026-11-ai-cuts",
+        "relationship": "contextual",
+        "note": "Announced cuts provide evidence of employer plans on one side only.",
+        "metric_id": "announced-ai-cuts"
+      },
+      {
+        "entry_id": "bls-2026-10-jolts",
+        "relationship": "contextual",
+        "note": "Aggregate monthly hires do not isolate AI-created positions.",
+        "metric_id": "hires"
+      }
+    ],
+    "status": "insufficient_evidence",
+    "reviewed_at": "2026-12-03"
+  },
+  {
+    "id": "wef-2028-adoption",
+    "title": "Will three quarters of surveyed firms adopt generative AI?",
+    "prediction_id": "world-economic-forum-2023-05-03-wef-001",
+    "claim": "Nearly 75% of companies surveyed by WEF were expected to adopt generative AI within five years.",
+    "direction": "neutral",
+    "direction_label": "↑ AI adoption",
+    "resolution_criteria": "Conduct a comparable follow-up of the original companies by May 2028, using the same definition of generative AI adoption.",
+    "evidence": [
+      {
+        "entry_id": "census-2026-ai-use",
+        "relationship": "contextual",
+        "note": "U.S. firms using any AI in a business function are not the global WEF survey cohort, nor is this the same adoption definition.",
+        "metric_id": "firm-adoption"
+      }
+    ],
+    "status": "still_open",
+    "reviewed_at": "2026-12-03",
+    "prediction_metric_id": "adoption"
+  },
+  {
+    "id": "wef-2027-net-jobs",
+    "title": "Will structural job churn produce a net loss by 2027?",
+    "prediction_id": "world-economic-forum-2023-04-30-foj-001",
+    "claim": "WEF forecasts 69 million new roles and 83 million eliminated, a net loss of 14 million jobs across macrotrends.",
+    "direction": "negative",
+    "direction_label": "↓ Net jobs",
+    "resolution_criteria": "Use comparable global structural creation and displacement totals through 2027. Do not compare the later WEF 2030 forecast directly as an actual outcome.",
+    "evidence": [
+      {
+        "entry_id": "ilo-2026-world-employment",
+        "relationship": "contextual",
+        "note": "Global unemployment does not count structural job creation and elimination.",
+        "metric_id": "unemployment"
+      }
+    ],
+    "status": "still_open",
+    "reviewed_at": "2026-12-03",
+    "prediction_metric_id": "net-jobs"
+  },
+  {
+    "id": "zahidi-reskilling-risk",
+    "title": "Is AI increasing uncertainty without reskilling?",
+    "prediction_id": "saadia-zahidi-2023-04-30-wef-001",
+    "claim": "Zahidi warns of uncertainty for livelihoods without investment in education, retraining, and social support over the next five years.",
+    "direction": "negative",
+    "direction_label": "↑ Livelihood risk",
+    "resolution_criteria": "Define uncertainty and retraining investment, then assess comparable livelihoods by 2028, controlling for broader economic changes. No quantitative threshold is specified.",
+    "evidence": [
+      {
+        "entry_id": "wef-2026-06-entry-level",
+        "relationship": "contextual",
+        "note": "Entry-level labor market evidence is relevant to transition risks but does not isolate the impact of reskilling."
+      }
+    ],
+    "status": "insufficient_evidence",
+    "reviewed_at": "2026-12-03"
+  },
+  {
+    "id": "goldman-2023-fte-exposure",
+    "title": "Could AI expose the equivalent of 300 million full-time jobs?",
+    "prediction_id": "joseph-briggs-devesh-kodnani-2023-04-05-gs-001",
+    "claim": "Goldman Sachs estimates exposure of work equivalent to 300 million full-time jobs, not a forecast of 300 million layoffs.",
+    "direction": "neutral",
+    "direction_label": "Potential task exposure",
+    "resolution_criteria": "Replicate task-level exposure modeling using the same task-hours and employment weights. Realized automation requires a separate measure and time window.",
+    "evidence": [
+      {
+        "entry_id": "ilo-2025-refined-exposure",
+        "relationship": "contextual",
+        "note": "The ILO share of workers in exposed occupations is not full-time-equivalent task-hours.",
+        "metric_id": "global-exposure"
+      }
+    ],
+    "status": "insufficient_evidence",
+    "reviewed_at": "2026-12-03",
+    "prediction_metric_id": "fte-exposure"
+  },
+  {
+    "id": "goldman-2023-complementarity",
+    "title": "Is AI complementing most jobs rather than substituting for them?",
+    "prediction_id": "joseph-briggs-devesh-kodnani-2023-04-05-gs-002",
+    "claim": "Goldman Sachs expects most jobs and industries to be complemented by AI rather than substituted.",
+    "direction": "positive",
+    "direction_label": "↑ Augmentation",
+    "resolution_criteria": "Define complemented versus substituted jobs and track the majority share over a specified window.",
+    "evidence": [
+      {
+        "entry_id": "census-2026-ai-use",
+        "relationship": "contextual",
+        "note": "Firm-level augmentation-only responses are a related signal but not job-level employment effects.",
+        "metric_id": "augmentation-only"
+      },
+      {
+        "entry_id": "anthropic-2026-01-economic-index",
+        "relationship": "contextual",
+        "note": "Conversation classifications cannot count jobs complemented or substituted.",
+        "metric_id": "augmentation"
+      }
+    ],
+    "status": "insufficient_evidence",
+    "reviewed_at": "2026-12-03"
+  },
+  {
+    "id": "openai-2023-task-exposure",
+    "title": "Could LLMs affect tasks for 80% of U.S. workers?",
+    "prediction_id": "tyna-eloundou-sam-manning-pamela-mishkin-daniel-rock-2023-03-17-openai-001",
+    "claim": "The 2023 paper estimates that 80% of U.S. workers have at least 10% of tasks potentially exposed; 19% have at least half exposed.",
+    "direction": "neutral",
+    "direction_label": "Potential task exposure",
+    "resolution_criteria": "Replicate the paper's task exposure rubric or separately track observed task effects using matching thresholds; no realized-adoption date is given.",
+    "evidence": [
+      {
+        "entry_id": "census-2026-ai-use",
+        "relationship": "contextual",
+        "note": "23% of firms report workers using AI for tasks; this measures firm-level actual use, not the percentage of workers with modeled exposure.",
+        "metric_id": "worker-task-use"
+      }
+    ],
+    "status": "insufficient_evidence",
+    "reviewed_at": "2026-12-03",
+    "prediction_metric_id": "workers-exposed"
+  },
+  {
+    "id": "goldman-2027-low-hire-low-fire",
+    "title": "Will low hiring and low layoffs persist in 2027?",
+    "prediction_id": "goldman-sachs-2026-11-layoff-outlook",
+    "claim": "Goldman Sachs expects a somewhat softer low-hire, low-fire labor market to persist through 2027 before AI displacement increases.",
+    "direction": "mixed",
+    "direction_label": "Low hiring · low layoffs",
+    "resolution_criteria": "Compare 2027 JOLTS hires and layoffs rates, employment and unemployment against the 2026 baseline and historical distributions. The outlook has no numerical threshold for low hiring or layoffs.",
+    "evidence": [
+      {
+        "entry_id": "bls-2026-10-jolts",
+        "relationship": "contextual",
+        "note": "October 2026 is a pre-forecast-year baseline rather than a 2027 outcome.",
+        "metric_id": "layoffs-rate"
+      }
+    ],
+    "status": "still_open",
+    "reviewed_at": "2026-12-03"
+  },
+  {
+    "id": "goldman-2026-nine-percent",
+    "title": "Could AI displace up to 9% of workers?",
+    "prediction_id": "goldman-sachs-2026-11-layoff-outlook",
+    "claim": "Goldman Sachs estimates up to 9% of workers could be displaced during the AI transition.",
+    "direction": "negative",
+    "direction_label": "↓ Employment / displacement",
+    "resolution_criteria": "Define the transition, workforce denominator and AI-attributed displacement; a precise completion date is not stated.",
+    "evidence": [
+      {
+        "entry_id": "challenger-2026-11-ai-cuts",
+        "relationship": "contextual",
+        "note": "Announced cuts do not measure unique workers displaced across the transition.",
+        "metric_id": "announced-ai-cuts"
+      }
+    ],
+    "status": "insufficient_evidence",
+    "reviewed_at": "2026-12-03",
+    "prediction_metric_id": "max-displacement"
+  },
+  {
+    "id": "imf-2026-adjustment",
+    "title": "How widely could AI affect employment as economies adjust?",
+    "prediction_id": "imf-2026-06-ai-adjustment",
+    "claim": "IMF estimates 40% of jobs worldwide and around 60% in advanced economies could be affected, with outcomes depending on adjustment.",
+    "direction": "neutral",
+    "direction_label": "Potential exposure / adjustment",
+    "resolution_criteria": "Use the IMF exposure methodology, then measure changes in tasks, employment and skills separately across groups and time. No deadline is stated.",
+    "evidence": [
+      {
+        "entry_id": "ilo-2025-refined-exposure",
+        "relationship": "contextual",
+        "note": "The refined ILO model estimates a different exposure share; it is not an evaluation of actual adjustment.",
+        "metric_id": "global-exposure"
+      },
+      {
+        "entry_id": "stanford-2026-08-canaries",
+        "relationship": "contextual",
+        "note": "A relative employment gap for young workers in more exposed jobs is consistent with the entry-level risk, but cannot determine the global net effect.",
+        "metric_id": "young-employment-gap"
+      }
+    ],
+    "status": "insufficient_evidence",
+    "reviewed_at": "2026-12-03",
+    "prediction_metric_id": "global-exposure"
+  },
+  {
+    "id": "goldman-2026-briggs-displacement",
+    "title": "Could the next adoption wave displace 6–7% of workers?",
+    "prediction_id": "goldman-sachs-2026-briggs-6-7pct",
+    "claim": "Briggs' base case estimates 6–7% displacement during about ten years of large-scale AI adoption.",
+    "direction": "negative",
+    "direction_label": "↓ Employment / displacement",
+    "resolution_criteria": "Identify the start and end of the assumed adoption phase and measure unique AI-displaced workers as a share of the workforce.",
+    "evidence": [
+      {
+        "entry_id": "challenger-2026-11-ai-cuts",
+        "relationship": "contextual",
+        "note": "Year-to-date cuts announced by U.S. employers are not a cumulative worker displacement rate.",
+        "metric_id": "announced-ai-cuts"
+      },
+      {
+        "entry_id": "census-2026-ai-use",
+        "relationship": "contextual",
+        "note": "The adoption survey describes the diffusion of AI, not the completion of a ten-year transition.",
+        "metric_id": "firm-adoption"
+      }
+    ],
+    "status": "insufficient_evidence",
+    "reviewed_at": "2026-12-03",
+    "prediction_metric_id": "displaced-share"
+  },
+  {
+    "id": "goldman-2026-briggs-unemployment",
+    "title": "Could AI lift U.S. unemployment by 0.6 points?",
+    "prediction_id": "goldman-sachs-2026-briggs-6-7pct",
+    "claim": "Briggs estimates that the roughly ten-year transition could raise U.S. unemployment by about 0.6 percentage points.",
+    "direction": "negative",
+    "direction_label": "↑ Unemployment",
+    "resolution_criteria": "Establish the counterfactual unemployment rate and the transition period; isolate the extra unemployment attributable to AI.",
+    "evidence": [
+      {
+        "entry_id": "bls-2026-10-unemployment",
+        "relationship": "contextual",
+        "note": "The actual unemployment level is not the incremental AI-attributed increase.",
+        "metric_id": "unemployment"
+      }
+    ],
+    "status": "insufficient_evidence",
+    "reviewed_at": "2026-12-03",
+    "prediction_metric_id": "unemployment-increase"
   }
 ]

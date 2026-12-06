@@ -150,7 +150,7 @@ function renderTags(entry) {
 
 function metricValue(metric) {
   const format = (value) => {
-    if (Math.abs(value) >= 1000000 && metric.unit === "jobs") return numberFormat.format(value / 1000000) + "M";
+    if (Math.abs(value) >= 1000000 && ["jobs", "FTEs"].includes(metric.unit)) return numberFormat.format(value / 1000000) + "M";
     return numberFormat.format(value);
   };
   const value = typeof metric.value === "number" ? format(metric.value) :
@@ -177,7 +177,7 @@ function renderOverview(data, page) {
   const count = (type) => data.entries.filter((entry) => entry.entry_type === type).length;
   const items = page === "compare" ? [
     [data.comparisons.length, "Curated comparisons"],
-    [count("prediction"), "Archived predictions"],
+    [new Set(data.comparisons.map((comparison) => comparison.prediction_id)).size + " / " + count("prediction"), "Archived predictions covered"],
     [data.entries.length, "Archive records"],
     [data.sources.length, "Cited sources"],
   ] : [
@@ -187,7 +187,7 @@ function renderOverview(data, page) {
     [count("announcement"), "Announcements"],
   ];
   $("overview").innerHTML = items.map(([value, text]) =>
-    '<div class="overview-item"><strong>' + numberFormat.format(value) + '</strong><span>' + text + '</span></div>'
+    '<div class="overview-item"><strong>' + (typeof value === "number" ? numberFormat.format(value) : escapeHtml(value)) + '</strong><span>' + text + '</span></div>'
   ).join("");
 }
 
@@ -208,13 +208,18 @@ function renderRangeComparison(predictionMetric, evidence, data) {
     '<div class="range-axis" aria-hidden="true" style="--start:' + pct(min) + ';--end:' + pct(max) + ';--actual:' +
     pct(actualMetric.value) + '"><span class="range-band"></span><span class="range-dot"></span></div>' +
     '<div class="range-ticks" aria-hidden="true"><span>0%</span><span>' + ceiling + '%</span></div>' +
-    '<div class="legend"><span class="legend-item"><span class="legend-dot dot-prediction"></span>Scenario range</span>' +
+    '<div class="legend"><span class="legend-item"><span class="legend-dot dot-forecast-direction"></span>Scenario range</span>' +
     '<span class="legend-item"><span class="legend-dot dot-observation"></span>Observed reading</span></div></figure></div>';
 }
 
 function renderCompare(data) {
   renderOverview(data, "compare");
-  $("comparisonList").innerHTML = data.comparisons.map((comparison) => {
+  const search = $("comparisonSearch");
+  const direction = $("comparisonDirection");
+  const status = $("comparisonStatus");
+  const totalPredictions = data.entries.filter((entry) => entry.entry_type === "prediction").length;
+  const directions = ["positive", "negative", "mixed", "neutral"];
+  function renderCard(comparison) {
     const entry = data.entriesById.get(comparison.prediction_id);
     const forecastMetric = metricById(entry, comparison.prediction_metric_id);
     const evidence = comparison.evidence.map((item) => {
@@ -226,11 +231,13 @@ function renderCompare(data) {
         (metric ? metricHeadline(metric) : '<p class="claim-text">' + escapeHtml(observed.text) + '</p>') +
         '<p class="evidence-note">' + escapeHtml(item.note) + '</p>' + sourceLinks(observed, data, metric) + '</div>';
     }).join("");
-    return '<article class="comparison" id="comparison-' + escapeHtml(comparison.id) + '">' +
+    const outlook = directions.includes(comparison.direction) ? comparison.direction : "neutral";
+    return '<article class="comparison direction-' + outlook + '" id="comparison-' + escapeHtml(comparison.id) + '">' +
       '<header class="comparison-header"><div><h3>' + escapeHtml(comparison.title) + '</h3>' +
       '<p class="byline"><strong>' + byline(entry) + '</strong> · ' + formatDate(entry.date_made) + '</p></div>' +
       '<span class="status status-' + escapeHtml(comparison.status) + '">' + escapeHtml(label(comparison.status)) + '</span></header>' +
-      '<div class="comparison-columns"><div class="compare-side forecast-side"><p class="side-heading">What was predicted</p>' +
+      '<div class="comparison-columns"><div class="compare-side forecast-side"><div class="forecast-heading"><p class="side-heading">What was predicted</p>' +
+      '<span class="direction-badge direction-' + outlook + '">' + escapeHtml(label(outlook) + " · " + (comparison.direction_label || "Direction unclear")) + '</span></div>' +
       metricHeadline(forecastMetric) + '<p class="claim-text">' + escapeHtml(comparison.claim) + '</p>' +
       '<p class="target-caption">Target: ' + escapeHtml(targetLabel(entry)) + '</p>' +
       sourceLinks(entry, data, forecastMetric) + '</div>' +
@@ -240,7 +247,31 @@ function renderCompare(data) {
       '<div class="comparison-footer"><details open><summary>What would settle this forecast?</summary><p>' +
       escapeHtml(comparison.resolution_criteria) + '</p></details><p class="review-date">Reviewed ' +
       formatDate(comparison.reviewed_at) + '</p></div></article>';
-  }).join("") || '<p class="empty">No comparisons have been published yet.</p>';
+  }
+  function update() {
+    const terms = search.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    const comparisons = data.comparisons.filter((comparison) => {
+      if (direction.value && comparison.direction !== direction.value) return false;
+      if (status.value && comparison.status !== status.value) return false;
+      const entry = data.entriesById.get(comparison.prediction_id);
+      const haystack = [comparison.title, comparison.claim, comparison.direction_label, entry.speaker_name,
+        entry.organization, entry.geography_scope, ...entry.topic_tags.map(label)].join(" ").toLowerCase();
+      return terms.every((term) => haystack.includes(term));
+    });
+    const covered = new Set(comparisons.map((comparison) => comparison.prediction_id)).size;
+    $("comparisonCount").textContent = comparisons.length + " of " + data.comparisons.length +
+      " comparisons · " + covered + " of " + totalPredictions + " predictions covered";
+    $("comparisonList").innerHTML = comparisons.map(renderCard).join("") ||
+      '<p class="empty">No comparisons match these filters. Try another search or reset the filters.</p>';
+  }
+  search.addEventListener("input", update);
+  direction.addEventListener("change", update);
+  status.addEventListener("change", update);
+  $("comparisonReset").addEventListener("click", () => {
+    search.value = direction.value = status.value = "";
+    update();
+  });
+  update();
 }
 
 function fillSelect(select, values) {

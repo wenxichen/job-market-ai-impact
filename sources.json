@@ -414,5 +414,85 @@
     "publisher": "U.S. Bureau of Labor Statistics",
     "format": "report",
     "published_at": "2026-11-06"
+  },
+  {
+    "id": "source-053",
+    "title": "The emergence of AI in the U.S. economy: Evidence from the Business Trends and Outlook Survey",
+    "url": "https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-25.html",
+    "publisher": "U.S. Census Bureau",
+    "format": "research",
+    "published_at": "2026-04"
+  },
+  {
+    "id": "source-054",
+    "title": "Generative AI and jobs: A refined global index of occupational exposure",
+    "url": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure",
+    "publisher": "International Labour Organization",
+    "format": "research",
+    "published_at": "2025-05-20"
+  },
+  {
+    "id": "source-055",
+    "title": "Occupational projections and characteristics, 2025–35",
+    "url": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+    "publisher": "U.S. Bureau of Labor Statistics",
+    "format": "dataset",
+    "published_at": "2026-08-27"
+  },
+  {
+    "id": "source-056",
+    "title": "Productivity and Costs, Third Quarter 2026, Preliminary",
+    "url": "https://www.bls.gov/news.release/archives/prod2_11052026.htm",
+    "publisher": "U.S. Bureau of Labor Statistics",
+    "format": "press_release",
+    "published_at": "2026-11-05"
+  },
+  {
+    "id": "source-057",
+    "title": "The Anthropic Economic Index: Economic primitives",
+    "url": "https://www.anthropic.com/research/economic-index-primitives",
+    "publisher": "Anthropic",
+    "format": "research",
+    "published_at": "2026-01-15"
+  },
+  {
+    "id": "source-058",
+    "title": "Challenger Report: November 2026 job cut plans rise 71%",
+    "url": "https://www.challengergray.com/blog/challenger-report-november-2026-job-cut-plans-rise-71/",
+    "publisher": "Challenger, Gray & Christmas",
+    "format": "report",
+    "published_at": "2026-12-03"
+  },
+  {
+    "id": "source-059",
+    "title": "Job Openings and Labor Turnover — October 2026",
+    "url": "https://www.bls.gov/news.release/archives/jolts_12012026.htm",
+    "publisher": "U.S. Bureau of Labor Statistics",
+    "format": "press_release",
+    "published_at": "2026-12-01"
+  },
+  {
+    "id": "source-060",
+    "title": "World Employment and Social Outlook: Trends 2026",
+    "url": "https://www.ilo.org/sites/default/files/2026-01/9789220430569_WOW-Trends_2026.pdf",
+    "publisher": "International Labour Organization",
+    "format": "report",
+    "published_at": "2026-01-14"
+  },
+  {
+    "id": "source-061",
+    "title": "Generative AI at Work",
+    "url": "https://academic.oup.com/qje/article/140/2/889/7990658",
+    "publisher": "The Quarterly Journal of Economics",
+    "format": "research",
+    "published_at": "2025-02-04"
+  },
+  {
+    "id": "source-062",
+    "title": "IBM CEO Says AI Has Replaced Hundreds of Workers but Created New Programming, Sales Jobs",
+    "url": "https://www.wsj.com/articles/ibm-ceo-says-ai-has-replaced-hundreds-of-workers-but-created-new-programming-sales-jobs-54ea6b58",
+    "publisher": "The Wall Street Journal",
+    "format": "interview",
+    "published_at": "2025-05-06"
   }
 ]
