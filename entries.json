@@ -3407,5 +3407,134 @@
       }
     ],
     "context_note": "Company CEO's account of work replaced, not an independently verified headcount of eliminated roles. The reported HR subset is narrower than the original entire back-office estimate."
+  },
+  {
+    "id": "microsoft-2026-10-voluntary-buyout",
+    "entry_type": "announcement",
+    "text": "Microsoft announced a Voluntary Exit Offer to about 60,000 employees — roughly 27% of its ~223,000 global workforce — across the US, Canada, the UK and India, covering roles at internal level 70 and below (up to general managers and vice presidents). Eligible staff had until early December to accept, with exits scheduled for December 31, 2026 and severance from at least 8 weeks up to 39 weeks of pay. Microsoft said it expected fewer than 5% to accept and denied the programme was AI-driven, while CEO Satya Nadella described the shift as employees directing AI agents: 'They build a software factory that builds the product. They don't build the product.'",
+    "sound_bite": "Microsoft offered about 60,000 staff voluntary buyouts amid an AI-driven work redesign.",
+    "speaker_name": "Microsoft",
+    "speaker_type": "institution",
+    "organization": "Microsoft",
+    "country": "United States",
+    "date_made": "2026-10-26",
+    "topic_tags": [
+      "job-displacement",
+      "ai-adoption",
+      "job-transformation"
+    ],
+    "affected_group": "Microsoft workforce (US, Canada, UK, India)",
+    "geography_scope": "United States / global",
+    "observed_period": {
+      "start": null,
+      "end": null,
+      "as_stated": "announced October 26, 2026; decisions due early December 2026; exits by December 31, 2026"
+    },
+    "citations": [
+      {
+        "source_id": "source-063",
+        "excerpt": "Microsoft introduced a Voluntary Exit Offer for around 60,000 employees across the US, Canada, the UK and India... Eligible employees have until the first week of December to accept the offer, with exits scheduled for the end of 2026.",
+        "excerpt_type": "quote",
+        "relationship": "secondary",
+        "retrieved_at": "2026-12-06"
+      }
+    ],
+    "context_note": "Voluntary buyout, not a confirmed AI replacement; Microsoft denied AI is directly driving it. Corroborated by multiple outlets."
+  },
+  {
+    "id": "sap-2026-11-10k-cuts",
+    "entry_type": "announcement",
+    "text": "Bloomberg reported that SAP is weighing cutting at least 10,000 positions — about 9% of its 113,076-person global workforce — as CEO Christian Klein restructures the company around AI. The plan is not final; SAP said it 'continuously reviews its organization to ensure it remains aligned with its strategy and customer needs.' It would be SAP's second 10,000-job overhaul in under three years; Klein has said AI tools boosted developer productivity roughly 30%, with a €2 billion efficiency target by 2028.",
+    "sound_bite": "SAP is reportedly weighing at least 10,000 job cuts in an AI restructuring.",
+    "speaker_name": "SAP",
+    "speaker_type": "institution",
+    "organization": "SAP",
+    "country": "Germany",
+    "date_made": "2026-11-26",
+    "topic_tags": [
+      "job-displacement",
+      "ai-adoption"
+    ],
+    "affected_group": "SAP global workforce",
+    "geography_scope": "global",
+    "observed_period": {
+      "start": null,
+      "end": null,
+      "as_stated": "reported November 26, 2026; plan not final"
+    },
+    "citations": [
+      {
+        "source_id": "source-064",
+        "excerpt": "On November 26, Bloomberg reported that SAP SE is looking to cut at least 10,000 positions, or around 9% of its 113,076-person global workforce, as CEO Christian Klein restructures the company around AI.",
+        "excerpt_type": "quote",
+        "relationship": "secondary",
+        "retrieved_at": "2026-12-06"
+      }
+    ],
+    "context_note": "Reported plan, not a confirmed layoff; SAP declined to confirm the figure."
+  },
+  {
+    "id": "cleveland-fed-2026-ai-job-finding",
+    "entry_type": "observation",
+    "text": "A Federal Reserve Bank of Cleveland Economic Commentary finds that rising relative unemployment in AI-exposed occupations is driven mainly by lower job-finding rates rather than higher separations: 'job separation rates in AI-exposed occupations are largely unchanged, while job-finding rates have fallen meaningfully.' The authors describe a 'no hire, no fire' dynamic, comparing a pre-AI baseline (January 2015–December 2019) with a post-AI period (May 2025–April 2026).",
+    "sound_bite": "Cleveland Fed: AI-exposed workers face lower job-finding rates, not more layoffs.",
+    "speaker_name": "Federal Reserve Bank of Cleveland",
+    "speaker_type": "institution",
+    "organization": "Federal Reserve Bank of Cleveland",
+    "country": "United States",
+    "date_made": "2026",
+    "topic_tags": [
+      "labor-market-shifts",
+      "automation-ai-exposure"
+    ],
+    "affected_group": "US workers in AI-exposed occupations",
+    "geography_scope": "United States",
+    "observed_period": {
+      "start": "2015-01",
+      "end": "2026-04",
+      "as_stated": "pre-AI baseline Jan 2015–Dec 2019 vs May 2025–Apr 2026"
+    },
+    "citations": [
+      {
+        "source_id": "source-065",
+        "excerpt": "Job separation rates in AI-exposed occupations are largely unchanged, while job-finding rates have fallen meaningfully... a 'no hire, no fire' labor market dynamic.",
+        "excerpt_type": "quote",
+        "relationship": "primary",
+        "retrieved_at": "2026-12-06"
+      }
+    ],
+    "context_note": "Research commentary; attributes the shift to lower hiring, not higher layoffs."
+  },
+  {
+    "id": "layoffs-fyi-2026-tech-tally",
+    "entry_type": "observation",
+    "text": "According to Layoffs.fyi, 150,717 tech workers across 375 companies lost their jobs in 2026, surpassing the 122,606 laid off in all of 2025; the tracker attributes 97,286 of 2026's cuts across 125 events to AI. TheStreet reported the figures in its coverage of SAP's potential restructuring.",
+    "sound_bite": "Layoffs.fyi: 150,717 tech jobs cut in 2026; 97,286 tied to AI.",
+    "speaker_name": "Layoffs.fyi",
+    "speaker_type": "institution",
+    "organization": "Layoffs.fyi",
+    "country": "International",
+    "date_made": "2026-12",
+    "topic_tags": [
+      "job-displacement",
+      "ai-adoption"
+    ],
+    "affected_group": "tech workers",
+    "geography_scope": "global",
+    "observed_period": {
+      "start": "2026-01",
+      "end": "2026-11",
+      "as_stated": "2026 year-to-date (through late November)"
+    },
+    "citations": [
+      {
+        "source_id": "source-064",
+        "excerpt": "According to Layoffs.fyi, 150,717 tech workers across 375 companies have lost their jobs so far this year... The tracker attributes 97,286 of those cuts across 125 events to AI.",
+        "excerpt_type": "quote",
+        "relationship": "secondary",
+        "retrieved_at": "2026-12-06"
+      }
+    ],
+    "context_note": "Tracker figures reported secondhand; they attribute cuts to AI but do not establish direct replacement."
   }
 ]

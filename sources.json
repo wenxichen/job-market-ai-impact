@@ -494,5 +494,29 @@
     "publisher": "The Wall Street Journal",
     "format": "interview",
     "published_at": "2025-05-06"
+  },
+  {
+    "id": "source-063",
+    "title": "I don't want to be stuck: Satya Nadella explains Microsoft's voluntary buyouts for 60,000 employees",
+    "url": "https://www.businesstoday.in/amp/technology/news/story/i-dont-want-to-be-stuck-satya-nadella-explains-microsofts-voluntary-buyouts-for-60000-employees-568161-2026-11-18",
+    "publisher": "Business Today",
+    "format": "article",
+    "published_at": "2026-11-18"
+  },
+  {
+    "id": "source-064",
+    "title": "SAP weighs 10,000 job cuts again in brutal 2026 AI tech layoff cycle",
+    "url": "https://www.thestreet.com/employment/sap-10000-job-cuts-ai-restructuring",
+    "publisher": "TheStreet",
+    "format": "article",
+    "published_at": null
+  },
+  {
+    "id": "source-065",
+    "title": "Job Finding and Unemployment in the Age of AI",
+    "url": "https://www.clevelandfed.org/publications/economic-commentary/2026/ec-202626-job-finding-and-unemployment-in-the-age-of-ai",
+    "publisher": "Federal Reserve Bank of Cleveland",
+    "format": "research",
+    "published_at": "2026"
   }
 ]
