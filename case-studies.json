@@ -1,0 +1,52 @@
+[
+  {
+    "id": "uncountable",
+    "company": "Uncountable",
+    "headline": "Cut ~25% of engineering to fund agent compute",
+    "status": "Active watch",
+    "category": "AI R&D software · San Francisco",
+    "one_liner": "A San Francisco AI platform for scientific R&D that laid off 11 engineers after agents began authoring most of its code — and redirected the savings into agent compute.",
+    "started_at": "2026-11-13",
+    "last_reviewed": "2026-12-06",
+    "review_cadence": "Quarterly, or at the next major model release.",
+    "profile": [
+      { "label": "Founded", "value": "2016" },
+      { "label": "Headquarters", "value": "San Francisco, CA" },
+      { "label": "Employees", "value": "~200" },
+      { "label": "Funding", "value": "$27M Series A (2025); ~$35M total; ~$283M valuation (2025)" },
+      { "label": "Investors", "value": "Sageview Capital, SE Ventures, 8VC, MK Capital, Plug and Play" },
+      { "label": "Product", "value": "AI R&D platform (ELN + LIMS + PLM + QMS) with a proprietary ML engine and a conversational assistant, Bodie" },
+      { "label": "Customers", "value": "200+ enterprise teams incl. Dow, Syngenta, Beiersdorf, Clariant, TotalEnergies, Lubrizol, St. Jude" }
+    ],
+    "what_happened": "On November 13, 2026, Uncountable let go of 11 engineers — about a quarter of its engineering team. In a public note, Co-Founder & CTO Jason Hirshman said the people were good engineers and the mistake was entirely the company's: it had planned engineering capacity the traditional way (scope → budget → headcount), a model that holds only while output scales linearly with engineer-hours.",
+    "why": "By October 2026 agents authored 91% of the company's pull requests, and the team merged 60,449 that month at a 19-minute median open-to-merge time. A year earlier, with essentially the same team size, it merged 1,885 PRs at a 16.5-hour median. The bottleneck had moved from engineer-hours to agent compute (tokens, concurrent sandboxes, queue depth), so capital was reallocated from headcount to compute.",
+    "quote": "The mistake was entirely ours... Rebalancing our capital toward agent compute meant letting good people go.",
+    "signatory": "Jason Hirshman, Co-Founder & CTO",
+    "metrics": [
+      { "label": "Median open-to-merge", "then": "11.8 hrs (Jul 2025)", "now": "17 min (Jul 2026)" },
+      { "label": "Merged within 4 hours", "then": "34%", "now": "82%" },
+      { "label": "PRs authored by an agent", "then": "0%", "now": "75% (Jul 2026) · 91% (Oct 2026)" },
+      { "label": "PRs merged in month", "then": "1,639 (Jul 2025)", "now": "13,899 (Jul 2026) · 60,449 (Oct 2026)" }
+    ],
+    "strategy": "Uncountable is betting that the engineer's job is shifting from writing features to building the agent system that builds them. Its internal platform 'Circus' is deliberately model-agnostic (Claude Code, Codex, opencode), with named agents — 'Spot' for coding and 'Rover' for review — that have Slack, GitHub and Jira accounts. About a fifth of what its engineers write now goes into the machinery that instructs, reviews and constrains the agents, and they expect that share to become the majority.",
+    "what_to_watch": [
+      "Engineering headcount: they are hiring 'far fewer' for summer 2027 — watch whether net engineering headcount stabilizes or keeps shrinking.",
+      "Whether the 'could happen again' warning returns at the next model-capability jump.",
+      "Agent-authored PR share and merge times as a proxy for how far the 'engineer as system builder' model scales.",
+      "Whether the smaller team keeps shipping for customers (Dow, Syngenta, Clariant, 200+ teams).",
+      "Signals of strain or reversal: re-hiring, slipping delivery, customer churn, or layoffs framed as AI again.",
+      "Funding and runway: whether a compute-heavy model requires a new raise."
+    ],
+    "timeline": [
+      { "date": "2026-07", "event": "July 2026: 75% of PRs agent-authored, 13,899 merged, 17-minute median." },
+      { "date": "2026-10", "event": "October 2026: agents author 91% of PRs; 60,449 merged at a 19-minute median." },
+      { "date": "2026-11-13", "event": "Lays off 11 engineers (~25% of engineering team) and reallocates budget to agent compute." }
+    ],
+    "citations": [
+      { "title": "Read This First — Uncountable Engineering", "url": "https://engineering.uncountable.com/read-this-first/", "publisher": "Uncountable" },
+      { "title": "How we build (coding) — Uncountable Engineering", "url": "https://engineering.uncountable.com/coding/", "publisher": "Uncountable" },
+      { "title": "Uncountable — AI platform for end-to-end product development", "url": "https://www.uncountable.com/", "publisher": "Uncountable" },
+      { "title": "Uncountable company profile (funding, investors)", "url": "https://pitchbook.com/profiles/company/268322-05", "publisher": "PitchBook" }
+    ]
+  }
+]
